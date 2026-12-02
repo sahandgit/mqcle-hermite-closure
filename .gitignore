@@ -4,6 +4,7 @@ __pycache__/
 .pytest_cache/
 .venv/
 venv/
+node_modules/
 
 # Manuscript sources, PDFs and LaTeX build products stay out of the public
 # repository until publication.  The generated macro file is tracked.
@@ -21,19 +22,10 @@ MODULE_STATUS.md
 _to_delete/
 Claude outputs/
 
-# Revised code/data publication: keep manuscript prose and build products local.
+# Revised publication: the complete latest manuscript workspace is public.
 revision_v6/.venv_reviewers/
 revision_v6/tmp/
 revision_v6/publication/outputs/
-revision_v6/04_MANUSCRIPT/revised/*
-!revision_v6/04_MANUSCRIPT/revised/scripts/
-!revision_v6/04_MANUSCRIPT/revised/paper_values_rev.json
-!revision_v6/04_MANUSCRIPT/revised/figures/
-revision_v6/04_MANUSCRIPT/revised/scripts/*
-!revision_v6/04_MANUSCRIPT/revised/scripts/fig*.py
-!revision_v6/04_MANUSCRIPT/revised/scripts/rev_values.py
-revision_v6/04_MANUSCRIPT/revised/figures/*
-!revision_v6/04_MANUSCRIPT/revised/figures/*.provenance.json
 revision_v6/13_PIPELINE_RESULTS/**/*.zip
 revision_v6/13_PIPELINE_RESULTS/**/*.tgz
 revision_v6/13_PIPELINE_RESULTS/REV3_VMTEST/

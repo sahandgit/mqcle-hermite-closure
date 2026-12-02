@@ -1,0 +1,9 @@
+{
+  "name": "mqcle-revised-manuscript",
+  "version": "2026.12.2",
+  "private": true,
+  "description": "Dependency for regenerating the revised manuscript's alt-text Word file",
+  "packageManager": "pnpm@11.25.0",
+  "engines": { "node": ">=22" },
+  "dependencies": { "docx": "9.6.1" }
+}

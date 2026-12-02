@@ -1,0 +1,237 @@
+
+\section{Models and computational methods}
+\label{sec:methods}
+
+\subsection{Dual avoided crossing}
+\label{sec:model-tully}
+
+Tully's dual avoided crossing\cite{tully1990} has one nuclear coordinate $R$,
+with conjugate momentum $P$ and mass $M$, and two diabatic states $|1\rangle$
+and $|2\rangle$.  In this basis its Hamiltonian is
+\begin{equation}
+\hat H=\frac{P^2}{2M}\,\one+\begin{pmatrix}0 & Ce^{-DR^2}\\[2pt]
+Ce^{-DR^2} & E_0-Ae^{-BR^2}\end{pmatrix},
+\label{eq:tully-model}
+\end{equation}
+with $A=0.10$, $B=0.28$, $C=0.015$, $D=0.06$, $E_0=0.05$ and $M=2000$ in atomic
+units.  In the notation of Sec.~\ref{sec:theory}, $V_b=0$ and $\hat h(R)$ is
+the matrix in Eq.~\eqref{eq:tully-model}, before its trace is moved into
+$V_b$.  The energy of state $2$ dips below that of state $1$ around $R=0$, so
+the diabatic curves cross twice, and the coupling turns both crossings into
+avoided crossings.  A packet entering on state $1$ meets them in quick
+succession, and
+the final populations are set by the interference between the two passages,
+which makes the model a sensitive test of how a method treats electronic
+coherence while the nuclei move.  The initial state is a minimum-uncertainty
+Gaussian wave packet on diabatic state $1$, centred at $R_0=-15$ with mean
+momentum $P_0$ and width $\sigma_R=10/P_0$, so that $\sigma_P=P_0/20$;
+$\rho_W(R,P,0)$ is its Wigner function.  We use $P_0=10$, $20$, $30$, $40$, $70$
+and $100$ and propagate to $T=2M|R_0|/P_0$, the time the packet centre needs to
+cross the interaction region at its initial speed ($T=\TTPSeventy$ at
+$P_0=70$, rounded up to a multiple of the time step $0.5$).  At $P_0=10$ the
+incident kinetic energy lies below the asymptotic energy of state $2$, which
+is then populated only while the packet is in the interaction region.  The
+observables are the diabatic populations $\rho^{aa}(t)=\int dR\,dP\,\rho_W^{aa}$,
+the populations $\int dR\,dP\,\langle k;R|\rho_W|k;R\rangle$ of the lower
+($k=1$) and upper ($k=2$) adiabatic states $|k;R\rangle$, and the electronic
+coherence $\rho^{12}(t)=\int dR\,dP\,\rho_W^{12}$.
+
+\subsection{Conical intersection at the top of a double-well barrier}
+\label{sec:model-ci}
+
+The second model is designed to be hard for trajectory methods.  It has two
+nuclear coordinates $R=(R_x,R_y)$ with momenta $P=(P_x,P_y)$, a common mass
+$M$, and two diabatic states,
+<<EQ:eq:ci-model>>
+Along $R_x$ the nuclei move in a symmetric double well with minima at $\pm a$
+and a barrier of height $V^\ddagger=\beta a^4$; the term $\kappa
+R_x\hat\sigma_z$ lowers diabatic state $1$ in the left well and state $2$ in
+the right one, and $\lambda R_y\hat\sigma_x$ couples the two states away from
+$R_y=0$.  The adiabatic surfaces $V_0\pm(\kappa^2R_x^2+\lambda^2R_y^2)^{1/2}$,
+with $V_0$ the scalar potential, intersect conically at the origin, which is
+also the top of the barrier (Sec.~\ref{sec:ci-model-results}).  A packet that crosses
+from one well to the other must therefore pass close to the intersection, and
+at the same time it moves over an unstable saddle, where neighbouring
+trajectories separate exponentially.  The forces along the two coordinates
+involve $\hat\sigma_z$ and $\hat\sigma_x$ and do not commute, so the electronic
+state cannot be described by a single adiabatic surface.  The parameters, in
+atomic units, are $M=\revCIM$, a well frequency
+$\omega_x=(8\beta a^2/M)^{1/2}=\revCIomegax$, $V^\ddagger=\revCIVb$ (two vibrational
+quanta), so that $a=\revCIa$ and $\beta=\revCIbeta$, $\omega_y=\revCIomegay$,
+$\kappa=\revCIkappa$, which displaces the diabatic minima by
+$\pm\tfrac12\hbar\omega_x$, and $\lambda=\revCIlambda$.  The coupling $\lambda$ is
+chosen so that a classical Landau--Zener estimate gives a diabatic transition
+probability of one half for a passage through the seam $R_x=0$ at
+$|R_y|=2\sigma_y$, with $\sigma_y=(2M\omega_y)^{-1/2}$ (Sec.~S12).  Motion over
+the barrier top is unstable with the exponent
+$\lambda_b=(4\beta a^2/M)^{1/2}=\revLambdaB$, so that neighbouring trajectories
+separate by a factor $e$ in $1/\lambda_b=\revInvLambdaB$.
+
+The initial state is a product of Gaussian wave packets on diabatic state $1$.
+Along $R_x$ it sits at the minimum $R_{x0}=\revCIRxzero$ of the left diabatic
+well, with the width of the local harmonic ground state and a mean momentum
+$P_{x0}=\revCIPxzero$ that gives a mean energy of $\revCIEfactor\,V^\ddagger$;
+along $R_y$ it is the harmonic ground state displaced to $R_{y0}=2\sigma_y$
+with zero mean momentum.  The displacement breaks a symmetry of the
+Hamiltonian under which a packet centred at $R_y=0$ would keep $\rho^{12}\equiv0$.
+The reference calculations run to $T=\revCIT$; all methods are compared up to
+$t=500$, beyond which the first-order correction can no longer be trusted
+(Sec.~\ref{sec:horizon}).  The
+observables are $\rho^{22}$, $\rho^{12}$, the population of the upper adiabatic
+state, and the population of the right well, $R_x>0$.
+
+The QCLE is not exact for this model.  For a potential with a cubic
+derivative, the exact evolution of $\rho_W$ contains, besides the terms of
+Eq.~\eqref{eq:qcle}, the third-order Moyal term
+$-\hbar^2\beta R_x\,\partial^3\rho_W/\partial P_x^3$, which describes the
+quantum spreading of the packet in the anharmonic well that classical nuclear
+motion lacks; the linear diabatic terms add none.  Differences between the
+QCLE and exact quantum dynamics are therefore a property of the model, not
+of a numerical method.
+
+\subsection{Direct propagation of the Hermite-coefficient equations}
+\label{sec:methods-gh}
+
+For $N=2$ the physical initial data lie in the even part of $\cV_2$, so
+Eq.~\eqref{eq:coeff} is propagated for $\nModesGH$ coefficient fields on a
+uniform periodic $(R,P)$ grid with Fourier derivatives (grids in
+Table~\ref{S-tab:params} of the supplementary material).  The operator is
+applied as a whole, without splitting and without forming a matrix.  For the
+dual avoided crossing the propagator is the exponential of the semi-discrete
+operator, applied to the state by the Arnoldi
+method\cite{saad1992,hochbruck1997} with a subspace of $\ghMHigh$ vectors
+($\ghMLow$ at $P_0=10$, where memory limits it), and the time substep is set by
+the endpoint Arnoldi residual\cite{botchev2013} with a relative tolerance of
+$\krylovTol$.  Since $\mathsf B\,{\rm vec}(\rho_W)$ is real for a Hermitian
+$\rho_W$ and $\mathsf R$ and $\mathsf G$ are real, the propagation uses real
+arithmetic.  The initial coefficients are $\mathsf B\,{\rm vec}(\rho_W)$, the
+density matrix is read out with $\mathsf D$, and the physical sector is never
+imposed during the propagation, so the propagation itself tests the closure.
+For the conical-intersection model the same equations, with a sum over both
+coordinates, are propagated on a four-dimensional grid of $\revCIghGrid$
+points in $(R_x,R_y,P_x,P_y)$ up to $t=\revCIghT$ with the fourth-order
+Runge--Kutta method (Sec.~S12).  To test the closure directly, the
+calculation at $P_0=\clPZero$ was repeated on a $\clGrid$ grid in the basis of
+all even orders up to four ($\clModes$ modes, of which $\clModesFour$ are of
+order four) and, for parity, in the basis of all orders up to three
+($\parModes$ modes, $\parModesOdd$ of odd order); these bases contain the
+sectors that the theory predicts to stay empty.
+
+\subsection{Reference calculations}
+\label{sec:methods-ref}
+
+\emph{Full quantum dynamics.}  The two-state wave packet is propagated with the
+split-operator method\cite{feit1982} on a Fourier grid.\cite{kosloff1983}  For
+the dual avoided crossing we use $\qNRProdLow$ grid points ($\qNRProdHigh$ for
+$P_0\ge70$) and the time step $\qDtProd$; the reference values come from a
+calculation with a quarter of that time step, twice the grid density and a
+larger box, and their uncertainty, the larger of the Richardson estimate and
+the changes under grid and box refinement, is at most $\qUncMax$ in
+$\rho^{22}(T)$.  For the conical-intersection model we use a $\revCIqmGrid$
+grid in $(R_x,R_y)$ and the time step $\revCIqmDt$; refining the grid, the time
+step or the box changes the observables by at most $\revCIuQM$.
+
+\emph{Subsystem QCLE.}  As an independent solution of Eq.~\eqref{eq:qcle} we
+use a Strang splitting\cite{strang1968} in which the bath advection and the
+combined electronic and force terms are each integrated exactly (Sec.~S6); it
+is second order in the time step.  For the dual avoided crossing it runs with
+the time step $0.5$ on the grids of the Hermite-coefficient propagation.  A
+further solver, which advances the four real fields of $\rho_W$ with the
+fourth-order Runge--Kutta method, agrees with both and is described, with its
+limitations at $P_0=10$ and $100$, in Sec.~S6.  For the conical-intersection
+model the splitting is carried out on a four-dimensional grid, and the
+reference is the solution on a $\revCIqcleGrid$ grid with the time step
+$\revCIqcleDt$.  Its uncertainty $u_{\rm QCLE}$ combines the changes under grid
+and time-step refinement; it stays below $\revCIuWindow$ for every observable
+up to $t=\revCIqcleWindow$ (Sec.~S12).
+
+\subsection{Trajectory calculations}
+\label{sec:methods-traj}
+
+\emph{PBME.}  The PBME estimates the density matrix without bias by sampling
+the projected density of Eq.~\eqref{eq:rhophys}.  Mapping variables are drawn
+from the importance density $\varphi|\Pi_{11}|/Z$ with $Z=4e^{-1/2}-1$, which
+keeps the signed weights $Z\,{\rm sgn}\,\Pi_{11}$ bounded, and bath variables
+from the initial Wigner function.  Each sample follows Hamilton's equations
+for $H_m$, integrated with a symmetric splitting in which the mapping rotation
+at fixed $R$ is exact, and the density matrix is read out with the mapping
+symbols of the subsystem operators; a control variate built from the known
+initial density matrix reduces the variance (Sec.~S6).  For the dual avoided
+crossing we use $\pbNSamples$ trajectories ($\pbNSamplesMin$ at $P_0=20$) in
+blocks of $\pbBlockSize$.  The time step is $0.5$, and $0.125$ at $P_0=10$; the
+time-step error of $\rho^{22}(T)$ is below a tenth of the standard error at
+every momentum (Sec.~S6).  For the conical-intersection model we use
+$\revCIpbN$ trajectories with the time step $\revCIpbDt$; halving it changes no
+observable by more than $\revCIpbDtRatio$ standard errors (Sec.~S12).
+
+\emph{PF-PBME and PF-CCT.}  Trajectories start on the projected-focused (PF)
+ring of Sec.~\ref{sec:cct-pf} with a uniform relative phase and with bath variables
+drawn from the initial Wigner function.  The PBME flow is integrated with the
+fourth-order Runge--Kutta method, the sensitivities required by
+Eq.~\eqref{eq:cct} are propagated backward along each trajectory with the same
+scheme, and the time integral of the correction is evaluated by quadrature
+(Sec.~S10).  For each incident momentum of the dual avoided crossing, PF-PBME
+uses $\revTullyPfN$ trajectories and the correction between
+$\revTullyOrbitsMin$ and $\revTullyOrbitsMax$ quarter-turn orbits; for the
+conical-intersection model, PF-PBME uses $\revCIpfN$ trajectories and the
+correction $\revCIorbits$ orbits.  Halving the time step changes the mean
+corrections by at most $\revTullyRefineMax$ for the dual avoided crossing and
+by at most $\revCIrefineMax$ for the conical-intersection model at the times
+where its estimates are certified (Secs.~S11 and S12).  At later times the
+correction of the latter model becomes too heavy-tailed for orbit sampling
+(Sec.~\ref{sec:horizon}).  At $\revCIlineN$ times between $t=\revCIlineFirst$ and
+$\revCIlineLast$ we therefore also evaluate it with a conditional estimator,
+which integrates the correction over the initial momentum $P_x$ by quadrature,
+with nodes concentrated where the trajectory lingers at the barrier top
+(Sec.~S12).  For Fig.~\ref{fig:ci} the PF-PBME and orbit calculations were
+repeated with the same draws and output every $11$ time units up to $t=495$;
+at the $\revDenseNcells$ combinations of time and observable shared with the
+original calculations they reproduce its values to within $\revDenseRepro$.
+The conditional estimator was also evaluated at $t=418$, $462$ and $484$ with
+half of the original draws (Sec.~S12).
+
+\subsection{Comparison of the calculations}
+\label{sec:methods-compare}
+
+For the dual avoided crossing we report the error of the QCLE with respect to
+full quantum dynamics, $E_{\rm QCLE}=|\rho^{22}_{\rm QCLE}(T)-\rho^{22}_{\rm
+quantum}(T)|$, with the QCLE value from the Hermite-coefficient propagation,
+and the errors of the trajectory methods with respect to the QCLE; all are
+formed from unrounded values, and time series are compared only at instants
+recorded by both calculations.  A trajectory estimate $\hat O$ with standard
+error $s$ is compared with a reference $O_{\rm ref}$ of uncertainty $u$
+through the error $e=\hat O-O_{\rm ref}$.  We call the estimate accurate if
+$|e|+1.96\,s+u\le\revEps$, in error if $|e|-1.96\,s-u>\revEps$, and unresolved
+otherwise.  For the conical-intersection model an estimate that fails the
+check of Sec.~\ref{sec:cct-stats} is not assessed; for the dual avoided
+crossing it is not compared with other estimates.  The tolerance $\revEps$ and
+these rules were fixed before the calculations.  For the dual avoided
+crossing the PF-CCT assessment uses $\revTullyCells$ registered combinations
+of incident momentum and time, four per momentum, during and after the
+passage through the interaction region, with the Strang solution as the QCLE
+reference (Sec.~S11).  For the conical-intersection model it uses $\rho^{22}$
+and both parts of $\rho^{12}$ at the $\revCIcells$ combinations of time and
+observable with $121<t\le\revCIwindowT$, and mean and largest errors are
+taken over the $\revSumCiAssessed$ combinations at which PF-CCT is assessed, so
+that all methods are compared on the same estimates.  Costs are wall times on
+one workstation, for the dual avoided crossing over the range of incident
+momenta; a PF-CCT calculation adds its orbits to a PF-PBME run.  A difference between two
+trajectory estimates is called significant if it exceeds $1.96$ times their
+combined standard error.  For the
+conical-intersection model we also report the negative weights of the
+marginal distributions of each diagonal density in $R_x$ and in $P_x$, which
+for exact quantum dynamics cannot be negative.
+
+\subsection{Use of artificial intelligence tools}
+\label{sec:ai}
+
+\label{rev:ai}Large language models were used in preparing this work.  Anthropic's
+Claude (Opus 5.5) assisted with drafting and editing the text, including the
+figure captions, with writing and checking the simulation and analysis codes,
+and with checking derivations; OpenAI's Codex assisted with editing,
+reference checks, formatting and submission preparation.  The authors
+directed the work, checked the derivations and the output of these tools, and
+take full responsibility for the content.  The numerical results reported
+here are generated by scripts from archived calculation outputs whose
+integrity is checked by cryptographic hashes (see Data availability).
+

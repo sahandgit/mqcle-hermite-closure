@@ -1,0 +1,115 @@
+
+\subsection{The physical sector and the subsystem QCLE}
+\label{sec:physical}
+
+A physical density corresponds to $\cc=\mathsf B\,{\rm vec}(\rho_W)$, where the
+constant $11\times4$ matrix $\mathsf B$ (for $N=2$) contains the Hermite
+coefficients of the polynomials $\Pi_{\lambda\lambda'}$.  Its left inverse in
+the Hermite metric $\mathsf W={\rm diag}(\n!)$,
+$\mathsf D=(\mathsf B^\dagger\mathsf W\mathsf B)^{-1}\mathsf B^\dagger\mathsf W$,
+reads the density matrix back out; applied to a vector with components outside
+the physical sector, it returns the density matrix of the orthogonal
+projection onto the sector in that metric.  Restricted to the range of
+$\mathsf B$, Eq.~\eqref{eq:coeff} is the subsystem QCLE, Eq.~\eqref{eq:qcle};
+we have verified this identity in all matrix elements by computer algebra
+(Sec.~\ref{S-sec:S5}).  Because the range of $\mathsf B$ is invariant, the
+Hermite-coefficient equations are, for physical initial data, an exact but
+redundant form of the subsystem QCLE: the seven coefficient combinations
+outside the physical sector start at zero and stay there.  How well a
+numerical propagation keeps them at zero is measured by the relative residual
+\begin{equation}
+\begin{gathered}
+\epsilon_{\rm phys}(t)=\frac{\|(\mathsf 1-\mathsf B\mathsf D)\,\cc\|_{\mathsf W}}
+{\|\cc\|_{\mathsf W}},\\
+\|\cc\|_{\mathsf W}^2=\int dR\,dP\,\sum_{\n}\n!\,|c_{\n}|^2 .
+\end{gathered}
+\label{eq:eps}
+\end{equation}
+For physical initial data the Hermite-order decomposition therefore adds no
+dynamical information to Eq.~\eqref{eq:qcle} as long as the evolution stays in
+the physical sector.  Its value lies elsewhere: it makes visible how an
+approximate dynamics leaves that sector.
+
+\subsection{Structure of the Poisson bracket approximation}
+\label{sec:pbme}
+
+Since $i\cL_m^{\PB}=i\cL_m-i\cL_m'$, Eqs.~\eqref{eq:excess-raise} and
+\eqref{eq:force-split} give the PBME in the same basis,
+\begin{equation}
+\partial_t\cc\big|_{\PB}=\Bigl[-\frac{P}{M}\,\partial_R+\mathsf R
++\mathsf G\,\partial_P\Bigr]\cc
++\frac14\sum_{ij}\partial_R\HH_{ij}\,\mathsf U^{ij}\,\partial_P\cc,
+\label{eq:PBcoeff}
+\end{equation}
+with $\mathsf U^{ij}_{\m\n}=\delta_{\m,\n+\e_i+\e_j}$.  The approximation adds to
+the exact dynamics exactly the raising part of the force, and this term acts
+differently on the two components of a physical density.
+
+Acting on the order-zero component, whose coefficient is the total nuclear
+distribution $\Tr\rho_W$, it produces an order-two term.  With the traceless
+convention this term lies in the physical sector, so the PBME changes the
+evolution of the electronic density matrix itself:
+\begin{equation}
+\partial_t\rho_W\big|_{\PB}-\partial_t\rho_W\big|_{\rm QCLE}
+=\frac14\,\bigl(\partial_R\bh\bigr)\,\partial_P\Tr\rho_W .
+\label{eq:inframe}
+\end{equation}
+This is the physical matrix element of the excess operator found by Kelly
+\emph{et al.}:\cite{kelly2012} a spurious force, proportional to the gradient
+of the electronic Hamiltonian, that acts on the momentum gradient of the
+total nuclear distribution.  The exact back reaction contains no such term.
+With the untraced convention the raised term is not even a physical density:
+it differs from the physical density of
+$\tfrac14(\partial_Rh)\,\partial_P\Tr\rho_W$ by a multiple of the Gaussian
+itself (Sec.~\ref{S-sec:S4}).
+
+Acting on the order-two components, the same term produces components of
+order four, which no physical density contains.  In the oscillator picture
+these are doubly excited states: the PBME pushes population out of the
+single-excitation manifold.  With the PBME time-derivative amplitude
+$q_{\PB}=-i\cL_m^{\PB}\rt^{\rm phys}/\varphi$ and the orthogonal projector
+$\mathsf P_2$ onto $\cV_2$ in the Gaussian-weighted inner product, the
+fourth-order part is
+\begin{equation}
+\begin{gathered}
+(\mathsf 1-\mathsf P_2)\,q_{\PB}=\wick{q^{(4)}},\\
+q^{(4)}=\frac14\sum_{ij}\partial_R\HH_{ij}\,z_iz_j
+\sum_{\lambda\lambda'}\Pi^{(2)}_{\lambda\lambda'}(z)\,
+\partial_P\rho_W^{\lambda'\lambda},
+\end{gathered}
+\label{eq:quartic}
+\end{equation}
+where $\Pi^{(2)}_{\lambda\lambda'}=\Pi_{\lambda\lambda'}+\delta_{\lambda\lambda'}$
+is the homogeneous quadratic part of the projector polynomial and
+$\wick{\cdots}$ replaces each monomial $z^{\bm\alpha}$ by $\He_{\bm\alpha}(z)$.
+This Hermite-ordered expression is the component orthogonal to $\cV_2$; it
+differs from the ordinary product by lower-order terms.  For $N=2$ the defect
+occupies $\nQuarticModes$ of the $35$ Hermite functions of fourth order.
+Mapping symbols of subsystem operators are at most quadratic, so the leaked
+components are invisible to the density-matrix readout when they are
+created; they reach it later, through the order-lowering part of the
+dynamics.  Repeated application of the PBME raises the highest order by two
+each time, whereas the full operator never raises it, so physical initial
+data stay within $\cV_2$ only under the full operator (supplementary
+material, Sec.~\ref{S-sec:S5}).
+
+The rate at which the PBME leaks the exact density out of $\cV_2$ is measured
+by
+\begin{equation}
+\mathcal D_4(t)=\frac{\bigl\|(\mathsf 1-\mathsf P_2)\,q_{\PB}(t)\bigr\|}
+{\bigl\|\rt^{\,\rm phys}(t)/\varphi\bigr\|},
+\label{eq:D4}
+\end{equation}
+where the norm is the Gaussian-weighted $L^2$ norm over mapping variables and
+bath phase space, $\|f\|^2=\int dR\,dP\,dz\,\varphi(z)|f(z,R,P)|^2$, which for
+$f=\sum_{\n} a_{\n}(R,P)\He_{\n}(z)$ equals
+$\int dR\,dP\sum_{\n}\n!|a_{\n}(R,P)|^2$, the coefficient norm of
+Eq.~\eqref{eq:eps}.  $\mathcal D_4$ has the units of an inverse time.  Its
+source is bilinear in $\partial_R\bh$ and $\partial_P\rho_W$, so it vanishes
+wherever the electronic Hamiltonian does not vary or the nuclear distribution
+has no momentum structure: the PBME leaks only while the nuclei feel
+state-dependent forces.  Because $\mathcal D_4$ needs only a QCLE solution, it
+is a computable indicator of where the PBME will fail; Sec.~\ref{sec:leakage}
+compares it with a measure of the same leakage obtained from trajectories
+alone.
+

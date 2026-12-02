@@ -1,0 +1,655 @@
+% =====================================================================
+\section{Closure-corrected trajectories}
+\label{sec:S10}
+
+This section derives the statements of Sec.~\Mref{sec:cct}, explains why the
+result of the PBME depends on how its trajectories are started and read,
+describes PF-PBME and PF-CCT step by step, and states the rules by which the
+estimates are assessed.
+
+\subsection{The first-order correction}
+\label{sec:S10-first}
+
+Write the exact density as $\rt(t)=e^{-i\cL_mt}\rt(0)$ and use
+\Meq{eq:duhamel}.  Inserting the relation into itself shows that the terms
+which contain $i\cL_m'$ only once are obtained by replacing $e^{-i\cL_ms}$ by
+$e^{-i\cL_m^{\PB}s}$ under the integral,
+\begin{equation}
+\rt_{\rm CCT}(t)=e^{-i\cL_m^{\PB}t}\rt(0)
+-\int_0^t ds\,e^{-i\cL_m^{\PB}(t-s)}\,i\cL_m'\,e^{-i\cL_m^{\PB}s}\rt(0),
+\label{eq:S-rhocct}
+\end{equation}
+and that the neglected terms contain $i\cL_m'$ at least twice.  The PBME
+propagator moves a density along the flow $\Phi_t$, which preserves
+phase-space volume, so that $e^{-i\cL_m^{\PB}s}\rt(0)=\rt(\Phi_{-s}\,\cdot\,,0)$,
+and its adjoint acts on an observable by composition,
+$(e^{-i\cL_m^{\PB}\tau})^\dagger O=O\circ\Phi_\tau$.  With
+$(i\cL_m')^\dagger=-i\cL_m'$ the average of $O$ over the second term of
+Eq.~\eqref{eq:S-rhocct} is
+\begin{equation}
+\begin{split}
+&\int dX\,(O\circ\Phi_{t-s})(X)\,
+i\cL_m'\bigl[\rt(\Phi_{-s}X,0)\bigr]\\
+&\quad=-\int dX\,g_{t-s}(X)\,\rt(\Phi_{-s}X,0)
+=-\int dX\,\rt(X,0)\,g_{t-s}(\Phi_sX),
+\end{split}
+\end{equation}
+with $g_\tau=i\cL_m'(O\circ\Phi_\tau)$; the last step substitutes $X\to\Phi_sX$,
+whose Jacobian is one.  With the sign of Eq.~\eqref{eq:S-rhocct} this is
+\Meq{eq:cct}.
+
+In the standardized variables,
+$i\cL_m'=\tfrac14\sum_{ij}\partial_R\HH_{ij}\,\partial_{z_i}\partial_{z_j}\partial_P$,
+so $g_\tau$ at the point $X_s=\Phi_sX$ of a trajectory requires third
+derivatives of $O\circ\Phi_{t-s}$ with respect to the phase point, two along
+mapping directions and one along $P$.  By the chain rule they are
+combinations of the first three derivatives of $O$ at the final point
+$\Phi_tX$ and of the first three derivatives of the map $\Phi_{t-s}$ at $X_s$.
+We obtain them backward from $s=t$.  The gradient
+$\lambda(s)=\nabla(O\circ\Phi_{t-s})(X_s)$ obeys
+$d\lambda/ds=-A(s)^{\mathsf T}\lambda$, where $A(s)$ is the Jacobian of
+Hamilton's vector field at $X_s$, and the second and third derivatives obey
+linear equations of the same form whose sources contain the higher
+derivatives of the vector field and the lower-order derivatives already
+computed.  Only the components along the directions that enter $i\cL_m'$ are
+needed in the integrand, but the backward equations couple all components, so
+the full tensors are integrated.
+
+The trace needs no correction.  The projected identity has a mapping symbol
+that depends on the mapping variables only through the total action
+$\sum_\lambda n_\lambda$, which the PBME flow conserves because $H_m$ is a
+Hermitian form in the amplitudes defined below.  Its composition with the
+flow is therefore independent of $P$, and $g_\tau$ vanishes identically on
+every trajectory.
+
+\subsection{Choice of the initial distribution}
+\label{sec:S10-initial}
+
+\emph{Physical density.}  With the density of \Meq{eq:rhophys} the mapping
+variables are sampled from $\phi$, and each trajectory carries the signed
+weight of the polynomial $\Pi_{\lambda\lambda'}$.  The correction multiplies
+this weight by third derivatives of the trajectory.  At the lowest incident
+momenta of the dual avoided crossing a few trajectories with large initial
+mapping action stay long in the interaction region, their derivatives become
+very large, and the weighted corrections acquire a heavy tail.  The Hill
+estimate of the tail index\cite{hill1975} of their distribution lies between
+$\revExTailTenMin$ and $\revExTailTenMax$ at the four registered times at
+$P_0=10$ and is $\revExTailTwenty$ at $P_0=20$, $t=3000$, against at least
+$\revExTailPassMin$ wherever the estimate met the tolerance; at $P_0=10$ and
+$t=6000$ a single trajectory carries $\revExTopShare\%$ of the second moment.
+A tail index below two means an infinite variance, so that the standard error
+of the mean is meaningless, and an index below one means that even the mean
+does not converge.  These diagnostics were computed from the registered production
+calculations with the physical density and were not repeated for this
+revision.
+
+\emph{Focused distribution.}  In the usual focused sampling\cite{bonella2003}
+the occupied oscillator starts on the circle $n_1=\tfrac32$ and the
+unoccupied one on $n_2=\tfrac12$, and populations are read with the full
+mapping symbols.  By Eq.~\eqref{eq:S-block} below, the singly excited part of
+this ring is proportional to $5|1\rangle\langle1|+|2\rangle\langle2|$, not to
+the initial state, and the ring has weight in every other excitation block,
+which the full symbols also read.  A symbolic short-time expansion shows that
+the electronic density matrix obtained in this way under the full mapping
+dynamics differs from the QCLE at fourth order in $t$, by a term proportional
+to $(h_{11}'-h_{22}')\,h_{12}\,h_{12}'/M$, where the prime denotes $\partial_R$.
+The term vanishes only if the coupling or its gradient vanishes, or if the two
+diabatic forces are equal.
+
+\subsection{The projected-focused representation}
+\label{sec:S10-pf}
+
+Define the amplitudes $a_\lambda=(r_\lambda+ip_\lambda)/(2\hbar)^{1/2}
+=n_\lambda^{1/2}e^{i\theta_\lambda}$.  Then
+\begin{equation}
+\Pi_{\lambda\lambda'}=4a_\lambda a_{\lambda'}^*-\delta_{\lambda\lambda'},\qquad
+\phi=(\pi\hbar)^{-N}e^{-2\sum_\lambda n_\lambda}.
+\label{eq:S-Pi}
+\end{equation}
+For one oscillator, the Wigner function of the number state $|m\rangle$ is
+\begin{equation}
+W_m=\frac{(-1)^m}{\pi\hbar}\,e^{-2n}L_m(4n),\qquad
+\int dr\,dp\,W_mW_{m'}=\frac{\delta_{mm'}}{2\pi\hbar},
+\end{equation}
+where $L_m$ is a Laguerre polynomial.  A ring of fixed action with
+uniform phase, $\delta(n-n^*)/(2\pi\hbar)$, is therefore the Wigner function
+of the number-diagonal operator $\sum_mc_m(n^*)|m\rangle\langle m|$ with
+$c_m(n^*)=2(-1)^me^{-2n^*}L_m(4n^*)$.  For two oscillators with independent
+uniform phases the operator is the product of two such sums.  With
+$L_0=1$ and $L_1(y)=1-y$, its singly excited block is
+\begin{equation}
+\begin{split}
+&c_1(n_1^*)c_0(n_2^*)\,|1\rangle\langle1|+c_0(n_1^*)c_1(n_2^*)\,|2\rangle\langle2|\\
+&\quad=4e^{-2(n_1^*+n_2^*)}\bigl[(4n_1^*-1)|1\rangle\langle1|
++(4n_2^*-1)|2\rangle\langle2|\bigr],
+\end{split}
+\label{eq:S-block}
+\end{equation}
+where $|\lambda\rangle$ denotes one excitation in oscillator $\lambda$.  Only
+the relative phase needs to be uniform: a fixed overall phase adds coherences
+between blocks of different excitation number, which neither the dynamics nor
+the projected observables connect to the singly excited block.
+
+The subsystem Hamiltonian $\sum_{\lambda\lambda'}h_{\lambda\lambda'}(R)\,
+\hat a_\lambda^\dagger\hat a_{\lambda'}$ conserves the number of excitations,
+and so do its commutator and anticommutator with any operator of fixed
+excitation numbers, which are the operations that make up the QCLE in the
+bosonic space.  The QCLE therefore maps each block of the operator into
+itself, and the singly excited block evolves by the QCLE of the $N$-level
+subsystem.  The mapping QCLE is the image of this bosonic QCLE in the mapping
+variables,\cite{kelly2012} so the same holds for the full mapping dynamics of
+\Meq{eq:mqcle-full}.  Since $\phi\,\Pi_{\lambda\lambda'}$ is the Wigner
+function of $|\lambda'\rangle\langle\lambda|$ in the singly excited block,
+the observable $|a\rangle\langle b|$ projected onto that block has the Weyl
+symbol $(2\pi\hbar)^N\phi\,\Pi_{ba}$.  For the ring with $n_2^*=\tfrac14$
+the average of a projected observable under the full mapping dynamics is
+therefore
+\begin{equation}
+\langle\hat\Pi_1\hat O\hat\Pi_1\rangle_{\rm ring}(t)
+=C\,\langle\hat O\rangle_{\rm QCLE}(t),\qquad
+C=4e^{-2(n_1^*+1/4)}(4n_1^*-1),
+\label{eq:S-exact}
+\end{equation}
+where $\hat\Pi_1$ projects onto the singly excited block and
+$\langle\hat O\rangle_{\rm QCLE}$ is the QCLE result for the initial state
+$|1\rangle\langle1|$ with the same nuclear Wigner function.  The constant $C$
+is the value of the projected identity at $t=0$, so dividing by the trace
+estimate at $t=0$ gives the QCLE result for every $n_1^*>\tfrac14$.
+
+On the ring, $\phi$ is constant, $\Pi_{11}=4n_1^*-1$, $\Pi_{22}=0$ and
+$\Pi_{12}=\Pi_{21}^*=2(n_1^*)^{1/2}e^{-i\theta}$ with $\theta=\theta_2-\theta_1$.
+The projected observable at time $t$,
+$(2\pi\hbar)^N\phi\sum_{ab}O_{ab}(t;R,P)\,\Pi_{ba}$, divided by $C$, is then
+\Meq{eq:harmonics} with
+\begin{equation}
+\gamma=\frac{2(n_1^*)^{1/2}}{4n_1^*-1},
+\label{eq:S-gamma}
+\end{equation}
+which is $\sqrt6/5\approx0.49$ for $n_1^*=\tfrac32$.
+
+\subsection{Why the representation matters for the PBME}
+\label{sec:S10-repr}
+
+Under the full mapping dynamics each block of fixed excitation numbers evolves
+by itself, and the singly excited block evolves by the QCLE.  An initial
+density whose singly excited block represents the initial state therefore gives
+the QCLE observables when it is read with projected observables, whatever its
+weight in the other blocks; the ring of Sec.~\ref{sec:S10-pf} is an example.  A
+density confined to the singly excited block, such as the physical density of
+\Meq{eq:rhophys}, stays there, so it gives the same result when it is read with
+the full mapping symbols of the subsystem operators, as in the PBME of the main
+text.  The Poisson bracket does not conserve the blocks: the force term without
+its excess counterpart moves density between them.  The physical density then
+leaks out of the singly excited block, where the full symbols still see it,
+while the ring, which has weight $c_{m_1}(n_1^*)c_{m_2}(n_2^*)$ in every block,
+also feeds the singly excited block from the others.  The two calculations
+therefore differ under the PBME flow even though both are exact under the full
+dynamics, and the difference between the PBME and PF-PBME in
+Table~\Mref{tab:summary} is of this origin.  The argument does not say which
+of the two gives the smaller error; on both models of the main text the ring
+does, as the calculations show.
+
+\subsection{Algorithms}
+\label{sec:S10-algorithm}
+
+PF-PBME and PF-CCT use the same trajectories, and PF-CCT adds a correction
+computed along them.  We describe both for two electronic states, the case
+treated here, with the initial state $|1\rangle\langle1|$ and the initial
+nuclear Wigner function $\rho_n(R,P)$.
+
+\emph{Variables.}  The mapping Hamiltonian and the projected observables
+depend on the mapping variables only through the products
+$a_\lambda^*a_{\lambda'}$.  The trajectories are therefore integrated in the
+total action $n_1+n_2$, which the PBME flow conserves, the three components of
+the vector $(2\,{\rm Re}\,a_1^*a_2,\,2\,{\rm Im}\,a_1^*a_2,\,n_1-n_2)$, which
+precesses about the direction set by the traceless part of $h(R)$ like a
+classical Bloch vector, and the nuclear variables $(R,P)$.  The overall phase
+of the oscillators drops out.
+
+\emph{Initial conditions.}  Draw $(R,P)$ from $\rho_n$ and a phase $\theta_0$
+uniformly in $[0,\pi/2)$.  Place the occupied oscillator on the circle
+$n_1=n_1^*$ and the unoccupied one on $n_2=\tfrac14$, with the relative phases
+$\theta=\theta_0+k\pi/2$, $k=0,\dots,3$.  The four phase points share the
+nuclear variables and form a quarter-turn orbit.  We use $n_1^*=\tfrac32$, the
+action of the occupied oscillator in the usual focused
+sampling;\cite{bonella2003} any $n_1^*>\tfrac14$ gives the QCLE after division
+by the constant $C$ of Eq.~\eqref{eq:S-exact}.  With more than two states,
+every unoccupied oscillator is placed on $n^*=\tfrac14$, where $c_1(n^*)$
+vanishes, and the relative phases are drawn independently, so that the singly
+excited block again contains only the initial state.
+
+\emph{PF-PBME.}  Integrate Hamilton's equations for $H_m$ with the classical
+fourth-order Runge--Kutta method on a uniform time grid that contains the
+output times.  The estimate of an observable at time $t$ is the mean over the
+trajectories of its projected symbol $(2\pi\hbar)^N\phi\sum_{ab}O_{ab}\Pi_{ba}$
+at the point reached at $t$, divided by $C$; on the ring this is \Meq{eq:harmonics}.
+The phases may be drawn independently for each trajectory, because the mean
+over a uniform phase equals the mean over orbits.
+
+\emph{Correction.}  For PF-CCT the forward integration also stores the states
+at the grid points and at the midpoints of the steps.  For each output time $t$
+and each phase point, set the gradient, Hessian and third-derivative tensor of
+the projected symbol at the final point $X_t$, and integrate their backward
+equations (Sec.~\ref{sec:S10-first}) from $s=t$ to $s=0$ along the stored
+trajectory with the same Runge--Kutta scheme.  At each grid point the
+integrand $g_{t-s}(X_s)$ is a linear combination of these tensors, with
+coefficients given by the derivatives of $\HH$ that define $i\cL_m'$ and, on
+the ring, by the derivatives of the Gaussian factor $\phi$ of the projected
+symbol.  The integral over $s$ is evaluated with Simpson's rule on the same
+grid.  Each output time needs its own backward pass, and propagating the
+third-derivative tensor makes the cost of a step grow as the fourth power of
+the dimension of phase space.
+
+\emph{Estimate and certification.}  The PF-CCT estimate is the PF-PBME mean
+over an independent set of trajectories plus the mean correction over the
+orbits, each orbit contributing the average of its four corrections; the two
+standard errors add in quadrature (Sec.~\ref{sec:S10-stats}).  Before an
+estimate is used, the distribution of the orbit corrections is checked: the
+Kish size must be at least $20$, or, for the dual avoided crossing, the tail
+check must pass.  The same orbits give $b_2$, and with it the closure bound
+$\beta$ for PF-PBME and PF-CCT and their ratio $\Lambda$, which shows whether
+the correction has reduced the leakage (Sec.~\ref{sec:S10-bound}).
+
+\emph{Conditional estimator.}  When the corrections are heavy-tailed, the
+orbit mean cannot be certified.  The conditional estimator of
+Sec.~\ref{sec:S12-traj} then replaces the random sampling of the variable
+along which the tail arises, the momentum $P_x$ for the conical-intersection
+model, by a quadrature concentrated where the trajectories are most sensitive
+to their starting point.  It removes the variance that this variable
+contributes, but it cannot repair a failure of the first-order expansion
+itself.
+
+\emph{Practical guidance.}  (i) The time step of the orbits should be checked
+by halving it; in our calculations this changed the mean corrections by much
+less than the tolerance wherever the estimates were certified
+(Secs.~\ref{sec:S11} and \ref{sec:S12-traj}).  (ii) For smooth passages
+through a coupling region, as in the dual avoided crossing, the correction is
+reliable while the excess coupling acts briefly; it degrades when the packet
+lingers in the coupling region, where effects of second order in $i\cL_m'$
+grow.  (iii) For motion over a barrier with the instability exponent
+$\lambda_b$, the correction held up to $\lambda_bt\approx\revHorizonValid$ and
+failed by $\lambda_bt\approx\revHorizonFail$ in our model
+(Sec.~\Mref{sec:horizon}); we recommend trusting it for a few instability times
+only.  (iv) The loss of certification of the orbit estimates and an increase
+of the closure bound both signal failure, and in our calculations the first
+came before the correction failed.  Neither certifies accuracy.  (v) Table~\ref{tab:cost}
+and Table~\Mref{tab:summary} compare the costs of the methods.
+
+\subsection{Phase harmonics and the closure bound}
+\label{sec:S10-bound}
+
+At fixed nuclear variables and overall phase, expand any trajectory estimate
+in harmonics of the relative phase, $u(\theta)=\sum_mc_me^{im\theta}$.  The
+average over a quarter-turn orbit is
+\begin{equation}
+\frac14\sum_{k=0}^3u(\theta_0+k\pi/2)=\sum_{m\equiv0\,(4)}c_me^{im\theta_0},
+\end{equation}
+whose mean over a uniform $\theta_0$ is $c_0$, the mean of $u$ itself: the
+orbit is unbiased for any dynamics.  For the exact dynamics only $m=0,\pm1$
+occur, and the orbit average equals $c_0=O_{11}$ for every $\theta_0$.  In
+the same way $b_2=\sum_{m\equiv2\,(4)}c_me^{im\theta_0}$, and Parseval's
+theorem gives
+\begin{equation}
+\frac1{2\pi}\int_0^{2\pi}d\theta_0\,b_2^2=\sum_{m\equiv2\,(4)}|c_m|^2
+\le\sum_m|c_m-c_m^{\rm exact}|^2
+=\frac1{2\pi}\int_0^{2\pi}d\theta\,(u-u_{\rm exact})^2,
+\end{equation}
+because $c_m^{\rm exact}=0$ for $|m|\ge2$.  Averaging over the remaining
+initial variables gives \Meq{eq:beta}.
+
+The orders of the short-time growth of $\beta$ follow from counting how often
+$i\cL_m'$ acts and what it needs.  The harmonic content of the PBME estimate
+with $|m|=2$ equals that of
+$-\int_0^tds\,e^{i\cL_m^{\PB}(t-s)}\,i\cL_m'\,e^{i\cL_ms}O$, written for
+observables.  A subsystem observable does not depend on $P$, so
+$i\cL_m'O=0$.  One application of the Liouvillian rotates the mapping
+variables with $h(R)$ and introduces a dependence on $R$ but not on $P$, so
+$i\cL_m'(i\cL_mO)=0$ as well.  The second application turns the dependence on
+$R$ into one on $P$ through the term $(P/M)\partial_R$, and
+$i\cL_m'(i\cL_m)^2O$ is in general nonzero.  The integrand therefore starts
+at order $s^2$, and the integral at order $t^3$.  Since $i\cL_m'$ differentiates
+twice in the mapping variables, it turns a quadratic polynomial times $\phi$
+into a quartic one, which contains the harmonics $\pm2$; hence $\beta$ grows
+as $t^3$ for the PBME.  For CCT the remainder contains $i\cL_m'$ twice,
+\begin{equation}
+-\int_0^tds\,e^{i\cL_m^{\PB}(t-s)}\,i\cL_m'
+\int_0^sds'\,e^{i\cL_m^{\PB}(s-s')}\,i\cL_m'\,e^{i\cL_ms'}O.
+\end{equation}
+The inner factor $i\cL_m'e^{i\cL_ms'}O$ is of order $s'^2$ and, having been
+differentiated once in $P$, does not depend on $P$ at that order.  The outer
+$i\cL_m'$ needs a dependence on $P$ again, which the propagation from $s'$ to
+$s$ supplies at first order in $s-s'$.  The leading term is therefore
+proportional to $\int_0^tds\int_0^sds'\,s'^2(s-s')=t^5/60$, and $\beta$ grows
+as $t^5$ for CCT.  A symbolic expansion to fourth order in $t$ confirms both
+statements up to that order: the PF-PBME estimates acquire the harmonics $\pm2$
+at order $t^3$, and the PF-CCT estimates acquire none.
+
+\subsection{Estimators and rules of assessment}
+\label{sec:S10-stats}
+
+PF-CCT adds the mean correction of $N_o$ quarter-turn orbits, $\bar g$, to the
+PF-PBME mean over an independent set of trajectories.  Its standard error is
+$(s_{\rm PF}^2+s_g^2)^{1/2}$, where $s_g$ is the standard error of the mean of
+the orbit corrections $g_j$.  This error is meaningful only if the second
+moment of the corrections is not carried by a few orbits, and we check this
+in two ways.  The effective sample size of Kish,\cite{kish1965}
+$n_{\rm eff}=(\sum_jg_j^2)^2/\sum_jg_j^4$, equals $N_o$ when all $|g_j|$ are
+equal and approaches one when a single orbit dominates; it is used, with the
+threshold $20$, for the conical-intersection model.  For the dual avoided
+crossing, whose rules were registered earlier, the corrections pass if the
+largest orbit carries at most a tenth of $\sum_jg_j^2$ and if at least $5\%$
+of the orbits are needed to make up $99\%$ of it.  Tail indices are estimated
+with the estimator of Hill\cite{hill1975} from the $k$ largest $|g_j|$,
+$\hat\alpha=[k^{-1}\sum_{i=1}^k\ln(|g|_{(i)}/|g|_{(k+1)})]^{-1}$, where
+$|g|_{(1)}\ge|g|_{(2)}\ge\dots$ are the ordered values.
+
+The categories A, B and U against a reference are those of
+Sec.~\Mref{sec:methods-compare}.  The comparison of PF-CCT with PF-PBME uses
+the joint distribution of the two errors $(e_P,e_C)$, which share the PF-PBME
+mean.  A change is resolved if the $95\%$ joint confidence region, widened by
+the uncertainty $u$ of the reference, touches neither of the lines
+$|e_C|=|e_P|$, that is, if
+$|e_C-e_P|>r\,\sigma(e_C-e_P)$ and $|e_C+e_P|>r\,\sigma(e_C+e_P)+2u$ with
+$r=(-2\ln0.05)^{1/2}=2.4477$.  A resolved change is an improvement (I) if
+$|e_C|<|e_P|$ and a deterioration (W) otherwise.  An unresolved change is
+labelled E if $|e_C|+r\,s_C+u\le\revEps$, so that both errors are within the
+tolerance, N if the correction itself is negligible on the scale of the
+tolerance, and U otherwise; X marks a correction that fails its tail check.
+
+The closure bound is compared on the same orbits.  With $\beta_{\rm PF}$ and
+$\beta_{\rm CCT}$ the root-mean-square values of $b_2$ for PF-PBME and PF-CCT,
+$\Lambda=\beta_{\rm CCT}^2/\beta_{\rm PF}^2$, and a $95\%$ percentile interval
+is obtained from $2000$ resamples of the orbits.  The leakage is called
+reduced if the interval lies below one, increased if it lies above one, and
+inconclusive otherwise; it is negligible if both values of $\beta$ are below
+$10^{-6}$, and uncertified if the Kish size of either set of $b_2$ values is
+below $20$.  A combination of incident momentum and time is flagged if the
+leakage of any of $\rho^{22}$, $\mathrm{Re}\,\rho^{12}$ and
+$\mathrm{Im}\,\rho^{12}$ is increased.  All of these rules were fixed before
+the corresponding calculations.
+
+% =====================================================================
+\section{Closure-corrected trajectories for the dual avoided crossing}
+\label{sec:S11}
+
+\emph{Calculations.}  For each incident momentum the PF-PBME mean is taken
+from $\revTullyPfN$ trajectories and the correction from between
+$\revTullyOrbitsMin$ and $\revTullyOrbitsMax$ quarter-turn orbits, with
+independent random numbers.  At $P_0=10$ and $20$ the $\revTullySrcEF$
+registered estimates come from the earlier registered
+calculations with the same representation; the orbits of the closure-bound
+study recompute the same combinations independently and agree with them to
+within $\revTullyRepZmax$ combined standard errors.  At $P_0\ge30$ the
+estimates come from the orbits of the closure-bound study.  Halving the time step
+of the orbit integration changes the mean corrections by at most
+$\revTullyRefineMax$ over all combinations and observables.
+
+\emph{Reference and its uncertainty.}  The reference is the Strang solution of
+Sec.~\ref{sec:S6}.  Its uncertainty from refinement is at most
+$\numUncAll$ (Table~\ref{tab:convergence}); the more conservative bound
+$u_{\rm ref}$ of Sec.~\ref{sec:S6-summary} is at most $\revUrefMax$.  The
+categories of the registered estimates are the same for $u=0$ and for
+$u=u_{\rm ref}$, because no estimate lies closer than $\revTullyMarginMin$ to
+the boundary of its category.
+
+\emph{Tail check.}  The corrections pass the tail check of
+Sec.~\ref{sec:S10-stats} at $\revTullyTailPass$ of the $\revTullyCells$
+combinations.  At \revTullyTailFailCell{} a single orbit carries
+$\revTullyTailFailShare$ of the second moment, and the comparison with
+PF-PBME is therefore not assessed.  The correction there is only
+$\revTullyTailFailCorr$, so the category of this estimate is that of PF-PBME.
+
+\emph{Coherences and the upper adiabatic population.}
+Figure~\ref{fig:S-coherence} shows the coherences of all methods and their
+errors relative to the QCLE at the ten output times of each incident momentum.
+At the registered combinations no coherence estimate of PF-CCT is in error;
+the unresolved ones lie mostly at $P_0=10$, where the standard errors of the
+coherences are largest.  The upper adiabatic population remains in error at
+$\revTullyUpCatB$ registered combinations.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.72\textwidth]{figures/paper_figS_coherence_s3.pdf}
+\caption{\label{fig:S-coherence}Dual avoided crossing: electronic coherence
+against time for the six incident momenta.  In each block, upper panel, real
+part of $\rho^{12}$; middle panel, imaginary part; lower panel, errors of both
+parts relative to the QCLE, on a scale that is linear within $\pm\revEps$ and
+logarithmic outside.  Full quantum dynamics (black line); QCLE from the
+Hermite-coefficient propagation (circles); projected-density PBME (thick
+line), whose errors (solid, real part; dashed, imaginary part) are taken
+relative to the Strang solution at shared instants, with bands of two standard
+errors and bars at the shared instants nearest to $kT/10$; PF-PBME (open
+diamonds) and PF-CCT (filled squares) with bars of two standard errors; the
+grey band marks the tolerance.}
+\par\smallskip{\footnotesize Alt text: six blocks of three panels, one block per
+incident momentum, showing the real and imaginary parts of the coherence
+against time and their errors; the PBME errors leave the grey tolerance band
+during and after the passage through the coupling region, and the PF-CCT
+symbols stay closest to zero.}
+\end{figure*}
+
+\emph{Closure bound.}  Over the $\revTullyAllCells$ output times the bound
+flags \revTullyFlaggedCells{}.  None of these estimates is accurate.  The
+estimates that are in error or unresolved without being flagged are those at
+\revTullyUnflaggedCells{}.  At $P_0=30$ the first-order correction thus
+leaves a residual error that the bound does not detect, which is why we
+describe it as a detector of failure and not as a certificate of accuracy.
+
+% =====================================================================
+\section{Conical-intersection model}
+\label{sec:S12}
+
+\subsection{Design}
+\label{sec:S12-design}
+
+The parameters of \Meq{eq:ci-model} were fixed before any calculation from
+dimensionless requirements: a barrier of two vibrational quanta of the wells,
+$V^\ddagger=2\hbar\omega_x$; a transverse frequency
+$\omega_y=\omega_x/2$; an initial packet centred two transverse widths off
+the seam, $R_{y0}=2\sigma_y$ with $\sigma_y=(2M\omega_y/\hbar)^{-1/2}
+=\revCIsigmaY$; and a mean energy $2.5\,V^\ddagger$.  The transverse coupling
+$\lambda$ was chosen so that a classical Landau--Zener
+estimate\cite{zener1932} gives the diabatic transition probability
+$\revCIlzP$ for a passage through the seam at $R_y=2\sigma_y$,
+\begin{equation}
+\exp\!\Bigl[-\frac{2\pi\,(\lambda R_y)^2}{\hbar\,|2\kappa|\,v}\Bigr]
+=\frac12,\qquad v=\Bigl(\frac{2(E-V^\ddagger)}{M}\Bigr)^{1/2},
+\label{eq:S-lz}
+\end{equation}
+where $2\kappa$ is the difference of the diabatic slopes along $R_x$ and $v$
+the velocity at the barrier top for $E=2.5\,V^\ddagger$, $v=\revCIlzV$; the
+parameters of Sec.~\Mref{sec:model-ci} satisfy Eq.~\eqref{eq:S-lz} to better than
+one percent.  The motion along $R_y$ is not a spectator: in the exact
+quantum dynamics the mean values of $R_y$ on the two diabatic states differ
+by up to $\revCIvtwoDy\,\sigma_y$, and the energy in the $R_y$ mode changes
+by up to $\revCIvtwoDE\,\hbar\omega_y$.
+
+\subsection{Reference solutions}
+\label{sec:S12-ref}
+
+\emph{Quantum dynamics.}  The split-operator solution on $256\times128$
+points with the time step $\revCIqmDt$ was compared with three variants: twice the
+number of points in each direction, half the time step, and a box larger by half
+at equal spacing.  The largest change of an observable is $\revCIuQM$ over
+the whole propagation, the norm drifts by $\revCIqmNorm$, and the density
+within one cell of the box edges stays below $\revCIqmBmass$.
+
+\emph{QCLE.}  The Strang solution of Sec.~\Mref{sec:methods-ref} was first
+obtained on a base grid of $96\times40\times64\times40$ points in
+$(R_x,R_y,P_x,P_y)$.  Three variants of this grid and a run with half the time step
+change the observables by at most $\revCIbaseU$ up to $t=\revCIbaseWindow$;
+later, the density reaches the edges of the box and the variants separate.  The
+Hermite-coefficient propagation on the same base grid agrees with the Strang
+solution to $\revCIghQcleMax$ in every observable up to $t=\revCIghT$, which
+tests the two solvers but not the grid; changing its grid changes the
+observables by at most $\revCIghGridChange$ up to $t=\revCIbaseWindow$.  The
+reference used beyond $t=\revCIbaseWindow$ was therefore recomputed on grids
+with $256$, $320$ and $448$ points along $R_x$ and $192$, $240$ and $336$
+along $P_x$, with the time step $\revCIqcleDt$.  Reducing the number of points
+along $R_y$ and $P_y$ from $32$ to $24$ changes the observables by at most
+$\revCIgateY$, below the registered limit $\revCIgateYlimit$, and the finest
+grid uses $24$.  The uncertainty of the finest solution adds three terms: the
+largest difference from the two coarser grids, taken as a running maximum
+over seven recorded instants; the time-step error estimated on the coarsest
+of the three grids; and the change from $32$ to $24$ points along $R_y$ and
+$P_y$.  The reference is used up to $t=\revCIqcleWindow$, the last recorded
+instant before this uncertainty first exceeds $\revCIuWindow$ (for
+$\mathrm{Im}\,\rho^{12}$, at $t=\revCIfirstExceedIm$).  Within this window
+the uncertainty is at most $\revCIuWinPtwo$ for $\rho^{22}$, $\revCIuWinRe$
+and $\revCIuWinIm$ for the real and imaginary parts of $\rho^{12}$,
+$\revCIuWinUp$ for the upper adiabatic population, and $\revCIuWinRight$ for
+the population of the right well.  On the finest grid the density within one
+cell of the edges stays below $\revCIsentXFine$ in $R_x$ and
+$\revCIsentPxFine$ in $P_x$, and the trace drifts by $\revCItrace$ or less.
+The finest solution agrees with an extrapolation from the earlier grids
+within the combined uncertainties at all $\revCIextN$ comparisons, and with
+the base-grid solution up to $t=\revCIbaseWindow$ to $\revCIthreeMaxUp$ in the
+upper adiabatic population and $\revCIthreeMaxOther$ in the other
+observables.
+
+\emph{QCLE and exact quantum dynamics.}  The registered test of the QCLE
+against exact quantum dynamics subtracts the uncertainty of the reference
+from the largest difference and compares the result with $0.05$.  The
+largest excess is $\revCIdOne$, for the population of the right well at
+$t=\revCIdOneT$, so that by this rule the QCLE fails for this model by a
+small margin.  The electronic observables differ by much less
+(Sec.~\Mref{sec:ci-results}).
+
+\emph{Positivity.}  The negative weight of a marginal, for example
+$\int dR_x\,\max[-\rho^{11}(R_x),0]$ for the distribution of diabatic state $1$
+along $R_x$, was evaluated on the grids with $256$ and $320$ points along
+$R_x$.  The value on the finer grid is reported, with the difference between
+the two grids as its uncertainty; it is called resolved if it exceeds both
+twice this uncertainty and $10^{-4}$.  For state $1$ along $R_x$ the negative
+weight is resolved from $t=\revCInegOneXFirst$ and reaches $\revCInegOneX$ at
+$t=\revCInegOneXT$; for state $2$ along $P_x$ it reaches $\revCInegTwoPx$ at
+$t=\revCInegTwoPxT$.  The negative weights of the other two marginals,
+$\revCInegTwoX$ for state $2$ along $R_x$ at $t=\revCInegTwoXT$ and
+$\revCInegOnePx$ for state $1$ along $P_x$ at $t=\revCInegOnePxT$, are of the
+same size, the latter not resolved by the grids.  The quantum marginals are
+non-negative by construction; only the reduced Wigner function in
+$(R_x,P_x)$ has negative parts, of weight up to $\revCIqmNegWigner$, against
+$\revCIqcleNegWigner$ for the QCLE.
+
+\subsection{Trajectory calculations}
+\label{sec:S12-traj}
+
+Table~\ref{tab:cost} lists the wall time and memory of every calculation for
+this model.
+
+\begin{table}[t]
+\caption{\label{tab:cost}Wall time and peak memory of the calculations for the
+conical-intersection model on one workstation with two physical cores.  The
+Hermite-coefficient propagation ran on two grids to $t=\revCIghT$; all other
+calculations to $t=\revCIT$, the conditional estimator to $t=\revCIlineLast$.}
+\begin{ruledtabular}
+\begin{tabular}{lrr}
+Calculation & Wall time (h) & Memory (GB)\\
+\colrule
+Exact quantum, four grids & $\revCostQMh$ & $\revCostQMGB$\\
+QCLE, finest grid & $\revCostQXh$ & $\revCostQXGB$\\
+Hermite coefficients, two grids & $\revCostGHh$ & $\revCostGHGB$\\
+PBME & $\revCostPBh$ & $\revCostPBGB$\\
+PF-PBME & $\revCostPFh$ & $\revCostPFGB$\\
+PF-CCT, orbits & $\revCostPQh$ & $\revCostPQGB$\\
+PF-CCT, conditional & $\revCostASixh$ & $\revCostASixGB$\\
+\end{tabular}
+\end{ruledtabular}
+\par\smallskip{\footnotesize Alt text: a table of the wall time and peak memory of each calculation for the conical-
+intersection model; the QCLE grid solution and the Hermite-coefficient
+propagation take tens of hours and several gigabytes, exact quantum dynamics
+minutes, and the trajectory methods minutes to under a day with well under a
+gigabyte.}
+\end{table}
+
+\emph{PBME and PF-PBME.}  The PBME uses $\revCIpbN$ trajectories with the
+time step $\revCIpbDt$.  Halving the time step changes no observable by more than
+$\revCIpbDtRatio$ standard errors, where, as in Sec.~\ref{sec:S6}, the change
+is bounded from above by $|d|+1.96\,s_d$.  PF-PBME uses $\revCIpfN$
+trajectories.
+
+\emph{Orbit estimator.}  PF-CCT uses $\revCIorbits$ quarter-turn orbits.
+Halving the time step of the orbits changes the mean corrections by at most
+$\revCIrefineMax$ at the times where the estimate is certified.  At later
+times the largest change reaches $\revCIrefineAll$: single orbits that dwell
+at the barrier top become so sensitive to their starting points that
+neither the time-step test nor the sampling can resolve their corrections
+(Sec.~\Mref{sec:horizon}).  At the registered output times Kish's effective
+size falls below $20$ from $t=440$ on, and these estimates are not assessed;
+with the denser output described below it does so after
+$t=\revCIorbitCertLast$ for the coherences and after
+$t=\revCIorbitCertLastMax$ for $\rho^{22}$.
+
+\emph{Conditional estimator.}  The large corrections come from narrow ranges
+of initial conditions that lead to long dwells at the barrier top.  Instead
+of sampling these ranges at random, the conditional estimator draws the
+initial variables other than $P_x$ at random and integrates the correction
+over $P_x$ along each such line by quadrature.  Along a line the trajectories
+that dwell longest at the barrier top are located first, and Gauss--Legendre
+nodes are concentrated towards each of them on a logarithmic scale, with
+$\revCIaSixNv$ nodes per panel.  The estimate is the mean over $\revCIaSixDraws$
+random lines, and its standard error comes from the spread between lines.
+The integral over $P_x$ along a line is a conditional expectation of the
+correction, so the estimator is unbiased; it removes the part of the
+variance that comes from the sampling of $P_x$, which is where the heavy tail
+originates.  At the $\revCIlineN$ times between $t=\revCIlineFirst$ and
+$\revCIlineLast$ it gives the estimates of Fig.~\Mref{fig:ci}.  Of the
+$\revCIaSixCells$ combinations of time and observable, $\revCIaSixQcleA$ are
+accurate against the QCLE, $\revCIaSixQcleB$ is in error and $\revCIaSixQcleU$
+are unresolved (Sec.~\Mref{sec:ci-results}).  Against exact quantum dynamics,
+which also contains the error of the QCLE itself, they are accurate at
+$\revCIaSixQmA$, in error at $\revCIaSixQmB$ and unresolved at
+$\revCIaSixQmU$ of the $\revCIaSixCells$ combinations, against
+$\revCIaSixPfQmA$, $\revCIaSixPfQmB$ and $\revCIaSixPfQmU$ for PF-PBME.
+
+\emph{Denser output times.}  The registered PF-PBME and orbit calculations
+record every $11$ time units only up to $t=330$.  For Fig.~\Mref{fig:ci} we
+repeated them with the same draws, configuration and code, recording every
+$11$ time units up to $t=495$.  Because the trajectories do not depend on the
+list of output times, the values at the $\revDenseNcells$ shared combinations
+of time and observable must agree with the registered ones, and they do to
+within $\revDenseRepro$.  The orbit estimates stay certified up to
+$t=\revCIorbitCertLast$ for the coherences and $t=\revCIorbitCertLastMax$ for
+$\rho^{22}$, and the $\revDenseCctCert$ new certified estimates are all
+unresolved.  The conditional estimator was evaluated at $t=418$, $440$, $462$
+and $484$ on $\revCondDraws$ of the $\revCIaSixDraws$ lines of the registered
+calculation, those of the first six of its twelve units.  The draws are the
+same, the corrections of each line at $t=440$ agree with the registered ones
+to within $\revCondLineDiff$, the difference coming only from the placement of
+the quadrature nodes, which depends on the list of times, and the estimate at
+$t=440$ agrees with the registered one within $\revCondZ$ combined standard
+errors.  Figure~\Mref{fig:ci} shows the new estimates at $t=418$, $462$ and
+$484$ and the registered one at $t=440$.  Against the QCLE the new estimates
+are accurate at $\revCondA$, in error at $\revCondB$ and unresolved at
+$\revCondU$ of their $\revCondCells$ combinations of time and observable.
+
+\subsection{Origin of the time horizon}
+\label{sec:S12-horizon}
+
+\emph{Sensitivity of the flow.}  The sensitivity matrix of
+Fig.~\Mref{fig:horizon}(a) is the tangent map of the PF-PBME flow in
+variables scaled by the widths of the initial distribution, so that its norm
+measures the stretching of an initially round cloud of trajectories.  Each
+control case uses $10^5$ trajectories.  DW0 switches off the electronic
+coupling, DWshift moves the seam of the intersection away from the barrier
+top while keeping the barrier, PBME uses the initial distribution of the
+PBME, and HOX replaces the double well along $R_x$ by a harmonic potential
+while keeping the intersection.  The growth rates quoted in
+Sec.~\Mref{sec:horizon} are fitted to $\ln\langle\|J\|^3\rangle$ between
+$t=220$ and $660$.
+
+\emph{Reduced double-well model.}  The model of Fig.~\Mref{fig:horizon}(c)
+keeps only the coordinate $R_x$ and the potential of \Meq{eq:ci-model}
+without the electronic terms.  Its Wigner function obeys the classical
+Liouville equation plus the third-order Moyal term
+$-\hbar^2\beta R_x\partial_{P_x}^3$, which plays the role of the excess
+coupling.  The first-order term in this perturbation is evaluated along
+classical trajectories, with the same third-order sensitivities as CCT, by
+deterministic quadrature over the initial Wigner function at three
+resolutions, and is compared with the difference between the exact quantum
+and the classical expectation values.  As a control of the machinery, the
+same calculation for a perturbation with a first derivative in $P_x$ agrees
+with the finite-difference response of the perturbed classical dynamics to
+within $\revLeanKoneControl\%$ up to $t=660$.  The failure of the third-order
+case at later times is therefore a failure of the first-order expansion, not
+of its numerical evaluation.

@@ -1,0 +1,22 @@
+{
+ "reproduction_check_P10_d050_vs_archive": {
+  "rho22": 9.955686448848144e-17,
+  "rho22_sem": 9.990923019453923e-17,
+  "up": 9.920449878242366e-17,
+  "re": 9.974659986866641e-17,
+  "im": 9.996344030316351e-17,
+  "focused_rho22": 1.4654943925052066e-14
+ },
+ "inputs_sha256": {
+  "revision_v6/13_PIPELINE_RESULTS/REV3/pbme_projected_P010_d050.csv": "1d700115ba9ca127e2406d35fc89c7a5b6d93456212b92f204cc8efa7de85865",
+  "revision_v6/13_PIPELINE_RESULTS/REV3/pbme_focused_P010_d050.csv": "13317778c80410d789456be6f179aeaedaa3b4e880b0fe35713d215a700e21f1",
+  "revision_v6/13_PIPELINE_RESULTS/REV3/pbme_projected_P010_d0125.csv": "c1b764e4d224d563755b07a92098c7f06bd9fd9e0153a4503e677e1ca3c8463b",
+  "revision_v6/13_PIPELINE_RESULTS/REV3/pbme_focused_P010_d0125.csv": "77d130d44db7670cebce950afbbe8f1e0760c3185a2fcdb61c98b637d0b8eb9c"
+ },
+ "outputs": [
+  "paper_fig3_populations.pdf",
+  "paper_fig3_populations.png",
+  "paper_fig_phasespace.pdf",
+  "paper_fig_phasespace.png"
+ ]
+}

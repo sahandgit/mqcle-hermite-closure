@@ -1,0 +1,160 @@
+% =====================================================================
+%  The Journal of Chemical Physics -- REVTeX 4-2
+%  Every measured number is a macro from paper_values.tex, written by
+%  scripts/15_paper_values.py from results/raw.  Do not type numbers.
+% =====================================================================
+\documentclass[aip,jcp,amsmath,amssymb,reprint,floatfix,nofootinbib]{revtex4-2}
+
+\usepackage{graphicx}
+\usepackage{bm}
+\usepackage{color}
+\usepackage{tikz}
+\usepackage{url}
+\usetikzlibrary{arrows.meta,positioning,calc}
+
+\newcommand{\bh}{\bar h}
+\newcommand{\cL}{\mathcal L}
+\newcommand{\cX}{\mathcal X}
+\newcommand{\cV}{\mathcal V}
+\newcommand{\cF}{\mathcal F}
+\newcommand{\cT}{\mathcal T}
+\newcommand{\HH}{\mathbb H}
+\newcommand{\JJ}{\mathbb J}
+\newcommand{\PB}{\mathrm{PB}}
+\newcommand{\He}{\mathrm{He}}
+\newcommand{\rt}{\widetilde\rho}
+\newcommand{\n}{\bm n}
+\newcommand{\m}{\bm m}
+\newcommand{\e}{\bm e}
+\newcommand{\cc}{\bm c}
+\newcommand{\Tr}{\operatorname{Tr}}
+% double-struck one (REVTeX's \openone), reduced in script styles
+\newcommand{\one}{\mathchoice{\openone}{\openone}{\scalebox{0.72}{$\openone$}}{\scalebox{0.55}{$\openone$}}}
+\newcommand{\wick}[1]{\mathopen{:}#1\mathclose{:}}
+\newcommand{\needs}[1]{\textbf{[#1]}}
+\newsavebox{\ladderbox}
+
+\setcounter{topnumber}{3}
+\setcounter{totalnumber}{5}
+\renewcommand{\topfraction}{0.9}
+\renewcommand{\textfraction}{0.08}
+\renewcommand{\floatpagefraction}{0.75}
+\setcounter{dbltopnumber}{3}
+\renewcommand{\dbltopfraction}{0.9}
+\renewcommand{\dblfloatpagefraction}{0.75}
+\tolerance=800
+\raggedbottom
+\emergencystretch=1.5em
+\hyphenation{quantum-classical Liou-ville Her-mite map-ping Pois-son}
+
+\usepackage{xr}
+\externaldocument[S-]{supplementary_material}
+
+\input{paper_values}
+\input{paper_values_rev}
+
+\begin{document}
+
+\title{Exact Gaussian--Hermite closure of the mapping quantum--classical
+Liouville equation}
+
+\author{Sahand Nikzat}
+\email{sahand.nikzat@mail.utoronto.ca}
+\thanks{ORCID: \url{https://orcid.org/0009-0000-4224-4482}}
+\affiliation{Chemical Physics Theory Group, Department of Chemistry,
+University of Toronto, 80 St.\ George Street, Toronto, Ontario M5S 3H6,
+Canada}
+\author{Ali Nassimi}
+\email{anasimi@gmail.com}
+\thanks{ORCID: \url{https://orcid.org/0000-0002-2639-0962}}
+\affiliation{Independent Researcher, St. John's, Newfoundland and Labrador,
+Canada}
+\author{Rony Modak Parai}
+\email{ronyparai176@gmail.com}
+\thanks{ORCID: \url{https://orcid.org/0009-0000-9785-6216}}
+\affiliation{Chemical Physics Theory Group, Department of Chemistry,
+University of Toronto, 80 St.\ George Street, Toronto, Ontario M5S 3H6,
+Canada}
+
+\date{Revised version, December 2026}
+
+\begin{abstract}
+Trajectory methods for nonadiabatic dynamics must retain electronic coherence and the electronic back reaction on the nuclei. In the Meyer--Miller--Stock--Thoss mapping form of the quantum--classical Liouville equation, part of this back reaction resides in an excess coupling term. Dropping it gives the Poisson bracket mapping equation, solvable with independent trajectories but leaking out of the physical subspace. We expand mapping densities in Hermite functions about the Gaussian common to all physical densities and show that the excess coupling cancels the part of the back-reaction force that raises the Hermite order, so the full dynamics closes on finite sets of Hermite-coefficient equations. Guided by the closure, closure-corrected trajectories start on rings of fixed oscillator action, are read with projected observables, and carry the leading effect of the excess coupling along each trajectory, without a phase-space grid. For Tully's dual avoided crossing, starting on the rings removes much of the Poisson bracket error, and the correction most of the rest. For a conical intersection on top of a double-well barrier, where the quantum--classical equation itself departs from exact quantum dynamics and loses positivity, the corrected trajectories follow it until unstable motion at the barrier top, not the intersection, makes the correction fail.
+\end{abstract}
+
+\maketitle
+
+\input{sections_s2/sec1_intro}
+\input{sections_s2/sec2a_theory}
+\input{sections_s2/sec2b_theory}
+\input{sections_s2/sec3_cct}
+\input{sections_s2/sec4_methods}
+\input{sections_s2/sec5_results}
+\input{sections_s2/sec6_discussion}
+\input{sections_s2/sec7_conclusion}
+
+% =====================================================================
+\section*{Supplementary material}
+% =====================================================================
+
+See the supplementary material for the normalization of the physical mapping
+density; the derivation of Eq.~\eqref{eq:mqcle-excess} from the Moyal product; the
+Hermite algebra behind Eqs.~\eqref{eq:raise}--\eqref{eq:RG}; the
+Poisson bracket approximation in both trace conventions; the computer-algebra
+verification; the numerical methods, their parameters and convergence, the
+four-field cross-check and its limits, the time step of the PBME at every
+momentum and the statistics of the PBME estimators; the closure tests and the
+phase-space densities and momentum distributions of the dual avoided crossing;
+the fourth-order defect rate, its relation to the PBME error and its
+estimation from trajectories; changes of mapping coordinates; the derivation of
+closure-corrected trajectories, of the projected-focused representation and of
+the closure bound, the reason why the PBME depends on how its trajectories are
+started and read, a step-by-step description of PF-PBME and PF-CCT with
+practical guidance, and the rules by which the estimates are assessed; the
+coherences and further results of the corrected trajectories for the dual
+avoided crossing; and the design, the reference solutions, the trajectory
+calculations and the costs for the conical-intersection model.
+
+\begin{acknowledgments}
+We thank the late Jeremy Schofield for his guidance throughout this work, and
+Raymond Kapral for discussions of the quantum--classical Liouville equation
+and its mapping representation.  The authors received no specific funding for
+this work.
+\end{acknowledgments}
+
+\section*{Author declarations}
+\subsection*{Conflict of interest}
+The authors have no conflicts to disclose.
+
+\subsection*{Author contributions}
+
+\textbf{Sahand Nikzat:} Conceptualization (lead); data curation (lead);
+formal analysis (lead); investigation (lead); methodology (lead); software
+(lead); validation (lead); visualization (lead); writing -- original draft
+(lead); writing -- review and editing (lead).
+
+\begin{samepage}
+\noindent\textbf{Ali Nassimi:}
+Formal analysis (supporting); validation (supporting); writing -- review and
+editing (supporting).
+\end{samepage}
+
+\begin{samepage}
+\noindent\textbf{Rony Modak Parai:}
+Formal analysis (supporting); validation (supporting); writing -- review and
+editing (supporting).
+\end{samepage}
+
+\section*{Data availability}
+
+The data that support the findings of this study are openly available in
+GitHub at \url{https://github.com/sahandgit/mqcle-hermite-closure}.  The
+repository contains the source code, the configuration files and the
+computer-algebra scripts that reproduce every symbolic and numerical
+statement reported here, together with the processed output of every
+calculation.  Field archives larger than the repository's file-size limit
+are available from the corresponding author upon reasonable request.
+
+\bibliography{references}
+
+\end{document}

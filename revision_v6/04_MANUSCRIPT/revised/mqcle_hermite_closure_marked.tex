@@ -1,0 +1,2650 @@
+% =====================================================================
+%DIF LATEXDIFF DIFFERENCE FILE
+%DIF DEL diff/old_main.tex        Wed Dec  2 11:04:17 2026
+%DIF ADD diff/new_main_flat.tex   Wed Dec  2 11:04:17 2026
+%  The Journal of Chemical Physics -- REVTeX 4-2
+%  Every measured number is a macro from paper_values.tex, written by
+%  scripts/15_paper_values.py from results/raw.  Do not type numbers.
+% =====================================================================
+\documentclass[aip,jcp,amsmath,amssymb,reprint,floatfix,nofootinbib]{revtex4-2}
+
+\usepackage{graphicx}
+\usepackage{bm}
+\usepackage{color}
+\usepackage{tikz}
+\usepackage{url}
+\usetikzlibrary{arrows.meta,positioning,calc}
+
+\newcommand{\bh}{\bar h}
+\newcommand{\cL}{\mathcal L}
+\newcommand{\cX}{\mathcal X}
+\newcommand{\cV}{\mathcal V}
+\newcommand{\cF}{\mathcal F}
+\newcommand{\cT}{\mathcal T}
+\newcommand{\HH}{\mathbb H}
+\newcommand{\JJ}{\mathbb J}
+\newcommand{\PB}{\mathrm{PB}}
+\newcommand{\He}{\mathrm{He}}
+\newcommand{\rt}{\widetilde\rho}
+\newcommand{\n}{\bm n}
+\newcommand{\m}{\bm m}
+\newcommand{\e}{\bm e}
+\newcommand{\cc}{\bm c}
+\newcommand{\Tr}{\operatorname{Tr}}
+% double-struck one (REVTeX's \openone), reduced in script styles
+\newcommand{\one}{\mathchoice{\openone}{\openone}{\scalebox{0.72}{$\openone$}}{\scalebox{0.55}{$\openone$}}}
+\newcommand{\wick}[1]{\mathopen{:}#1\mathclose{:}}
+\newcommand{\needs}[1]{\textbf{[#1]}}
+\newsavebox{\ladderbox}
+
+\setcounter{topnumber}{3}
+\setcounter{totalnumber}{5}
+\renewcommand{\topfraction}{0.9}
+\renewcommand{\textfraction}{0.08}
+\renewcommand{\floatpagefraction}{0.75}
+\setcounter{dbltopnumber}{3}
+\renewcommand{\dbltopfraction}{0.9}
+\renewcommand{\dblfloatpagefraction}{0.75}
+\tolerance=800
+\raggedbottom
+\emergencystretch=1.5em
+\hyphenation{quantum-classical Liou-ville Her-mite map-ping Pois-son}
+
+%DIF 50a50-52
+\usepackage{xr} %DIF > 
+\externaldocument[S-]{supplementary_material} %DIF > 
+ %DIF > 
+%DIF -------
+\input{paper_values}
+\input{paper_values_rev} %DIF > 
+%DIF PREAMBLE EXTENSION ADDED BY LATEXDIFF
+%DIF CFONT PREAMBLE %DIF PREAMBLE
+\RequirePackage{color}\definecolor{RED}{rgb}{1,0,0}\definecolor{BLUE}{rgb}{0,0,1} %DIF PREAMBLE
+\DeclareOldFontCommand{\sf}{\normalfont\sffamily}{\mathsf} %DIF PREAMBLE
+\providecommand{\DIFadd}[1]{{\protect\color{blue} \sf #1}} %DIF PREAMBLE
+\providecommand{\DIFdel}[1]{{\protect\color{red} \scriptsize #1}} %DIF PREAMBLE
+%DIF SAFE PREAMBLE %DIF PREAMBLE
+\providecommand{\DIFaddbegin}{} %DIF PREAMBLE
+\providecommand{\DIFaddend}{} %DIF PREAMBLE
+\providecommand{\DIFdelbegin}{} %DIF PREAMBLE
+\providecommand{\DIFdelend}{} %DIF PREAMBLE
+\providecommand{\DIFmodbegin}{} %DIF PREAMBLE
+\providecommand{\DIFmodend}{} %DIF PREAMBLE
+%DIF FLOATSAFE PREAMBLE %DIF PREAMBLE
+\providecommand{\DIFaddFL}[1]{\DIFadd{#1}} %DIF PREAMBLE
+\providecommand{\DIFdelFL}[1]{\DIFdel{#1}} %DIF PREAMBLE
+\providecommand{\DIFaddbeginFL}{} %DIF PREAMBLE
+\providecommand{\DIFaddendFL}{} %DIF PREAMBLE
+\providecommand{\DIFdelbeginFL}{} %DIF PREAMBLE
+\providecommand{\DIFdelendFL}{} %DIF PREAMBLE
+\newcommand{\DIFscaledelfig}{0.5}
+%DIF HIGHLIGHTGRAPHICS PREAMBLE %DIF PREAMBLE
+\RequirePackage{settobox} %DIF PREAMBLE
+\RequirePackage{letltxmacro} %DIF PREAMBLE
+\newsavebox{\DIFdelgraphicsbox} %DIF PREAMBLE
+\newlength{\DIFdelgraphicswidth} %DIF PREAMBLE
+\newlength{\DIFdelgraphicsheight} %DIF PREAMBLE
+% store original definition of \includegraphics %DIF PREAMBLE
+\LetLtxMacro{\DIFOincludegraphics}{\includegraphics} %DIF PREAMBLE
+\newcommand{\DIFaddincludegraphics}[2][]{{\color{blue}\fbox{\DIFOincludegraphics[#1]{#2}}}} %DIF PREAMBLE
+\newcommand{\DIFdelincludegraphics}[2][]{% %DIF PREAMBLE
+\sbox{\DIFdelgraphicsbox}{\DIFOincludegraphics[#1]{#2}}% %DIF PREAMBLE
+\settoboxwidth{\DIFdelgraphicswidth}{\DIFdelgraphicsbox} %DIF PREAMBLE
+\settoboxtotalheight{\DIFdelgraphicsheight}{\DIFdelgraphicsbox} %DIF PREAMBLE
+\scalebox{\DIFscaledelfig}{% %DIF PREAMBLE
+\parbox[b]{\DIFdelgraphicswidth}{\usebox{\DIFdelgraphicsbox}\\[-\baselineskip] \rule{\DIFdelgraphicswidth}{0em}}\llap{\resizebox{\DIFdelgraphicswidth}{\DIFdelgraphicsheight}{% %DIF PREAMBLE
+\setlength{\unitlength}{\DIFdelgraphicswidth}% %DIF PREAMBLE
+\begin{picture}(1,1)% %DIF PREAMBLE
+\thicklines\linethickness{2pt} %DIF PREAMBLE
+{\color[rgb]{1,0,0}\put(0,0){\framebox(1,1){}}}% %DIF PREAMBLE
+{\color[rgb]{1,0,0}\put(0,0){\line( 1,1){1}}}% %DIF PREAMBLE
+{\color[rgb]{1,0,0}\put(0,1){\line(1,-1){1}}}% %DIF PREAMBLE
+\end{picture}% %DIF PREAMBLE
+}\hspace*{3pt}}} %DIF PREAMBLE
+} %DIF PREAMBLE
+\LetLtxMacro{\DIFOaddbegin}{\DIFaddbegin} %DIF PREAMBLE
+\LetLtxMacro{\DIFOaddend}{\DIFaddend} %DIF PREAMBLE
+\LetLtxMacro{\DIFOdelbegin}{\DIFdelbegin} %DIF PREAMBLE
+\LetLtxMacro{\DIFOdelend}{\DIFdelend} %DIF PREAMBLE
+\DeclareRobustCommand{\DIFaddbegin}{\DIFOaddbegin \let\includegraphics\DIFaddincludegraphics} %DIF PREAMBLE
+\DeclareRobustCommand{\DIFaddend}{\DIFOaddend \let\includegraphics\DIFOincludegraphics} %DIF PREAMBLE
+\DeclareRobustCommand{\DIFdelbegin}{\DIFOdelbegin \let\includegraphics\DIFdelincludegraphics} %DIF PREAMBLE
+\DeclareRobustCommand{\DIFdelend}{\DIFOaddend \let\includegraphics\DIFOincludegraphics} %DIF PREAMBLE
+\LetLtxMacro{\DIFOaddbeginFL}{\DIFaddbeginFL} %DIF PREAMBLE
+\LetLtxMacro{\DIFOaddendFL}{\DIFaddendFL} %DIF PREAMBLE
+\LetLtxMacro{\DIFOdelbeginFL}{\DIFdelbeginFL} %DIF PREAMBLE
+\LetLtxMacro{\DIFOdelendFL}{\DIFdelendFL} %DIF PREAMBLE
+\DeclareRobustCommand{\DIFaddbeginFL}{\DIFOaddbeginFL \let\includegraphics\DIFaddincludegraphics} %DIF PREAMBLE
+\DeclareRobustCommand{\DIFaddendFL}{\DIFOaddendFL \let\includegraphics\DIFOincludegraphics} %DIF PREAMBLE
+\DeclareRobustCommand{\DIFdelbeginFL}{\DIFOdelbeginFL \let\includegraphics\DIFdelincludegraphics} %DIF PREAMBLE
+\DeclareRobustCommand{\DIFdelendFL}{\DIFOaddendFL \let\includegraphics\DIFOincludegraphics} %DIF PREAMBLE
+%DIF COLORLISTINGS PREAMBLE %DIF PREAMBLE
+\RequirePackage{listings} %DIF PREAMBLE
+\RequirePackage{color} %DIF PREAMBLE
+\lstdefinelanguage{DIFcode}{ %DIF PREAMBLE
+%DIF DIFCODE_CFONT %DIF PREAMBLE
+  moredelim=[il][\color{red}\scriptsize]{\%DIF\ <\ }, %DIF PREAMBLE
+  moredelim=[il][\color{blue}\sffamily]{\%DIF\ >\ } %DIF PREAMBLE
+} %DIF PREAMBLE
+\lstdefinestyle{DIFverbatimstyle}{ %DIF PREAMBLE
+	language=DIFcode, %DIF PREAMBLE
+	basicstyle=\ttfamily, %DIF PREAMBLE
+	columns=fullflexible, %DIF PREAMBLE
+	keepspaces=true %DIF PREAMBLE
+} %DIF PREAMBLE
+\lstnewenvironment{DIFverbatim}{\lstset{style=DIFverbatimstyle}}{} %DIF PREAMBLE
+\lstnewenvironment{DIFverbatim*}{\lstset{style=DIFverbatimstyle,showspaces=true}}{} %DIF PREAMBLE
+%DIF END PREAMBLE EXTENSION ADDED BY LATEXDIFF
+
+% labels of the submitted manuscript referenced only in deleted text
+\newlabel{fig:coherence}{{4}{9}{}{}{}}
+\newlabel{fig:defect}{{6}{11}{}{}{}}
+\newlabel{fig:phasespace}{{5}{10}{}{}{}}
+\newlabel{sec:benchmark}{{IV\,B}{7}{}{}{}}
+\newlabel{tab:params}{{I}{7}{}{}{}}
+\begin{document}
+
+\title{Exact Gaussian--Hermite closure of the mapping quantum--classical
+Liouville equation}
+
+\author{Sahand Nikzat}
+\email{sahand.nikzat@mail.utoronto.ca}
+\thanks{ORCID: \url{https://orcid.org/0009-0000-4224-4482}}
+\affiliation{Chemical Physics Theory Group, Department of Chemistry,
+University of Toronto, 80 St.\ George Street, Toronto, Ontario M5S 3H6,
+Canada}
+\author{Ali Nassimi}
+\email{anasimi@gmail.com}
+\thanks{ORCID: \url{https://orcid.org/0000-0002-2639-0962}}
+\affiliation{Independent Researcher, St. John's, Newfoundland and Labrador,
+Canada}
+\author{Rony Modak Parai}
+\email{ronyparai176@gmail.com}
+\thanks{ORCID: \url{https://orcid.org/0009-0000-9785-6216}}
+\affiliation{Chemical Physics Theory Group, Department of Chemistry,
+University of Toronto, 80 St.\ George Street, Toronto, Ontario M5S 3H6,
+Canada}
+
+\date{\DIFdelbegin \DIFdel{October 11}\DIFdelend \DIFaddbegin \DIFadd{Revised version}\DIFaddend , \DIFaddbegin \DIFadd{December }\DIFaddend 2026}
+
+\begin{abstract}
+\DIFdelbegin \DIFdel{In the Meyer–Miller–Stock–Thoss mapping representation, the Liouville operator of the quantum–classical Liouville equationcontains }\DIFdelend \DIFaddbegin \DIFadd{Trajectory methods for nonadiabatic dynamics must retain electronic coherence and the electronic back reaction on the nuclei. In the Meyer--Miller--Stock--Thoss mapping form of the quantum--classical Liouville equation, part of this back reaction resides in }\DIFaddend an excess coupling term\DIFdelbegin \DIFdel{in addition to the Poisson bracket. Neglecting this term yields }\DIFdelend \DIFaddbegin \DIFadd{. Dropping it gives }\DIFaddend the Poisson bracket mapping equation\DIFdelbegin \DIFdel{(PBME)}\DIFdelend \DIFaddbegin \DIFadd{, solvable with independent trajectories but leaking out of the physical subspace}\DIFaddend . We expand \DIFdelbegin \DIFdel{the mapping dependence of the density }\DIFdelend \DIFaddbegin \DIFadd{mapping densities }\DIFaddend in Hermite functions about the Gaussian \DIFdelbegin \DIFdel{factor }\DIFdelend common to all physical \DIFdelbegin \DIFdel{mapping densities . In this basis, }\DIFdelend \DIFaddbegin \DIFadd{densities and show that }\DIFaddend the excess coupling \DIFdelbegin \DIFdel{term acts purely as a raising operator and exactly cancels the raising contribution generated by }\DIFdelend \DIFaddbegin \DIFadd{cancels the part of }\DIFaddend the back-reaction force \DIFdelbegin \DIFdel{. Consequently, the exact dynamics does not generate higher Hermite orders and closes on a finite , sparse system of equations for the coefficient fields. Within the physical sector, these equations reduce to the subsystem quantum–classical Liouville equation. In contrast, the PBME retains the raising contribution of the force, modifying the back reaction within the physical sector while continuously generating higher Hermite orders}\DIFdelend \DIFaddbegin \DIFadd{that raises the Hermite order, so the full dynamics closes on finite sets of Hermite-coefficient equations. Guided by the closure, closure-corrected trajectories start on rings of fixed oscillator action, are read with projected observables, and carry the leading effect of the excess coupling along each trajectory, without a phase-space grid}\DIFaddend . For Tully\DIFdelbegin \DIFdel{’}\DIFdelend \DIFaddbegin \DIFadd{'}\DIFaddend s dual avoided crossing\DIFdelbegin \DIFdel{model, direct propagation of the coefficient equations confirms this finite closure and agrees with independent solutions of the subsystem equation. Comparison with converged full quantum dynamics further shows that, across all regimes examined, the PBME is less accurate than the quantum–classical description for populations, coherences, and momentum distributions}\DIFdelend \DIFaddbegin \DIFadd{, starting on the rings removes much of the Poisson bracket error, and the correction most of the rest. For a conical intersection on top of a double-well barrier, where the quantum--classical equation itself departs from exact quantum dynamics and loses positivity, the corrected trajectories follow it until unstable motion at the barrier top, not the intersection, makes the correction fail}\DIFaddend .
+\end{abstract}
+
+\maketitle
+
+
+%DIF <  =====================================================================
+\DIFdelbegin %DIFDELCMD < 
+
+%DIFDELCMD < %%%
+\DIFdelend \section{Introduction}
+
+%DIF <  =====================================================================
+\DIFdelbegin %DIFDELCMD < 
+
+%DIFDELCMD < %%%
+\DIFdel{In nonadiabatic processes }\DIFdelend \DIFaddbegin \DIFadd{When electronic states change during nuclear motion, as in photochemistry,
+charge transfer or energy transfer }\DIFaddend in condensed phases\DIFdelbegin \DIFdel{and large molecules, a small
+electronic subsystem is coupled to an environment too large to treat
+quantum mechanically .\cite{kapral2006,kapral2015}  }\DIFdelend \DIFaddbegin \DIFadd{, the electrons must be
+treated quantum mechanically while the many nuclear degrees of freedom are,
+for practical purposes, classical.\cite{kapral2006,kapral2015}  Such a mixed
+description has to capture two things at once.  The nuclei must feel the
+electronic state they carry, including the coherences between states, and
+this back reaction must act on a nuclear distribution that spreads and
+branches in phase space, not on a single classical path.  }\DIFaddend The
+quantum--classical Liouville equation (QCLE) \DIFdelbegin \DIFdel{retains a quantum description of the
+subsystem
+while representing the environment by phase-space variables obtained }\DIFdelend \DIFaddbegin \DIFadd{does this by keeping the
+electronic subsystem quantum and describing the environment }\DIFaddend through a partial
+Wigner transform \DIFdelbegin \DIFdel{.  The QCLE }\DIFdelend \DIFaddbegin \DIFadd{in phase space.  It }\DIFaddend is exact for a \DIFdelbegin \DIFdel{quadratic scalar bath Hamiltonian with subsystem--bath coupling linear in the bath variables;
+this includes a subsystem bilinearly coupled to a harmonic
+bath .\cite{kim2008,kapral2015}  In general, the
+equation isdifficult }\DIFdelend \DIFaddbegin \DIFadd{harmonic bath coupled
+linearly to the subsystem, and in general it is the leading term of an
+expansion in the ratio of the subsystem and bath masses.\cite{kim2008,kapral2015}
+It is, however, hard }\DIFaddend to solve: the \DIFdelbegin \DIFdel{back-reaction term couples the subsystem
+density }\DIFdelend \DIFaddbegin \DIFadd{back reaction couples the electronic
+density matrix }\DIFaddend to derivatives with respect to \DIFdelbegin \DIFdel{bath momentum, and common
+adiabatic-basis trajectory formulations represent the resulting dynamics
+using surface
+hops accompanied by momentum jumps.\cite{kapral1999,mackernan2008} }\DIFdelend \DIFaddbegin \DIFadd{the bath momenta, and its
+solutions cannot be generated by independent classical
+trajectories.\cite{kelly2012}
+}
+
+\DIFadd{Trajectory solutions of the QCLE therefore have to branch or to couple their
+trajectories.  In the adiabatic basis the back reaction appears as surface
+hops with momentum jumps;\cite{kapral1999,mackernan2008} the multithreads
+method propagates branching threads in a basis in which electronic
+transitions leave the classical motion unchanged;\cite{wan2000,wan2002} and
+surface-hopping Gaussian phase-space packets carry densities and coherences
+with packets of variable width.\cite{horenko2002}  }\DIFaddend The mapping formalism of
+Meyer, Miller, Stock \DIFdelbegin \DIFdel{, and Thoss represents each
+discrete }\DIFdelend \DIFaddbegin \DIFadd{and Thoss offers a different route.  It replaces each
+electronic }\DIFaddend state by a harmonic oscillator\DIFdelbegin \DIFdel{and identifies the physical subsystem
+with the subspace }\DIFdelend \DIFaddbegin \DIFadd{, the physical states being those
+}\DIFaddend in which exactly one oscillator is excited\DIFdelbegin \DIFdel{.  In this
+representation, both subsystem and bath are
+described using }\DIFdelend \DIFaddbegin \DIFadd{, so that electrons and nuclei are
+both described by }\DIFaddend continuous phase-space
+variables.\cite{meyer1979,stock1997,thoss1999,muller1998}  Kim, Nassimi \DIFdelbegin \DIFdel{, and
+Kapral expressed }\DIFdelend \DIFaddbegin \DIFadd{and
+Kapral wrote }\DIFaddend the QCLE in \DIFdelbegin \DIFdel{mapping variables.The resulting
+Liouville
+operator has two contributions: }\DIFdelend \DIFaddbegin \DIFadd{these variables.\cite{kim2008}  Its Liouville
+operator then splits into }\DIFaddend a Poisson bracket on the \DIFdelbegin \DIFdel{combined
+mapping and bath phase space }\DIFdelend \DIFaddbegin \DIFadd{joint phase space of the
+oscillators and the bath}\DIFaddend , and an excess-coupling term \DIFdelbegin \DIFdel{containing second
+derivatives with respect to mapping }\DIFdelend \DIFaddbegin \DIFadd{with second
+derivatives in the oscillator }\DIFaddend variables and a first derivative \DIFdelbegin \DIFdel{with
+respect to }\DIFdelend \DIFaddbegin \DIFadd{in the }\DIFaddend bath
+momentum.  \DIFdelbegin \DIFdel{\cite{kim2008}  Retaining only the Poisson-bracket
+term }\DIFdelend \DIFaddbegin \DIFadd{Kelly \emph{et al.} showed that the full mapping QCLE keeps the
+oscillators in the physical subspace and can be solved with entangled
+trajectories; keeping only the Poisson bracket }\DIFaddend gives the Poisson bracket
+mapping equation (PBME), which \DIFdelbegin \DIFdel{can be
+propagated by independent Newtonian trajectories }\DIFdelend \DIFaddbegin \DIFadd{is solved by independent classical
+trajectories but lets the oscillators leave that subspace}\DIFaddend .\cite{kelly2012}
+Related \DIFdelbegin \DIFdel{trajectory }\DIFdelend approaches include linearized and partially linearized mapping
+methods,\cite{bonella2005,huo2011,gao2020} symmetrical windowing of
+quasiclassical mapping trajectories,\cite{cotton2013} \DIFdelbegin \DIFdel{and spin
+mapping.\cite{runeson2019} The excess-coupling term was shown by }\DIFdelend \DIFaddbegin \DIFadd{spin
+mapping,\cite{runeson2019} approximate forward--backward solutions of the
+mapping QCLE,\cite{hsieh2012,hsieh2013,braver2020} and semiclassical
+approximations to the exact mapping propagator.\cite{hele2016,church2018}
+}
+
+\label{rev:intro-gap}\DIFadd{The PBME is attractive because its trajectories are
+independent, and everything it gets wrong relative to the QCLE comes from the
+excess coupling it drops.  }\DIFaddend Nassimi, Bonella \DIFdelbegin \DIFdel{, and Kapral to carry
+}\DIFdelend \DIFaddbegin \DIFadd{and Kapral showed that this term
+carries }\DIFaddend part of the \DIFdelbegin \DIFdel{subsystem's back reaction }\DIFdelend \DIFaddbegin \DIFadd{back reaction of the subsystem }\DIFaddend on the bath\DIFdelbegin \DIFdel{.\cite{nassimi2010}
+Kelly
+\emph{et al.} proved that the full mapping QCLE operator commutes with the
+projector onto the physical mapping states, so exact dynamics initialized in
+that subspace remains there; the Poisson-bracket operator does not preserve
+this subspace.\cite{kelly2012}  Unphysical PBMEfeatures, including negative populations and trajectories evolving }\DIFdelend \DIFaddbegin \DIFadd{,\cite{nassimi2010}
+and the unphysical behaviour of the PBME, from negative populations to
+trajectories that run }\DIFaddend on inverted potential surfaces, \DIFdelbegin \DIFdel{are
+well documented and have motivated }\DIFdelend \DIFaddbegin \DIFadd{has led to }\DIFaddend several
+modifications.\cite{kelly2012,kimrhee2014,kimleerhee2014,kimrhee2020}  \DIFdelbegin \DIFdel{Other approaches treat the mapping dynamics differently, through
+approximate forward--backward trajectory solutions of the mapping
+QCLE\cite{hsieh2012,hsieh2013,braver2020} or semiclassical approximations to
+the exact mapping propagator.
+\cite{hele2016,church2018}
+We study the excess-coupling term }\DIFdelend \DIFaddbegin \DIFadd{Two
+things have been missing: a precise account of what the excess coupling does
+to a mapping density that has left the physical subspace, and a way to
+restore its effect along independent trajectories, without a grid in the
+bath phase space and without entangling the trajectories.
+}
+
+\label{rev:intro-question}\DIFadd{We address both by looking at the excess coupling }\DIFaddend as
+an operator on \DIFdelbegin \DIFdel{the full mapping density,
+including densitiesoutside the physical sector}\DIFdelend \DIFaddbegin \DIFadd{all mapping densities, physical or not}\DIFaddend .  Every physical mapping density is a \DIFdelbegin \DIFdel{common Gaussianmultiplied
+by a polynomial of degree at most two in the mapping }\DIFdelend \DIFaddbegin \DIFadd{Gaussian, the same for all of them,
+times a quadratic polynomial in the oscillator }\DIFaddend variables,\cite{kelly2012} so \DIFdelbegin \DIFdel{a Hermite expansion about that Gaussianprovides a natural description.  Hermite moment }\DIFdelend \DIFaddbegin \DIFadd{we expand the density
+in Hermite functions around that Gaussian.  Hermite }\DIFaddend hierarchies of this kind
+are familiar from kinetic theory,\cite{grad1949,li2021} where they \DIFdelbegin \DIFdel{generally }\DIFdelend do not close
+and \DIFdelbegin \DIFdel{finite
+truncations are approximations.  We show that the Hermite hierarchy for the mapping QCLE closes exactlybecause of the excess-coupling term.  In a Gaussian-weighted Hermite basis,
+this term raises each Hermite component by two orders.
+The mapping-dependent
+part of the back-reaction force contains the same raising contribution with
+the opposite sign.  The mapping flow preserves Hermite order, and bath advection does not act on the mapping variables.  The two raising
+contributions therefore cancel for every Hermite function, not only for physical densities.  Consequently, every finite Hermite space is invariant
+under the }\DIFdelend \DIFaddbegin \DIFadd{every truncation is an approximation.  Here the hierarchy closes exactly.
+The force on the bath depends quadratically on the oscillator variables, so it
+pushes part of the density to higher Hermite orders; the excess coupling
+cancels exactly this push, for every Hermite function.  The }\DIFaddend full
+mapping dynamics \DIFaddbegin \DIFadd{therefore never generates structure beyond the orders it
+starts with, and it reduces to a finite, sparse set of Hermite-coefficient
+equations}\DIFaddend .  In the physical \DIFdelbegin \DIFdel{sector, this cancellation
+}\DIFdelend \DIFaddbegin \DIFadd{subspace this }\DIFaddend recovers results of Nassimi
+\emph{et al.} and Kelly \emph{et al.};\cite{nassimi2010,kelly2012} \DIFdelbegin \DIFdel{more generally, it
+yields a finite set of sparse
+equations
+for Hermite coefficient fields of any initial density with finite
+Hermite support.  The PBME differs from the full mapping QCLE by the uncancelled raising part
+of
+the force.Acting on a physical density, this term raises the order-zero
+component into the physical sector, thereby changing the
+back reaction there,
+and raises the order-two components to order four, outside the physical
+sector.  Repeated applications can continue to populate higher Hermite
+orders.
+We test these results on }\DIFdelend \DIFaddbegin \DIFadd{beyond it, it
+shows exactly what the PBME does wrong.  The Hermite-coefficient equations
+are a tool for analysis, not a cheaper solver, since they are propagated on
+the same bath grid as the QCLE.  But the analysis suggests a remedy that needs
+no grid.  The excess coupling can be treated as a perturbation of the PBME,
+and its leading effect can be carried by each trajectory as the response of
+the final observable to the kicks the trajectory receives along the way, a
+kind of correction familiar from phase-space treatments of quantum
+dynamics.\cite{polkovnikov2010}  The closure then fixes how these
+closure-corrected trajectories (CCT) must be set up: they start on rings of
+fixed oscillator action and are read with projected observables, which
+together represent the QCLE exactly; they are averaged over the phase of the
+oscillators in a way that removes the noise this phase would otherwise add;
+and they provide, from the trajectories alone, a lower bound on their own
+error.  CCT is a leading-order correction and can at best reproduce the QCLE,
+not exact quantum dynamics.
+}
+
+\label{rev:intro-models}\DIFadd{We test the theory and the method on two models.
+}\DIFaddend Tully's dual avoided crossing\cite{tully1990} \DIFdelbegin \DIFdel{over a range of incident momenta .\cite{nikzat2021} We propagate the
+coefficient equations
+directly in Hermite bases large enough to reveal any failure of the predicted
+closure and compare them with two independent solvers of the subsystem QCLE ,
+one based on the Strang splitting commonly used for this purpose.  Converged
+full quantum dynamics provides a reference for assessing the quantum--classical
+approximation.  For the parameters studied, }\DIFdelend \DIFaddbegin \DIFadd{is a standard benchmark in which
+the final populations are set by interference between two passages through
+the coupling region, and at the incident momenta we study\cite{nikzat2021} }\DIFaddend the
+\DIFdelbegin \DIFdel{comparison separates the }\DIFdelend \DIFaddbegin \DIFadd{QCLE is close to exact quantum dynamics; the error of the PBME relative to
+the QCLE can therefore be separated from the error of the }\DIFaddend quantum--classical
+\DIFdelbegin \DIFdel{error from the additional error introduced by the PBME and finds the latter to be larger in the populations, coherences, and momentum
+distributions.  In phase space, both descriptions also exhibit density-level
+discrepancies that are hidden when the densities are integrated to obtain
+populations.  Finally, we test whether the fourth-order defect,
+which can be
+computed directly from a QCLE solution, is a useful indicator of PBME error.}\DIFdelend \DIFaddbegin \DIFadd{description, and both can be computed accurately on grids.  A one-dimensional
+model cannot test what makes nonadiabatic dynamics hard for trajectory
+methods, so the second model places a conical intersection at the top of a
+double-well barrier, with a second, transverse nuclear coordinate.  The
+electronic forces along the two coordinates do not commute, a packet that
+crosses the barrier must pass close to the intersection while it moves over
+an unstable saddle, and the anharmonic well makes the QCLE itself inexact.
+Exact quantum dynamics and converged QCLE calculations in the full nuclear
+phase space serve as references.  The calculations confirm the closure for both models.  For the dual avoided crossing, starting and
+reading the trajectories as the closure prescribes already removes a large
+part of the PBME error, and the first-order correction removes most of the
+rest.  For the conical intersection, the corrected trajectories follow the
+QCLE where the PBME does not, until the unstable motion at the barrier top,
+rather than the intersection, makes the first-order correction fail.  The QCLE
+in turn departs from exact quantum dynamics and loses positivity of its
+nuclear marginal distributions, as Gu and Schofield found for simpler
+models.\cite{gu2026}  }\DIFaddend Section~\ref{sec:theory} develops the theory,
+Sec.~\DIFdelbegin \DIFdel{\ref{sec:methods}
+describes the model and the calculations, }\DIFdelend \DIFaddbegin \DIFadd{\ref{sec:cct} the corrected trajectories, and Sec.~\ref{sec:methods} the
+models and calculations; }\DIFaddend Sec.~\ref{sec:results} presents the results, and
+Sec.~\ref{sec:discussion} discusses \DIFdelbegin \DIFdel{their implications and
+scope.
+Derivations, symbolic verifications and additional results are collected in
+the supplementary material}\DIFdelend \DIFaddbegin \DIFadd{them, including whether the QCLE is the
+right starting point for trajectory approximations}\DIFaddend .
+
+
+%DIF <  =====================================================================
+\DIFdelbegin %DIFDELCMD < 
+
+%DIFDELCMD < %%%
+\DIFdelend \section{Theory}
+\DIFdelbegin %DIFDELCMD < 
+
+%DIFDELCMD < %%%
+\DIFdelend \label{sec:theory}
+
+%DIF <  =====================================================================
+\DIFdelbegin %DIFDELCMD < 
+
+%DIFDELCMD < %%%
+\DIFdelend \subsection{Quantum--classical Liouville equation and its mapping form}
+\DIFdelbegin %DIFDELCMD < 
+
+%DIFDELCMD < %%%
+\DIFdelend \label{sec:mqcle}
+\DIFdelbegin \DIFdel{Consider }\DIFdelend \DIFaddbegin 
+
+\DIFadd{We consider }\DIFaddend a quantum subsystem with $N$ \DIFaddbegin \DIFadd{electronic }\DIFaddend states coupled to a \DIFaddbegin \DIFadd{heavy
+}\DIFaddend bath coordinate $R$ with \DIFaddbegin \DIFadd{conjugate }\DIFaddend momentum $P$ and mass $M$\DIFdelbegin \DIFdel{.  For }\DIFdelend \DIFaddbegin \DIFadd{; for }\DIFaddend several bath
+coordinates \DIFdelbegin \DIFdel{, }\DIFdelend the equations below \DIFaddbegin \DIFadd{simply }\DIFaddend acquire sums over $R_\alpha$ and
+$P_\alpha$.  The \DIFaddbegin \DIFadd{bath is described in phase space and the subsystem in Hilbert
+space.  This mixed description is obtained from the }\DIFaddend partial Wigner transform
+over the bath,
+\[
+\hat\rho_W(R,P,t)=\frac{1}{2\pi\hbar}\int dz\,e^{iPz/\hbar}
+\bigl\langle R-\tfrac z2\big|\hat\rho(t)\big|R+\tfrac z2\bigr\rangle,
+\]
+\DIFdelbegin \DIFdel{turns the density operator into an operator in the subsystem space }\DIFdelend \DIFaddbegin \DIFadd{an operator on the subsystem }\DIFaddend that depends on the bath phase-space point.  \DIFdelbegin \DIFdel{Its evolution is given by }\DIFdelend \DIFaddbegin \DIFadd{To
+leading order in the ratio of the subsystem and bath masses it obeys }\DIFaddend the
+QCLE,\cite{kapral1999,kapral2006}
+\begin{equation}
+\begin{split}
+\partial_t\hat\rho_W={}&-i\hat\cL\,\hat\rho_W\\
+={}&-\frac{i}{\hbar}\bigl[\hat H_W,\hat\rho_W\bigr]\\
+&+\frac{1}{2}\Bigl(\bigl\{\hat H_W,\hat\rho_W\bigr\}-\bigl\{\hat\rho_W,\hat H_W\bigr\}\Bigr),
+\end{split}
+\label{eq:qcle-op}
+\end{equation}
+which \DIFdelbegin \DIFdel{defines }\DIFdelend \DIFaddbegin \DIFadd{also fixes our sign convention for }\DIFaddend the quantum--classical Liouville
+operator $i\hat\cL$\DIFdelbegin \DIFdel{in the
+sign convention used here.  The partially Wigner-transformed Hamiltonian is
+}\DIFdelend \DIFaddbegin \DIFadd{.  Here }\DIFaddend $\hat H_W=P^2/2M+V_b(R)+\hat h(R)$, \DIFdelbegin \DIFdel{where }\DIFdelend $V_b$ is the
+bath potential\DIFdelbegin \DIFdel{and
+}\DIFdelend \DIFaddbegin \DIFadd{, }\DIFaddend $\hat h(R)$ is the subsystem Hamiltonian \DIFdelbegin \DIFdel{, including }\DIFdelend \DIFaddbegin \DIFadd{together with }\DIFaddend its
+coupling to $R$\DIFdelbegin \DIFdel{.
+The operator-valued Poisson bracket is
+}\DIFdelend \DIFaddbegin \DIFadd{, and
+}\DIFaddend $\{\hat A,\hat B\}=\partial_R\hat A\,\partial_P\hat B-\partial_P\hat A\,\partial_R\hat B$
+\DIFdelbegin \DIFdel{;
+operator products retain }\DIFdelend \DIFaddbegin \DIFadd{is the Poisson bracket with operator products kept in }\DIFaddend their written order.
+\DIFdelbegin \DIFdel{Equation~\eqref{eq:qcle-op}
+is exact for a quadratic scalar bath Hamiltonian }\DIFdelend \DIFaddbegin \DIFadd{The commutator describes the electronic motion at a fixed nuclear
+configuration; the Poisson brackets move the bath.  Their symmetrized form
+expresses the essential physics of the back reaction: the force exerted on the
+bath by a subsystem density matrix element $\rho_W^{\lambda\lambda'}$ is the
+average of the forces of the two states $\lambda$ }\DIFaddend and \DIFdelbegin \DIFdel{subsystem--bath
+coupling }\DIFdelend \DIFaddbegin \DIFadd{$\lambda'$ that it
+connects.  The QCLE is exact when the bath Hamiltonian is quadratic and the
+coupling is }\DIFaddend linear in the bath variables\DIFdelbegin \DIFdel{.\cite{kim2008,kapral2015} More generally,
+it
+is the first-order truncation of the bath Moyal expansion}\DIFdelend \DIFaddbegin \DIFadd{;\cite{kim2008,kapral2015} otherwise it
+neglects terms of third and higher order in the bath momentum derivatives}\DIFaddend .  In
+a diabatic basis $\{|\lambda\rangle\}$ \DIFdelbegin \DIFdel{, which }\DIFdelend \DIFaddbegin \DIFadd{that }\DIFaddend does not depend on $R$, \DIFdelbegin \DIFdel{let $h(R)$ and $\rho_W(R,P,t)$ be the $N\times N$ }\DIFdelend \DIFaddbegin \DIFadd{with $h$
+and $\rho_W$ the }\DIFaddend matrices of $\hat h$ and $\hat\rho_W$\DIFdelbegin \DIFdel{.  Equation~\eqref{eq:qcle-op} then reads
+}\DIFdelend \DIFaddbegin \DIFadd{,
+}\DIFaddend \begin{equation}
+\begin{split}
+\partial_t\rho_W={}&-\frac{i}{\hbar}\bigl[h,\rho_W\bigr]
+-\frac{P}{M}\,\partial_R\rho_W\\
+&+\frac{1}{2}\bigl(\partial_RV\,\partial_P\rho_W+\partial_P\rho_W\,\partial_RV\bigr),
+\end{split}
+\label{eq:qcle}
+\end{equation}
+\DIFdelbegin \DIFdel{with }\DIFdelend \DIFaddbegin \DIFadd{where }\DIFaddend $V=V_b\one+h$ \DIFdelbegin \DIFdel{, }\DIFdelend \DIFaddbegin \DIFadd{is }\DIFaddend the total potential matrix.  The \DIFdelbegin \DIFdel{last term accounts for
+the forces acting on the bath.  The contribution from $\partial_R V_b$
+comes from }\DIFdelend \DIFaddbegin \DIFadd{force term contains
+the gradient of }\DIFaddend the bath potential \DIFdelbegin \DIFdel{, while that from $\partial_R h$ describes
+the
+subsystem's back reaction through the coupling.\cite{nassimi2010}
+}\DIFdelend \DIFaddbegin \DIFadd{and the gradient of $h$; the latter is the
+back reaction of the subsystem on the bath.\cite{nassimi2010}
+}
+
+\DIFaddend In the mapping representation \DIFdelbegin \DIFdel{the }\DIFdelend \DIFaddbegin \DIFadd{each electronic }\DIFaddend state $\lambda$ \DIFdelbegin \DIFdel{becomes a singly excited
+}\DIFdelend \DIFaddbegin \DIFadd{is replaced by
+a harmonic }\DIFaddend oscillator with coordinate $r_\lambda$ and momentum $p_\lambda$\DIFdelbegin \DIFdel{; the vector
+$x$ collects }\DIFdelend \DIFaddbegin \DIFadd{,
+and the physical states are those with exactly one quantum distributed over
+the $N$ oscillators.  We collect }\DIFaddend the $N$ coordinates \DIFdelbegin \DIFdel{followed by }\DIFdelend \DIFaddbegin \DIFadd{and }\DIFaddend the $N$ momenta \DIFdelbegin \DIFdel{.  The }\DIFdelend \DIFaddbegin \DIFadd{in the
+vector $x$.  A }\DIFaddend Wigner transform over the oscillator coordinates turns
+$\hat H_W$ into the mapping Hamiltonian\cite{meyer1979,stock1997,kim2008}
+\begin{equation}
+H_m=\frac{P^2}{2M}+V_b(R)+\frac{1}{2\hbar}\Bigl[x^{\mathsf T}\HH(R)\,x
+-\hbar\,\Tr h(R)\Bigr],
+\label{eq:Hm}
+\end{equation}
+where $\HH$ is the real symmetric $2N\times2N$ form of $h$: for $h=A+iB$ with
+$A$ real symmetric and $B$ real antisymmetric,
+$\HH=\bigl(\begin{smallmatrix}A&-B\\ B&A\end{smallmatrix}\bigr)$.  For a real
+symmetric $h$, $x^{\mathsf T}\HH x=\sum_{\lambda\lambda'}h_{\lambda\lambda'}
+(r_\lambda r_{\lambda'}+p_\lambda p_{\lambda'})$, \DIFdelbegin \DIFdel{which is }\DIFdelend the form used in
+Ref.~\onlinecite{kim2008}.  \DIFaddbegin \DIFadd{The Hamiltonian is quadratic in $x$: the
+electronic motion becomes the motion of coupled oscillators whose frequencies
+and couplings depend on where the nuclei are.  }\DIFaddend A subsystem density matrix is
+\DIFdelbegin \DIFdel{represented }\DIFdelend \DIFaddbegin \DIFadd{carried }\DIFaddend by the physical mapping density\cite{kelly2012}
+\begin{equation}
+\begin{gathered}
+\rho^{\rm phys}(x,R,P)=\phi(x)\sum_{\lambda\lambda'}\Pi_{\lambda\lambda'}(x)\,
+\rho_W^{\lambda'\lambda}(R,P),\\
+\Pi_{\lambda\lambda'}=\frac{2}{\hbar}\Bigl[r_\lambda r_{\lambda'}
++p_\lambda p_{\lambda'}-i\bigl(r_\lambda p_{\lambda'}-r_{\lambda'}p_\lambda\bigr)
+-\frac{\hbar}{2}\delta_{\lambda\lambda'}\Bigr],
+\end{gathered}
+\label{eq:rhophys}
+\end{equation}
+with $\phi(x)=(\pi\hbar)^{-N}e^{-x\cdot x/\hbar}$\DIFdelbegin \DIFdel{; }\DIFdelend \DIFaddbegin \DIFadd{.  The functions
+}\DIFaddend $\phi\,\Pi_{\lambda\lambda'}$ \DIFdelbegin \DIFdel{is the function }\DIFdelend \DIFaddbegin \DIFadd{are the Wigner functions of the singly excited
+oscillator states $|\lambda'\rangle\langle\lambda|$ (the functions
+}\DIFaddend $g_{\lambda\lambda'}$ of Ref.~\onlinecite{kelly2012}\DIFdelbegin \DIFdel{, and
+}\DIFdelend \DIFaddbegin \DIFadd{), so }\DIFaddend $\rho^{\rm phys}$ is
+the projected mapping density of that work.  \DIFdelbegin \DIFdel{With these
+normalizations the phase-space average }\DIFdelend \DIFaddbegin \DIFadd{The average over
+$\rho^{\rm phys}$ }\DIFaddend of the mapping symbol of \DIFdelbegin \DIFdel{any }\DIFdelend \DIFaddbegin \DIFadd{a }\DIFaddend subsystem operator $\hat O$ \DIFdelbegin \DIFdel{over $\rho^{\rm phys}$ }\DIFdelend is
+$\Tr(\hat O\rho_W)$ (supplementary material, Sec.~\DIFdelbegin \DIFdel{S1}\DIFdelend \DIFaddbegin \DIFadd{\ref{S-sec:S1}}\DIFaddend ).  We call the span of the
+$N^2$ functions $\phi\,\Pi_{\lambda\lambda'}$ the physical sector.
+\DIFaddbegin 
+
+\DIFaddend A mapping density $\rho_m(x,R,P,t)$ evolves according to the mapping
+QCLE,\cite{kim2008,nassimi2010,kelly2012}
+\begin{equation}
+\partial_t\rho_m=-i\cL_m\rho_m,\qquad i\cL_m=i\cL_m^{\PB}+i\cL_m'.
+\label{eq:mqcle-full}
+\end{equation}
+\DIFdelbegin \DIFdel{The }\DIFdelend \DIFaddbegin \DIFadd{in which the }\DIFaddend Poisson-bracket \DIFdelbegin \DIFdel{contribution acts on }\DIFdelend \DIFaddbegin \DIFadd{part generates the classical Hamiltonian flow of
+$H_m$ in }\DIFaddend the joint mapping--bath phase space $\cX=\{x,R,P\}$\DIFdelbegin \DIFdel{as
+}\DIFdelend \DIFaddbegin \DIFadd{,
+}\DIFaddend \begin{equation}
+i\cL_m^{\PB}\rho_m=-\{H_m,\rho_m\}_{\cX}.
+\label{eq:mqcle-pb}
+\end{equation}
+\DIFdelbegin \DIFdel{The }\DIFdelend \DIFaddbegin \DIFadd{and the remainder, the }\DIFaddend excess-coupling \DIFdelbegin \DIFdel{operator }\DIFdelend \DIFaddbegin \DIFadd{term, }\DIFaddend contains second derivatives with
+respect to the mapping variables and \DIFdelbegin \DIFdel{a first }\DIFdelend \DIFaddbegin \DIFadd{one }\DIFaddend derivative with respect to \DIFdelbegin \DIFdel{bath momentum:
+}\DIFdelend \DIFaddbegin \DIFadd{the bath
+momentum,
+}\DIFaddend \begin{equation}
+i\cL_m'=\frac{\hbar}{8}\sum_{ij}\partial_R\HH_{ij}\,
+\frac{\partial^2}{\partial x_i\partial x_j}\frac{\partial}{\partial P},
+\label{eq:mqcle-excess}
+\end{equation}
+\DIFdelbegin \DIFdel{where $\{\cdot,\cdot\}_{\cX}$ is the Poisson bracket in $\cX$ and }\DIFdelend \DIFaddbegin \DIFadd{with }\DIFaddend $i,j$ \DIFdelbegin \DIFdel{range }\DIFdelend \DIFaddbegin \DIFadd{running }\DIFaddend over the $2N$ mapping coordinates \DIFdelbegin \DIFdel{; the derivatives
+act }\DIFdelend \DIFaddbegin \DIFadd{and the derivatives
+acting }\DIFaddend on the density to their right.  The \DIFdelbegin \DIFdel{mapping-space Wigner transform turns the operator products in the bath
+Poisson bracket into Moyal products.
+The symmetrized mapping-space producthas an even-derivative expansion}\DIFdelend \DIFaddbegin \DIFadd{origin of this term is simple.
+The force on the bath, $\partial_RH_m$, is a quadratic function of the mapping
+variables, and in the QCLE it multiplies the density as an operator product.
+The Wigner transform of a product of two operators is not the product of
+their Wigner functions but their Moyal product}\DIFaddend ; because $H_m$ is quadratic in
+$x$, \DIFdelbegin \DIFdel{it
+terminates }\DIFdelend \DIFaddbegin \DIFadd{the symmetrized Moyal product ends }\DIFaddend at second order\DIFdelbegin \DIFdel{and yields the excess-coupling term in
+}\DIFdelend \DIFaddbegin \DIFadd{, and the second-order
+term is }\DIFaddend Eq.~\eqref{eq:mqcle-excess} (supplementary material, Sec.~\DIFdelbegin \DIFdel{S2).  }\DIFdelend \DIFaddbegin \DIFadd{\ref{S-sec:S2}).  The
+excess coupling is therefore the part of the back reaction that a classical
+treatment of the mapping oscillators misses.  }\DIFaddend For real symmetric $h$ \DIFdelbegin \DIFdel{, this }\DIFdelend \DIFaddbegin \DIFadd{it }\DIFaddend is the
+operator \DIFdelbegin \DIFdel{given in }\DIFdelend \DIFaddbegin \DIFadd{of }\DIFaddend Refs.~\onlinecite{kim2008} and \onlinecite{kelly2012}; for complex
+Hermitian $h$ \DIFdelbegin \DIFdel{, the block-matrix form written using }\DIFdelend \DIFaddbegin \DIFadd{the block form written with }\DIFaddend $\HH$ is \DIFdelbegin \DIFdel{required}\DIFdelend \DIFaddbegin \DIFadd{needed}\DIFaddend .  Dynamical
+variables evolve with the adjoint convention
+$dB_m/dt=i\cL_mB_m$.\cite{kim2008,kelly2012}
+\DIFdelbegin \DIFdel{Substituting }\DIFdelend \DIFaddbegin 
+
+\DIFadd{Inserting }\DIFaddend Eq.~\eqref{eq:rhophys} into the full mapping QCLE,
+Eq.~\eqref{eq:mqcle-full}, reproduces Eq.~\eqref{eq:qcle} exactly\DIFdelbegin \DIFdel{.  We }\DIFdelend \DIFaddbegin \DIFadd{; we }\DIFaddend have
+verified this identity by computer algebra for real and complex Hermitian $h$
+(supplementary material, Sec.~\DIFdelbegin \DIFdel{S5}\DIFdelend \DIFaddbegin \DIFadd{\ref{S-sec:S5}}\DIFaddend ).  Dropping $i\cL_m'$ \DIFdelbegin \DIFdel{from Eq.~\eqref{eq:mqcle-full} }\DIFdelend gives the PBME,
+$\partial_t\rho_m=-i\cL_m^{\PB}\rho_m$\DIFdelbegin \DIFdel{.  Below, }\DIFdelend \DIFaddbegin \DIFadd{, whose solution is carried by independent
+classical trajectories of $H_m$.  Below }\DIFaddend we call $i\cL_m$ the full Liouville
+operator, exact with respect to the QCLE, and $i\cL_m^{\PB}$ its
+Poisson-bracket approximation.
+\DIFdelbegin \DIFdel{The scalar part of }\DIFdelend \DIFaddbegin 
+
+\DIFadd{How the electronic Hamiltonian is split between $V_b$ and }\DIFaddend $h$ \DIFdelbegin \DIFdel{can be absorbed into the bath potential.  Write
+}\DIFdelend \DIFaddbegin \DIFadd{does not matter
+for the QCLE but matters for the PBME.  Writing }\DIFaddend $h=\bh+N^{-1}(\Tr h)\one$ \DIFdelbegin \DIFdel{, replace $h$ by $\bh$, and
+replace $V_b$ by
+$V_b+N^{-1}\Tr h$.  This leaves the total potential }\DIFdelend \DIFaddbegin \DIFadd{and
+moving the scalar part into the bath potential leaves }\DIFaddend $V_b\one+h$\DIFaddbegin \DIFadd{, }\DIFaddend and hence
+Eq.~\eqref{eq:qcle}\DIFdelbegin \DIFdel{unchanged.  The action of the full mapping }\DIFdelend \DIFaddbegin \DIFadd{, unchanged; the full }\DIFaddend operator $i\cL_m$ \DIFaddbegin \DIFadd{acting }\DIFaddend on physical
+densities is also unchanged, provided the same traceless matrix is used \DIFdelbegin \DIFdel{consistently }\DIFdelend in
+$H_m$ and $i\cL_m'$ (Sec.~\DIFdelbegin \DIFdel{S2).  This redistribution changes }\DIFdelend \DIFaddbegin \DIFadd{\ref{S-sec:S2}).  The two parts }\DIFaddend $i\cL_m^{\PB}$ and $i\cL_m'$
+\DIFdelbegin \DIFdel{separately, and
+therefore changes the PBME }\DIFdelend \DIFaddbegin \DIFadd{change separately, however, and the PBME changes with them}\DIFaddend .  We use the
+traceless convention\DIFdelbegin \DIFdel{.  }\DIFdelend \DIFaddbegin \DIFadd{, which }\DIFaddend Kelly \emph{et al.} found \DIFdelbegin \DIFdel{that this choice reduced }\DIFdelend \DIFaddbegin \DIFadd{to reduce }\DIFaddend the occurrence
+of inverted potential surfaces\DIFdelbegin \DIFdel{in their model calculations}\DIFdelend .\cite{kelly2012}
+
+\subsection{Gaussian--Hermite representation}
+\DIFdelbegin %DIFDELCMD < 
+
+%DIFDELCMD < %%%
+\DIFdelend \label{sec:hermite}
+\DIFdelbegin \DIFdel{The }\DIFdelend \DIFaddbegin 
+
+\DIFadd{The Gaussian $\phi$ that appears in every physical density suggests expanding
+the mapping dependence of a density around it.  In the }\DIFaddend standardized
+variables $z=(2/\hbar)^{1/2}x$ \DIFdelbegin \DIFdel{turn $\phi$ into }\DIFdelend \DIFaddbegin \DIFadd{the Gaussian becomes }\DIFaddend the unit Gaussian,
+$\phi(x)\,dx=\varphi(z)\,dz$ with $\varphi(z)=(2\pi)^{-N}e^{-z\cdot z/2}$\DIFdelbegin \DIFdel{.  We expand the mapping dependence of
+}\DIFdelend \DIFaddbegin \DIFadd{;
+throughout, $\phi$ denotes the Gaussian in the mapping variables $x$ and
+$\varphi$ the unit Gaussian in $z$.  With }\DIFaddend the density $\rt(z,R,P,t)$ \DIFdelbegin \DIFdel{in these variables, }\DIFdelend defined by
+$\rt\,dz=\rho_m\,dx$, \DIFdelbegin \DIFdel{as
+}\DIFdelend \DIFaddbegin \DIFadd{we write
+}\DIFaddend \begin{equation}
+\rt(z,R,P,t)=\varphi(z)\sum_{\n}c_{\n}(R,P,t)\,\He_{\n}(z),
+\label{eq:expansion}
+\end{equation}
+where $\He_{\n}(z)=\prod_i\He_{n_i}(z_i)$ is a product of probabilists'
+Hermite polynomials, $\n=(n_1,\dots,n_{2N})$, and $|\n|=\sum_in_i$ is its
+order.  The functions $\varphi\He_{\n}$ are orthogonal,
+$\int dz\,\varphi\He_{\m}\He_{\n}=\n!\,\delta_{\m\n}$ with $\n!=\prod_in_i!$.
+Only the mapping dependence is expanded\DIFdelbegin \DIFdel{: the coefficients are }\DIFdelend \DIFaddbegin \DIFadd{; the coefficients $c_{\n}$ remain
+}\DIFaddend fields on the bath phase space.  We denote by $\cV_K$ the densities with
+$c_{\n}=0$ for $|\n|>K$\DIFdelbegin \DIFdel{.
+}\DIFdelend \DIFaddbegin \DIFadd{, and we call the splitting of a density into
+components of definite order its Hermite-order
+decomposition.}\label{rev:hod}  \DIFaddend In these variables
+$\Pi_{\lambda\lambda'}=z_\lambda z_{\lambda'}+z_{N+\lambda}z_{N+\lambda'}
+-i(z_\lambda z_{N+\lambda'}-z_{\lambda'}z_{N+\lambda})-\delta_{\lambda\lambda'}$
+is an even polynomial of second degree\DIFdelbegin \DIFdel{, so every physical density lies in
+$\cV_2$, and the lowest }\DIFdelend \DIFaddbegin \DIFadd{.  A physical density therefore has
+components of order zero and two only, and its order-zero }\DIFaddend coefficient is the
+trace, $c_{\bm 0}=\Tr\rho_W$.  \DIFdelbegin \DIFdel{For
+}\DIFdelend \DIFaddbegin \DIFadd{The physical densities do not exhaust $\cV_2$:
+for }\DIFaddend $N=2$ the even part of $\cV_2$ has $1+N(2N+1)=11$ coefficient fields,
+\DIFdelbegin \DIFdel{and }\DIFdelend \DIFaddbegin \DIFadd{while }\DIFaddend the physical densities span a four-dimensional subspace of it.
+Invariance of $\cV_2$ is therefore a weaker statement than invariance of the
+physical sector, and \DIFdelbegin \DIFdel{the two are kept }\DIFdelend \DIFaddbegin \DIFadd{we keep the two }\DIFaddend apart below.
+\DIFaddbegin 
+
+\DIFaddend \subsection{The excess coupling term is a raising operator}
+\label{sec:raising}
+\DIFdelbegin \DIFdel{Differentiation raises
+the Hermite order }\DIFdelend \DIFaddbegin 
+
+\DIFadd{The Hermite functions turn derivatives into a ladder.  Each derivative raises
+the order by one}\DIFaddend , $\partial_{z_i}(\varphi\He_{\n})=-\varphi\He_{\n+\e_i}$, so
+that
+\begin{equation}
+\frac{\partial^2}{\partial z_i\partial z_j}\bigl(\varphi\He_{\n}\bigr)
+=\varphi\He_{\n+\e_i+\e_j},
+\label{eq:raise}
+\end{equation}
+\DIFdelbegin \DIFdel{while }\DIFdelend \DIFaddbegin \DIFadd{whereas }\DIFaddend multiplication by $z_i$ both raises and lowers it,
+$z_i\He_{\n}=\He_{\n+\e_i}+n_i\He_{\n-\e_i}$.  In the variables $z$ the excess
+term \DIFdelbegin \DIFdel{is
+}\DIFdelend \DIFaddbegin \DIFadd{reads
+}\DIFaddend $i\cL_m'=\tfrac14\sum_{ij}\partial_R\HH_{ij}\,\partial_{z_i}\partial_{z_j}\partial_P$,
+and \DIFdelbegin \DIFdel{by Eq.~\eqref{eq:raise} }\DIFdelend its contribution to the time derivative of each Hermite component is
+\begin{equation}
+-i\cL_m'\bigl[c_{\n}\,\varphi\He_{\n}\bigr]
+=-\frac{1}{4}\sum_{ij}\partial_R\HH_{ij}\,\bigl(\partial_Pc_{\n}\bigr)\,
+\varphi\He_{\n+\e_i+\e_j}.
+\label{eq:excess-raise}
+\end{equation}
+The excess coupling \DIFdelbegin \DIFdel{term therefore }\DIFdelend \DIFaddbegin \DIFadd{thus does one thing only: it }\DIFaddend moves every component \DIFdelbegin \DIFdel{up by two
+orders and does nothing else.
+The Poisson bracket }\DIFdelend \DIFaddbegin \DIFadd{two
+orders up the ladder, at a rate set by the momentum gradient of its
+coefficient and by the gradient of the electronic Hamiltonian.
+}
+
+\DIFadd{The Poisson-bracket }\DIFaddend operator $i\cL_m^{\PB}$ has three parts\DIFaddbegin \DIFadd{, and only one of
+them changes the order}\DIFaddend .  The mapping part generates the flow $\dot x=Kx$ with
+$K=\hbar^{-1}\JJ\HH$ and
+$\JJ=\bigl(\begin{smallmatrix}0&\one\\-\one&0\end{smallmatrix}\bigr)$.
+\DIFdelbegin \DIFdel{Since }\DIFdelend \DIFaddbegin \DIFadd{Because }\DIFaddend $\HH$ commutes with $\JJ$ for every Hermitian $h$, $K$ is
+antisymmetric\DIFdelbegin \DIFdel{.  The resulting }\DIFdelend \DIFaddbegin \DIFadd{, and the }\DIFaddend flow is a rotation of mapping space: it preserves the
+Gaussian and \DIFdelbegin \DIFdel{each }\DIFdelend \DIFaddbegin \DIFadd{every }\DIFaddend subspace of fixed total \DIFdelbegin \DIFdel{Hermite order, while
+mixing basis functions within that subspace}\DIFdelend \DIFaddbegin \DIFadd{order, mixing functions only within
+it}\DIFaddend .  The bath advection $-(P/M)\partial_R$ does not \DIFdelbegin \DIFdel{act on }\DIFdelend \DIFaddbegin \DIFadd{touch }\DIFaddend $z$ \DIFdelbegin \DIFdel{.  The bath-momentum term $\partial_RH_m\,\partial_P\rho_m$ }\DIFdelend \DIFaddbegin \DIFadd{at all.  The
+force term }\DIFaddend of $-i\cL_m^{\PB}\rho_m$\DIFaddbegin \DIFadd{, $\partial_RH_m\,\partial_P\rho_m$,
+}\DIFaddend multiplies the momentum derivative of the density by
+\DIFdelbegin \DIFdel{the potential gradient
+}\DIFdelend $\partial_RH_m=\partial_RV_b+\tfrac14\sum_{ij}\partial_R\HH_{ij}(z_iz_j-\delta_{ij})$,
+and applying the recurrence for $z_i\He_{\n}$ twice \DIFdelbegin \DIFdel{gives
+}\DIFdelend \DIFaddbegin \DIFadd{separates this
+multiplication into a raising part and the rest,
+}\DIFaddend \begin{equation}
+(z_iz_j-\delta_{ij})\He_{\n}=\He_{\n+\e_i+\e_j}+\cT_{ij}\He_{\n},
+\label{eq:force-split}
+\end{equation}
+with
+\begin{equation}
+\begin{split}
+\cT_{ij}\He_{\n}={}&n_j\He_{\n+\e_i-\e_j}+n_i\He_{\n-\e_i+\e_j}\\
+&+n_i(n_j-\delta_{ij})\He_{\n-\e_i-\e_j}.
+\end{split}
+\label{eq:T}
+\end{equation}
+\DIFdelbegin \DIFdel{Terms in Eq.~\eqref{eq:T} }\DIFdelend \DIFaddbegin \DIFadd{where terms }\DIFaddend with a negative Hermite index \DIFdelbegin \DIFdel{are understood to
+}\DIFdelend vanish.  The \DIFdelbegin \DIFdel{first term of Eq.~\eqref{eq:force-split} is the }\DIFdelend raising part of the
+force \DIFdelbegin \DIFdel{.
+It }\DIFdelend enters the time derivative with the coefficient
+$+\tfrac14\partial_R\HH_{ij}$ and the same Hermite function as
+Eq.~\eqref{eq:excess-raise}, which carries $-\tfrac14\partial_R\HH_{ij}$.  The
+two cancel \DIFaddbegin \DIFadd{exactly, }\DIFaddend for every $\n$.  What remains of the force\DIFdelbegin \DIFdel{is }\DIFdelend \DIFaddbegin \DIFadd{, }\DIFaddend $\cT_{ij}$,
+\DIFdelbegin \DIFdel{which }\DIFdelend keeps the order or lowers it by two.  The full Liouville operator therefore
+never raises the Hermite order\DIFdelbegin \DIFdel{.
+Substituting the Hermite expansion into the full mapping QCLE and collecting
+}\DIFdelend \DIFaddbegin \DIFadd{: the excess coupling removes exactly the upward
+push that the mapping-dependent force on the bath would otherwise exert.
+}
+
+\DIFadd{Collecting }\DIFaddend coefficients in $\cc(R,P,t)$ \DIFdelbegin \DIFdel{gives
+}\DIFdelend \DIFaddbegin \DIFadd{turns the full mapping QCLE into the
+Hermite-coefficient equations
+}\DIFaddend \begin{equation}
+\partial_t\cc=-\frac{P}{M}\,\partial_R\cc+\mathsf R\DIFdelbegin \DIFdel{(R)}\DIFdelend \,\cc
++\mathsf G\DIFdelbegin \DIFdel{(R)}\DIFdelend \,\partial_P\cc,
+\label{eq:coeff}
+\end{equation}
+with
+\begin{equation}
+\mathsf R=-\sum_{ij}K_{ij}\,\mathsf N^{ij},\qquad
+\mathsf G=\partial_RV_b\,\mathsf 1+\frac{1}{4}\sum_{ij}\partial_R\HH_{ij}\,
+\mathsf T^{ij}.
+\label{eq:RG}
+\end{equation}
+The matrices $\mathsf N^{ij}_{\m\n}=n_i\,\delta_{\m,\n-\e_i+\e_j}$ and
+$\mathsf T^{ij}$, whose elements are the coefficients in Eq.~\eqref{eq:T}, are
+sparse integer matrices fixed by the Hermite basis\DIFaddbegin \DIFadd{.  The matrices $\mathsf R$
+and $\mathsf G$ in Eqs.~\eqref{eq:coeff} and \eqref{eq:PBcoeff} depend on $R$}\DIFaddend ;
+the model enters only through the fields $K(R)$, $\partial_R\HH(R)$ and
+$\partial_RV_b(R)$.  We have checked Eqs.~\eqref{eq:coeff} and \eqref{eq:RG}
+against the full mapping QCLE by computer algebra on every Hermite function
+of order up to four (supplementary material, Sec.~\DIFdelbegin \DIFdel{S5}\DIFdelend \DIFaddbegin \DIFadd{\ref{S-sec:S5}}\DIFaddend ).  The rotation couples
+$\n$ to $\n-\e_i+\e_j$ \DIFdelbegin \DIFdel{and keeps the order; }\DIFdelend \DIFaddbegin \DIFadd{at the same order, and }\DIFaddend the force couples it to the same
+targets and to $\n-\e_i-\e_j$.  \DIFdelbegin \DIFdel{The equation for a
+}\DIFdelend \DIFaddbegin \DIFadd{A }\DIFaddend coefficient of order $k$ \DIFdelbegin \DIFdel{therefore depends only on
+}\DIFdelend \DIFaddbegin \DIFadd{is therefore driven
+only by }\DIFaddend coefficients of orders $k$ and $k+2$\DIFdelbegin \DIFdel{.  Hermite-order }\DIFdelend \DIFaddbegin \DIFadd{: }\DIFaddend parity is conserved \DIFdelbegin \DIFdel{, }\DIFdelend and every
+$\cV_K$ is invariant.  \DIFdelbegin \DIFdel{Thus, for the full mapping QCLE, a density initially supported through }\DIFdelend \DIFaddbegin \DIFadd{A density that starts with components up to }\DIFaddend order $K$
+can be propagated \DIFdelbegin \DIFdel{with an order-$K$
+truncation without approximation}\DIFdelend \DIFaddbegin \DIFadd{exactly with a truncation at order $K$}\DIFaddend .
+Figure~\ref{fig:ladder} shows the \DIFdelbegin \DIFdel{resulting }\DIFdelend coupling pattern for $N=2$ in the basis of
+all even orders up to four ($\clModes$ modes), together with that of the
+\DIFdelbegin \DIFdel{Poisson bracket approximation , discussed in }\DIFdelend \DIFaddbegin \DIFadd{Poisson-bracket approximation of }\DIFaddend Sec.~\ref{sec:pbme}, in which the raising part
+of the force survives.
+\DIFaddbegin 
+
+\DIFaddend \begin{figure*}[t]
+\centering
+\begin{minipage}[c]{0.56\textwidth}
+\centering
+\sbox{\ladderbox}{\begin{tikzpicture}[>={Latex[length=1.8mm]},font=\small,x=1cm,y=1cm]
+  \node[font=\bfseries] at (-0.55,4.35) {(a)};
+  \foreach \X/\lab in {0/{full, $i\cL_m$},4.35/{Poisson bracket, $i\cL_m^{\PB}$}}{
+    \begin{scope}[xshift=\X cm]
+      \foreach \k/\y in {0/0,2/1.2,4/2.4,6/3.6}{
+        \draw[gray!55] (0,\y) -- (3.7,\y);
+        \node[gray!60!black,anchor=east,font=\footnotesize] at (0,\y) {$\k$};}
+      \node[anchor=south] at (1.85,3.85) {\lab};
+      \fill[blue!10] (0.12,-0.2) rectangle (0.95,1.4);
+      \node[blue!50!black,font=\scriptsize,rotate=90] at (0.3,0.6) {physical};
+    \end{scope}}
+  \node[rotate=90,gray!60!black,font=\footnotesize] at (-0.55,1.8) {Hermite order};
+  % exact
+  \draw[->,thick] (0.6,1.33) arc[start angle=200,end angle=-20,radius=0.22];
+  \draw[->,thick,green!45!black] (1.25,1.12) -- (1.25,0.08);
+  \draw[->,thick,red!70!black] (1.85,1.28) -- (1.85,2.32);
+  \draw[->,thick,red!70!black] (2.55,1.28) -- (2.55,2.32);
+  \node[red!70!black,anchor=east,font=\footnotesize] at (1.82,1.8) {$+\tfrac14$};
+  \node[red!70!black,anchor=west,font=\footnotesize] at (2.58,1.8) {$-\tfrac14$};
+  \draw[red!70!black,thick] (1.7,2.62) -- (2.7,2.62);
+  \node[anchor=south,font=\scriptsize,align=center] at (2.2,2.62) {force $+$ excess\\[-1pt] cancel};
+  % Poisson bracket
+  \begin{scope}[xshift=4.35cm]
+    \draw[->,thick] (0.6,1.33) arc[start angle=200,end angle=-20,radius=0.22];
+    \draw[->,thick,green!45!black] (1.25,1.12) -- (1.25,0.08);
+    \draw[->,thick,red!70!black] (1.9,0.08) -- (1.9,1.12);
+    \draw[->,thick,red!70!black] (1.9,1.28) -- (1.9,2.32);
+    \draw[->,thick,red!70!black,dashed] (1.9,2.48) -- (1.9,3.52);
+    \node[anchor=west,font=\scriptsize,align=left] at (2.0,0.6) {back reaction\\[-1pt] altered, Eq.~\eqref{eq:inframe}};
+    \node[anchor=west,font=\scriptsize,align=left] at (2.0,1.8) {leak, Eq.~\eqref{eq:quartic}};
+    \node[anchor=west,font=\scriptsize] at (2.0,3.0) {and so on};
+  \end{scope}
+\end{tikzpicture}}%
+\ifdim\wd\ladderbox>\linewidth
+  \resizebox{\linewidth}{!}{\usebox{\ladderbox}}%
+\else
+  \usebox{\ladderbox}%
+\fi
+\end{minipage}\hfill
+\begin{minipage}[c]{0.42\textwidth}
+\centering
+\includegraphics[width=\linewidth]{figures/paper_fig1_selection.pdf}
+\end{minipage}
+\caption{\label{fig:ladder}Couplings between Hermite orders.  (a) Under the full
+Liouville operator the raising contributions of the force ($+\tfrac14$) and of
+the excess coupling \DIFdelbeginFL \DIFdelFL{term }\DIFdelendFL ($-\tfrac14$) cancel\DIFdelbeginFL \DIFdelFL{, so every coupling keeps the
+order (loop) or lowers it by two}\DIFdelendFL ; in the Poisson bracket approximation
+the raising part survives \DIFaddbeginFL \DIFaddFL{(leak) and the order-lowering back reaction is
+altered}\DIFaddendFL .  (b) Nonzero blocks of the coefficient operators \DIFdelbeginFL \DIFdelFL{in
+}\DIFdelendFL \DIFaddbeginFL \DIFaddFL{of
+}\DIFaddendFL Eqs.~\eqref{eq:coeff} and \eqref{eq:PBcoeff} for $N=2$, coloured by the change
+of order.}
+\end{figure*}
+\DIFaddbegin 
+
+\DIFaddend Part of this cancellation is known from the physical sector.  Evaluated
+between physical states, the force and \DIFdelbegin \DIFdel{excess contributions }\DIFdelend \DIFaddbegin \DIFadd{the excess coupling }\DIFaddend each produce a
+traced term with coefficient $\pm\tfrac14$, and \DIFdelbegin \DIFdel{these
+}\DIFdelend \DIFaddbegin \DIFadd{the two
+}\DIFaddend cancel;\cite{nassimi2010,kelly2012} Kelly \emph{et al.} \DIFdelbegin \DIFdel{proved}\DIFdelend \DIFaddbegin \DIFadd{showed}\DIFaddend , moreover, that
+$i\cL_m$ commutes with the projector onto the physical
+sector.\cite{kelly2012}  The cancellation derived here holds for every Hermite
+function, and \DIFdelbegin \DIFdel{it is this that }\DIFdelend \DIFaddbegin \DIFadd{this is what }\DIFaddend makes each $\cV_K$ invariant.  It does not by
+itself show that the physical sector, a four-dimensional subspace of the
+eleven-dimensional even part of $\cV_2$ for $N=2$, is invariant; that is the
+result of Ref.~\onlinecite{kelly2012}, which in the present variables takes
+the following form.
+\DIFaddbegin 
+
+
+\DIFaddend \subsection{The physical sector and the subsystem QCLE}
+\label{sec:physical}
+\DIFaddbegin 
+
+\DIFaddend A physical density corresponds to $\cc=\mathsf B\,{\rm vec}(\rho_W)$, where the
+constant $11\times4$ matrix $\mathsf B$ (for $N=2$) contains the Hermite
+coefficients of the polynomials $\Pi_{\lambda\lambda'}$.  Its left inverse in
+the Hermite metric $\mathsf W={\rm diag}(\n!)$,
+$\mathsf D=(\mathsf B^\dagger\mathsf W\mathsf B)^{-1}\mathsf B^\dagger\mathsf W$,
+reads \DIFdelbegin \DIFdel{out }\DIFdelend the density matrix \DIFaddbegin \DIFadd{back out}\DIFaddend ; applied to a vector with components outside
+the physical sector, it returns the density matrix of the orthogonal
+projection onto the sector in that metric.  Restricted to the range of
+$\mathsf B$, Eq.~\eqref{eq:coeff} is the subsystem QCLE, Eq.~\eqref{eq:qcle};
+we have verified this identity in all matrix elements by computer algebra
+(Sec.~\DIFdelbegin \DIFdel{S5}\DIFdelend \DIFaddbegin \DIFadd{\ref{S-sec:S5}}\DIFaddend ).  Because the range of $\mathsf B$ is invariant, \DIFdelbegin \DIFdel{Eq.~\eqref{eq:coeff} is}\DIFdelend \DIFaddbegin \DIFadd{the
+Hermite-coefficient equations are}\DIFaddend , for physical initial data, an exact but
+redundant form of \DIFdelbegin \DIFdel{Eq.~\eqref{eq:qcle}}\DIFdelend \DIFaddbegin \DIFadd{the subsystem QCLE}\DIFaddend : the seven coefficient combinations
+outside the physical sector \DIFdelbegin \DIFdel{remain zero .  How closely }\DIFdelend \DIFaddbegin \DIFadd{start at zero and stay there.  How well }\DIFaddend a
+numerical propagation keeps them \DIFaddbegin \DIFadd{at }\DIFaddend zero is measured by the relative residual
+\begin{equation}
+\begin{gathered}
+\epsilon_{\rm phys}(t)=\frac{\|(\mathsf 1-\mathsf B\mathsf D)\,\cc\|_{\mathsf W}}{\|\cc\|_{\mathsf W}},\\
+\|\cc\|_{\mathsf W}^2=\int dR\,dP\,\sum_{\n}\n!\,|c_{\n}|^2 .
+\end{gathered}
+\label{eq:eps}
+\end{equation}
+For physical initial data \DIFdelbegin \DIFdel{, the graded representation contains no
+additional
+dynamical information beyond }\DIFdelend \DIFaddbegin \DIFadd{the Hermite-order decomposition therefore adds no
+dynamical information to }\DIFaddend Eq.~\eqref{eq:qcle} \DIFdelbegin \DIFdel{while the evolution remains
+}\DIFdelend \DIFaddbegin \DIFadd{as long as the evolution stays }\DIFaddend in
+the physical sector.  \DIFdelbegin \DIFdel{The Poisson-bracket approximation can drive the
+density out of }\DIFdelend \DIFaddbegin \DIFadd{Its value lies elsewhere: it makes visible how an
+approximate dynamics leaves }\DIFaddend that sector.
+
+\subsection{Structure of the Poisson bracket approximation}
+\label{sec:pbme}
+\DIFdelbegin \DIFdel{Because }\DIFdelend \DIFaddbegin 
+
+\DIFadd{Since }\DIFaddend $i\cL_m^{\PB}=i\cL_m-i\cL_m'$, Eqs.~\eqref{eq:excess-raise} and
+\eqref{eq:force-split} give the PBME in the same basis\DIFdelbegin \DIFdel{:
+}\DIFdelend \DIFaddbegin \DIFadd{,
+}\DIFaddend \begin{equation}
+\partial_t\cc\big|_{\PB}=\Bigl[-\frac{P}{M}\,\partial_R+\mathsf R
++\mathsf G\,\partial_P\Bigr]\cc
++\frac{1}{4}\sum_{ij}\partial_R\HH_{ij}\,\mathsf U^{ij}\,\partial_P\cc,
+\label{eq:PBcoeff}
+\end{equation}
+with $\mathsf U^{ij}_{\m\n}=\delta_{\m,\n+\e_i+\e_j}$.  The approximation adds to
+the exact dynamics \DIFdelbegin \DIFdel{precisely }\DIFdelend \DIFaddbegin \DIFadd{exactly }\DIFaddend the raising part of the force, \DIFdelbegin \DIFdel{which acts
+}\DIFdelend \DIFaddbegin \DIFadd{and this term acts
+differently }\DIFaddend on the two components of a physical density\DIFdelbegin \DIFdel{, of order zero and two, in different
+ways.
+It raises }\DIFdelend \DIFaddbegin \DIFadd{.
+}
+
+\DIFadd{Acting on }\DIFaddend the order-zero component, whose coefficient is \DIFaddbegin \DIFadd{the total nuclear
+distribution }\DIFaddend $\Tr\rho_W$, \DIFdelbegin \DIFdel{into
+order two}\DIFdelend \DIFaddbegin \DIFadd{it produces an order-two term}\DIFaddend .  With the traceless
+convention \DIFdelbegin \DIFdel{, this contribution }\DIFdelend \DIFaddbegin \DIFadd{this term }\DIFaddend lies in the physical sector, so the PBME changes the
+evolution of the \DIFdelbegin \DIFdel{matrix readout
+}\DIFdelend \DIFaddbegin \DIFadd{electronic density matrix }\DIFaddend itself:
+\begin{equation}
+\partial_t\rho_W\big|_{\PB}-\partial_t\rho_W\big|_{\rm QCLE}
+=\frac{1}{4}\,\bigl(\partial_R\bh\bigr)\,\partial_P\Tr\rho_W .
+\label{eq:inframe}
+\end{equation}
+This is the physical matrix element of the excess operator \DIFdelbegin \DIFdel{obtained }\DIFdelend \DIFaddbegin \DIFadd{found }\DIFaddend by Kelly
+\emph{et al.}:\cite{kelly2012} a \DIFdelbegin \DIFdel{force term, acting }\DIFdelend \DIFaddbegin \DIFadd{spurious force, proportional to the gradient
+of the electronic Hamiltonian, that acts }\DIFaddend on the momentum gradient of the
+total \DIFdelbegin \DIFdel{bath distribution$\Tr\rho_W$, that the }\DIFdelend \DIFaddbegin \DIFadd{nuclear distribution.  The }\DIFaddend exact back reaction \DIFdelbegin \DIFdel{does not contain}\DIFdelend \DIFaddbegin \DIFadd{contains no such term}\DIFaddend .
+With the untraced convention the raised term is not \DIFaddbegin \DIFadd{even }\DIFaddend a physical density:
+it differs from the physical density of
+$\tfrac14(\partial_Rh)\,\partial_P\Tr\rho_W$ by a multiple of the Gaussian
+itself (Sec.~\DIFdelbegin \DIFdel{S4).
+The PBME also raises }\DIFdelend \DIFaddbegin \DIFadd{\ref{S-sec:S4}).
+}
+
+\DIFadd{Acting on }\DIFaddend the order-two components\DIFdelbegin \DIFdel{to }\DIFdelend \DIFaddbegin \DIFadd{, the same term produces components of
+}\DIFaddend order four, which \DIFdelbegin \DIFdel{is absent
+from every physical density .  Define }\DIFdelend \DIFaddbegin \DIFadd{no physical density contains.  In the oscillator picture
+these are doubly excited states: the PBME pushes population out of the
+single-excitation manifold.  With }\DIFaddend the PBME time-derivative amplitude
+$q_{\PB}=-i\cL_m^{\PB}\rt^{\rm phys}/\varphi$ \DIFdelbegin \DIFdel{, and let $\mathsf P_2$ be }\DIFdelend \DIFaddbegin \DIFadd{and }\DIFaddend the orthogonal projector
+\DIFaddbegin \DIFadd{$\mathsf P_2$ }\DIFaddend onto $\cV_2$ in the Gaussian-weighted inner product\DIFdelbegin \DIFdel{.
+The }\DIFdelend \DIFaddbegin \DIFadd{, the
+}\DIFaddend fourth-order part is
+\begin{equation}
+\begin{gathered}
+(\mathsf 1-\mathsf P_2)\,q_{\PB}=\wick{q^{(4)}},\\
+q^{(4)}=\frac{1}{4}\sum_{ij}\partial_R\HH_{ij}\,z_iz_j
+\sum_{\lambda\lambda'}\Pi^{(2)}_{\lambda\lambda'}(z)\,
+\partial_P\rho_W^{\lambda'\lambda},
+\end{gathered}
+\label{eq:quartic}
+\end{equation}
+where $\Pi^{(2)}_{\lambda\lambda'}=\Pi_{\lambda\lambda'}+\delta_{\lambda\lambda'}$
+is the homogeneous quadratic part of the projector polynomial \DIFdelbegin \DIFdel{, }\DIFdelend and
+$\wick{\cdots}$ replaces each monomial $z^{\bm\alpha}$ by $\He_{\bm\alpha}(z)$.
+This Hermite-ordered expression is the component orthogonal to $\cV_2$; it
+differs from the ordinary product by lower-order terms.  For $N=2$ \DIFdelbegin \DIFdel{, }\DIFdelend the defect
+occupies $\nQuarticModes$ of the $35$ Hermite functions of fourth order.
+Mapping symbols of subsystem operators are at most quadratic, so \DIFdelbegin \DIFdel{fourth-order components are orthogonal }\DIFdelend \DIFaddbegin \DIFadd{the leaked
+components are invisible }\DIFaddend to the density-matrix readout when they are
+created\DIFdelbegin \DIFdel{.  They can affect the readout
+later}\DIFdelend \DIFaddbegin \DIFadd{; they reach it later, }\DIFaddend through the order-lowering part of the
+dynamics.  \DIFdelbegin \DIFdel{Under repeated
+application , the PBME can increase the highest Hermite }\DIFdelend \DIFaddbegin \DIFadd{Repeated application of the PBME raises the highest }\DIFaddend order by two
+\DIFdelbegin \DIFdel{at each step}\DIFdelend \DIFaddbegin \DIFadd{each time}\DIFaddend , whereas the full \DIFdelbegin \DIFdel{mapping operator does not raise the order; }\DIFdelend \DIFaddbegin \DIFadd{operator never raises it, so }\DIFaddend physical initial
+data \DIFdelbegin \DIFdel{therefore remain }\DIFdelend \DIFaddbegin \DIFadd{stay }\DIFaddend within $\cV_2$ \DIFaddbegin \DIFadd{only }\DIFaddend under the full operator (supplementary
+material, Sec.~\DIFdelbegin \DIFdel{S5).
+The size of the fourth-order defect produced by the PBME acting on }\DIFdelend \DIFaddbegin \DIFadd{\ref{S-sec:S5}).
+}
+
+\DIFadd{The rate at which the PBME leaks }\DIFaddend the exact density \DIFdelbegin \DIFdel{defines a rate,
+}\DIFdelend \DIFaddbegin \DIFadd{out of $\cV_2$ is measured
+by
+}\DIFaddend \begin{equation}
+\mathcal D_4(t)=\frac{\bigl\|(\mathsf 1-\mathsf P_2)\,q_{\PB}(t)\bigr\|}{\bigl\|\rt^{\,\rm phys}(t)/\varphi\bigr\|},
+\label{eq:D4}
+\end{equation}
+where the \DIFdelbegin \DIFdel{function }\DIFdelend norm is the Gaussian-weighted $L^2$ norm \DIFdelbegin \DIFdel{integrated }\DIFdelend over mapping variables and
+bath phase space\DIFdelbegin \DIFdel{:
+}\DIFdelend \DIFaddbegin \DIFadd{, }\DIFaddend $\|f\|^2=\int dR\,dP\,dz\,\varphi(z)|f(z,R,P)|^2$\DIFdelbegin \DIFdel{.
+For $f=\sum_{\n} a_{\n}(R,P)\He_{\n}(z)$, this }\DIFdelend \DIFaddbegin \DIFadd{, which for
+$f=\sum_{\n} a_{\n}(R,P)\He_{\n}(z)$ }\DIFaddend equals
+$\int dR\,dP\sum_{\n}\n!|a_{\n}(R,P)|^2$, the coefficient norm \DIFdelbegin \DIFdel{in
+}\DIFdelend \DIFaddbegin \DIFadd{of
+}\DIFaddend Eq.~\eqref{eq:eps}.  \DIFdelbegin \DIFdel{The ratio has units of }\DIFdelend \DIFaddbegin \DIFadd{$\mathcal D_4$ has the units of an }\DIFaddend inverse time.  Its
+\DIFdelbegin \DIFdel{numerator is
+the norm of a source linear in each of }\DIFdelend \DIFaddbegin \DIFadd{source is bilinear in }\DIFaddend $\partial_R\bh$ and $\partial_P\rho_W$\DIFdelbegin \DIFdel{; the pointwise source vanishes
+wherever either factor
+vanishes.  Since }\DIFdelend \DIFaddbegin \DIFadd{, so it vanishes
+wherever the electronic Hamiltonian does not vary or the nuclear distribution
+has no momentum structure: the PBME leaks only while the nuclei feel
+state-dependent forces.  Because }\DIFaddend $\mathcal D_4$ \DIFdelbegin \DIFdel{requires }\DIFdelend \DIFaddbegin \DIFadd{needs }\DIFaddend only a QCLE solution, it
+is a computable \DIFdelbegin \DIFdel{candidate indicator of PBME error, whose usefulness is tested in }\DIFdelend \DIFaddbegin \DIFadd{indicator of where the PBME will fail; Sec.~\ref{sec:leakage}
+compares it with a measure of the same leakage obtained from trajectories
+alone.
+}
+
+
+
+\section{Closure-corrected trajectories}
+\label{sec:cct}
+
+\DIFadd{The PBME is generated by independent classical trajectories, and everything
+it misses relative to the full mapping QCLE is contained in the excess
+coupling.  Along a trajectory, the excess coupling acts at every instant as a
+small, state-dependent kick that the classical motion of the mapping
+oscillators does not deliver.  This section shows how the effect of these
+kicks on an observable can be added to first order along the same
+trajectories.  The Hermite structure of Sec.~\ref{sec:theory} enters twice:
+it tells us how the trajectories must be started and read so that nothing
+outside the physical sector contaminates the result, and it supplies an
+estimator and an error indicator that rest on the closure.
+}
+
+\subsection{First-order correction along PBME trajectories}
+\label{sec:cct-first}
+
+\DIFadd{The exact and the PBME propagators are related by variation of constants,
+}\begin{equation}
+\DIFadd{e^{-i\cL_mt}=e^{-i\cL_m^{\PB}t}
+-\int_0^t ds\,e^{-i\cL_m^{\PB}(t-s)}\,i\cL_m'\,e^{-i\cL_ms}.
+\label{eq:duhamel}
+}\end{equation}
+\DIFadd{The relation is exact.  It says that the exact evolution differs from the
+PBME by all histories in which the excess coupling acts at some time $s$ and
+the exact dynamics then continues to $t$.  Replacing the exact propagator on
+the right by the PBME propagator keeps the histories with a single action of
+the excess coupling and neglects those in which it acts two or more times.
+Nassimi \emph{et al.} wrote the contribution of the excess coupling in this
+convolution form but did not evaluate it.\cite{nassimi2010}  It can be
+evaluated with the PBME trajectories themselves.  Let $\Phi_t$ be the flow of
+Hamilton's equations for $H_m$ in the variables $X=(z,R,P)$.  The PBME
+propagator transports a density along this flow, which preserves phase-space
+volume, and an observable $O(X)$ evolves as $O\circ\Phi_t$.  The coefficients
+of $i\cL_m'$ depend only on $R$, so three integrations by parts give
+$(i\cL_m')^{\dagger}=-i\cL_m'$, and the average of an observable becomes, to
+first order in the excess coupling,
+}\begin{equation}
+\DIFadd{\begin{split}
+\langle O\rangle_{\rm CCT}(t)={}&\int dX\,\rt(X,0)\,O(\Phi_tX)\\
+&+\int_0^t ds\int dX\,\rt(X,0)\,g_{t-s}(\Phi_sX),
+\end{split}
+\label{eq:cct}
+}\end{equation}
+\DIFadd{with $g_\tau=i\cL_m'(O\circ\Phi_\tau)$.  Here $i\cL_m'$ is the operator of
+}\DIFaddend Sec.~\DIFdelbegin \DIFdel{\ref{sec:defect-results}}\DIFdelend \DIFaddbegin \DIFadd{\ref{sec:raising}, summed over the bath coordinates when there are
+several.  The integrand has a direct meaning: $g_{t-s}(\Phi_sX)$ is the change
+of the observable at the final time caused by a kick delivered to the
+trajectory at time $s$, a kick that bends the mapping variables to second
+order and displaces the bath momentum to first order, with a strength set by
+the gradient of the electronic Hamiltonian at $R(s)$ }[\DIFadd{Fig.~\ref{fig:method}(b)}]\DIFadd{.  Each trajectory thus
+corrects its own contribution.  The required derivatives of the final
+observable with respect to the phase-space point of the trajectory at time
+$s$, up to third order, are obtained by propagating the sensitivities of the
+trajectory backward from the final time, and the integral over $s$ is
+evaluated by quadrature.  No density, grid, branching or coupling between
+trajectories is needed.  We call this approximation closure-corrected
+trajectories (CCT)}\DIFaddend .
+
+%DIF <  =====================================================================
+\DIFdelbegin %DIFDELCMD < \section{Model and computational methods}
+%DIFDELCMD < \label{sec:methods}
+%DIFDELCMD < %%%
+%DIF <  =====================================================================
+\DIFdelend \DIFaddbegin \DIFadd{The correction leaves the trace unchanged trajectory by trajectory.  The
+mapping symbol of the identity depends on the mapping variables only through
+the total oscillator action, which the PBME flow conserves; its composition
+with the flow therefore does not depend on $P$, and $i\cL_m'$ annihilates it.
+}\DIFaddend 
+
+\DIFdelbegin %DIFDELCMD < \subsection{Model}
+%DIFDELCMD < %%%
+\DIFdelend \DIFaddbegin \subsection{Projected observables on a ring of fixed mapping actions}
+\label{sec:cct-pf}
+\DIFaddend 
+
+\DIFdelbegin \DIFdel{We use Tully's }\DIFdelend \DIFaddbegin \DIFadd{Equation~\eqref{eq:cct} must still be averaged over an initial distribution of
+the mapping variables, and this choice turns out to decide whether the method
+works.  For the physical density of Eq.~\eqref{eq:rhophys}, the mapping
+variables are Gaussian and each trajectory carries a signed weight.  The
+correction multiplies this weight by third derivatives of the trajectory, and
+it then fluctuates so strongly that, at the lowest incident momenta of the
+dual avoided crossing, its distribution proved too heavy-tailed for a
+reliable mean (Sec.~\ref{S-sec:S10}).  Focused initial conditions, in which each mapping
+oscillator starts on a circle of fixed action,\cite{bonella2003} remove most of
+these fluctuations.  The usual focused distribution, however, does not
+represent the physical density exactly: it has weight outside the physical
+sector, that weight evolves differently once the nuclei feel the electronic
+state, and the populations it yields depart from those of the QCLE at fourth
+order in time (Sec.~\ref{S-sec:S10}).
+}
+
+\DIFadd{The Hermite structure resolves this conflict.  The mapping QCLE is the
+phase-space image of a QCLE for $N$ bosonic modes whose subsystem Hamiltonian
+conserves the number of excitations; the physical states are the singly
+excited ones, and the full mapping dynamics never couples this block to the
+others.\cite{kelly2012}  The projection of an observable $|a\rangle\langle b|$
+onto the singly excited block has a mapping symbol proportional to
+$\phi\,\Pi_{ba}$, a function in the physical sector, so a projected observable
+sees only the singly excited part of whatever mapping distribution it is
+averaged over.  For a ring of fixed actions $n_1=n_1^*$ and $n_2=n_2^*$, with
+$n_\lambda=(r_\lambda^2+p_\lambda^2)/2\hbar$ and uniformly distributed phases,
+that part is proportional to
+$(4n_1^*-1)|1\rangle\langle1|+(4n_2^*-1)|2\rangle\langle2|$.  It represents the
+initial state $|1\rangle\langle1|$ exactly when $n_2^*=\tfrac14$, the action at
+which $\Pi_{22}$ vanishes.  With this ring and projected observables, the full
+mapping dynamics reproduces the QCLE for every $n_1^*>\tfrac14$, after
+division by a constant fixed at $t=0$ (Sec.~\ref{S-sec:S10}).  We use $n_1^*=\tfrac32$, the
+mean action of the occupied oscillator in the physical density, chosen before
+any calculation }[\DIFadd{Fig.~\ref{fig:method}(a)}]\DIFadd{.  We call this choice the
+projected-focused (PF) representation: focused, because like focused initial
+conditions\cite{bonella2003} it places each oscillator on a circle of fixed
+action, and projected, because it is read with projected observables.  The
+PBME and CCT evaluated in it are denoted PF-PBME and PF-CCT.  The PBME flow itself
+is unchanged; only the starting points and the observables differ.  PF-PBME
+is therefore not a new dynamics but a better-posed sampling of the old one:
+whatever error it has comes from the leakage of the trajectories during the
+propagation, and none from the initial distribution or from the readout.
+}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig_method.pdf}
+\caption{\label{fig:method}\DIFaddFL{How PF-PBME and PF-CCT work.  (a) The PF ring in the phase planes
+$(r_\lambda,p_\lambda)$ of the two mapping oscillators, with the four phase points of
+a quarter-turn orbit.  (b) The first-order correction of Eq.~\eqref{eq:cct}: the
+response of the observable at time $t$ to the action of the excess coupling at
+time $s$.  (c) Correction applied by PF-CCT against the correction needed to
+bring PF-PBME to the QCLE, dual avoided crossing; (d) the same for the
+conical-intersection model up to $t=\revCIwindowT$.  Bars, two standard errors;
+grey band, the tolerance.}}
+\end{figure*}
+
+\subsection{Phase harmonics, quarter-turn orbits and a closure bound}
+\label{sec:cct-bound}
+
+\DIFadd{Because the full mapping dynamics preserves the physical
+sector,\cite{kelly2012} a projected observable remains projected as it
+evolves: at time $t$ it is a combination of the functions $\phi\,\Pi_{ba}$
+whose coefficients $O_{ab}(t;R,P)$ are the matrix elements of the observable
+propagated by the subsystem QCLE.  On the PF ring $\Pi_{22}$ vanishes,
+$\Pi_{11}$ is constant, and $\Pi_{12}$ and $\Pi_{21}$ vary with the relative
+phase $\theta$ of the two oscillators as $e^{\mp i\theta}$.  The exactly
+propagated estimate of a trajectory therefore depends on $\theta$ only through
+the lowest harmonics,
+}\begin{equation}
+\DIFadd{u(\theta)=O_{11}(t;R,P)+\gamma\bigl[O_{12}(t;R,P)\,e^{i\theta}
++O_{21}(t;R,P)\,e^{-i\theta}\bigr],
+\label{eq:harmonics}
+}\end{equation}
+\DIFadd{with a constant $\gamma$ fixed by $n_1^*$ (Sec.~\ref{S-sec:S10}).  Physically, the relative
+phase of the oscillators carries the electronic coherence, and an exact
+estimate can depend on it only as a coherence does, through $e^{\pm i\theta}$.
+Under the PBME, and to a much smaller extent under CCT, the estimates acquire
+higher harmonics.  These are the signature, trajectory by trajectory, of the
+leakage out of the physical sector.
+}
+
+\DIFadd{Two consequences follow.  First, if each trajectory is replaced by four that
+differ only in the relative phase, $\theta_0+k\pi/2$ with $k=0,\dots,3$ and
+$\theta_0$ uniform, the average over this quarter-turn orbit remains an
+unbiased estimate for any dynamics.  Under the exact dynamics it would carry
+no phase noise at all, and in general it retains only the harmonics that are
+multiples of four, all of which violate the closure.  Second, the alternating
+sum $b_2=\tfrac14\sum_k(-1)^ku(\theta_0+k\pi/2)$ collects the harmonics
+congruent to two modulo four, which vanish for the exact dynamics.  By
+Parseval's theorem its root-mean-square value over the initial distribution
+bounds the root-mean-square error of the trajectory estimates from below,
+}\begin{equation}
+\DIFadd{\beta^2=\bigl\langle b_2^2\bigr\rangle\le
+\bigl\langle(u-u_{\rm exact})^2\bigr\rangle,
+\label{eq:beta}
+}\end{equation}
+\DIFadd{without any reference calculation.  The bound does not reach the error of the
+mean, which is carried by the zeroth harmonic.  At short times $\beta$ grows
+as $t^3$ for the PBME and as $t^5$ for CCT (Sec.~\ref{S-sec:S10}): the excess coupling
+acts through the momentum dependence of the propagated observable, which the
+nuclear motion creates only at second order in time, and CCT removes the
+first leaked component.  We compare $\beta$ for PF-CCT and
+PF-PBME on the same trajectories: a significant reduction shows that the
+correction has reduced the leakage, and a significant increase flags a
+failure of the correction.  The comparison can detect failure; it cannot
+certify accuracy.
+}
+
+\subsection{Estimator, statistical certification and cost}
+\label{sec:cct-stats}
+
+\DIFadd{PF-CCT estimates $\langle O\rangle(t)$ as the PF-PBME mean over a large set of
+independent trajectories plus the mean correction over a smaller set of
+quarter-turn orbits; the two samples are independent, and their variances
+add.  The correction becomes heavy-tailed whenever some trajectories are
+extremely sensitive to their starting points (Sec.~\ref{sec:horizon}), and we
+therefore check that an estimate does not rest on a few orbits.  For the
+conical-intersection model we require the effective sample size of
+Kish,\cite{kish1965} $n_{\rm eff}=(\sum_jg_j^2)^2/\sum_jg_j^4$ over the orbit
+corrections $g_j$, to be at least $20$.  For the }\DIFaddend dual avoided crossing, \DIFdelbegin \DIFdel{\cite{tully1990}
+$V_{11}=0$, $V_{22}=-Ae^{-BR^2}+E_0$, $V_{12}=V_{21}=Ce^{-DR^2}$,
+with }\DIFdelend \DIFaddbegin \DIFadd{whose
+rules were fixed earlier, we require that no orbit carry more than a tenth of
+$\sum_jg_j^2$ and that at least a twentieth of the orbits be needed to make up
+$99\%$ of it (Sec.~\ref{S-sec:S10}).  At every output time each orbit needs derivatives of
+the flow up to third order along the mapping and momentum directions that
+enter $i\cL_m'$, which makes a PF-CCT trajectory considerably more expensive
+than a PBME trajectory (Sec.~\ref{sec:ci-results}).  The calculation needs no
+grid, and the number of derivatives grows with the number of nuclear
+coordinates as a low power, not exponentially as the size of a phase-space
+grid does.  The algorithm is given step by step in
+Sec.~\ref{S-sec:S10-algorithm} of the supplementary material.
+}
+
+
+
+\section{Models and computational methods}
+\label{sec:methods}
+
+\subsection{Dual avoided crossing}
+\label{sec:model-tully}
+
+\DIFadd{Tully's dual avoided crossing\cite{tully1990} has one nuclear coordinate $R$,
+with conjugate momentum $P$ and mass $M$, and two diabatic states $|1\rangle$
+and $|2\rangle$.  In this basis its Hamiltonian is
+}\begin{equation}
+\DIFadd{\hat H=\frac{P^2}{2M}\,\one+\begin{pmatrix}0 & Ce^{-DR^2}\\[2pt]
+Ce^{-DR^2} & E_0-Ae^{-BR^2}\end{pmatrix},
+\label{eq:tully-model}
+}\end{equation}
+\DIFadd{with }\DIFaddend $A=0.10$, $B=0.28$, $C=0.015$, $D=0.06$, $E_0=0.05$ and $M=2000$ in atomic
+units\DIFdelbegin \DIFdel{, and }\DIFdelend \DIFaddbegin \DIFadd{.  In the notation of Sec.~\ref{sec:theory}, }\DIFaddend $V_b=0$ \DIFdelbegin \DIFdel{before the trace of $h$ }\DIFdelend \DIFaddbegin \DIFadd{and $\hat h(R)$ is
+the matrix in Eq.~\eqref{eq:tully-model}, before its trace }\DIFaddend is moved into
+\DIFdelbegin \DIFdel{it}\DIFdelend \DIFaddbegin \DIFadd{$V_b$.  The energy of state $2$ dips below that of state $1$ around $R=0$, so
+the diabatic curves cross twice, and the coupling turns both crossings into
+avoided crossings.  A packet entering on state $1$ meets them in quick
+succession, and
+the final populations are set by the interference between the two passages,
+which makes the model a sensitive test of how a method treats electronic
+coherence while the nuclei move}\DIFaddend .  The initial state is a minimum-uncertainty
+Gaussian wave packet on diabatic state $1$, centred at $R_0=-15$ with mean
+momentum $P_0$ and width $\sigma_R=10/P_0$, so that $\sigma_P=P_0/20$;
+$\rho_W(R,P,0)$ is its Wigner function.  We \DIFdelbegin \DIFdel{consider
+}\DIFdelend \DIFaddbegin \DIFadd{use }\DIFaddend $P_0=10$, $20$, $30$, $40$, $70$
+and $100$ and propagate to $T=2M|R_0|/P_0$, the time the packet centre needs to
+cross the interaction region at its initial speed ($T=\TTPSeventy$ at
+$P_0=70$, rounded up to a multiple of the time step $0.5$).  At $P_0=10$ the
+incident kinetic energy lies below the asymptotic energy of state $2$, which
+is \DIFaddbegin \DIFadd{then }\DIFaddend populated only while the packet \DIFdelbegin \DIFdel{crosses }\DIFdelend \DIFaddbegin \DIFadd{is in }\DIFaddend the interaction region.  The
+observables are the diabatic populations $\rho^{aa}(t)=\int dR\,dP\,\rho_W^{aa}$,
+the populations $\int dR\,dP\,\langle k;R|\rho_W|k;R\rangle$ of the lower
+($k=1$) and upper ($k=2$) adiabatic states $|k;R\rangle$, \DIFdelbegin \DIFdel{the eigenvectors of $h(R)$, and
+the
+electronic coherence $\rho^{12}(t)=\int dR\,dP\,\rho_W^{12}$.  The error
+measures defined below use }\DIFdelend \DIFaddbegin \DIFadd{and the electronic
+coherence $\rho^{12}(t)=\int dR\,dP\,\rho_W^{12}$.
+}
+
+\subsection{Conical intersection at the top of a double-well barrier}
+\label{sec:model-ci}
+
+\DIFadd{The second model is designed to be hard for trajectory methods.  It has two
+nuclear coordinates $R=(R_x,R_y)$ with momenta $P=(P_x,P_y)$, a common mass
+$M$, and two diabatic states,
+}\begin{equation}
+\DIFadd{\begin{split}
+\hat H={}&\Bigl[\frac{P_x^2+P_y^2}{2M}+\beta\bigl(R_x^2-a^2\bigr)^2
++\frac{1}{2}M\omega_y^2R_y^2\Bigr]\one\\
+&+\kappa R_x\hat\sigma_z+\lambda R_y\hat\sigma_x .
+\end{split}
+\label{eq:ci-model}
+}\end{equation}
+\DIFadd{Along $R_x$ the nuclei move in a symmetric double well with minima at $\pm a$
+and a barrier of height $V^\ddagger=\beta a^4$; the term $\kappa
+R_x\hat\sigma_z$ lowers diabatic state $1$ in the left well and state $2$ in
+the right one, and $\lambda R_y\hat\sigma_x$ couples the two states away from
+$R_y=0$.  The adiabatic surfaces $V_0\pm(\kappa^2R_x^2+\lambda^2R_y^2)^{1/2}$,
+with $V_0$ the scalar potential, intersect conically at the origin, which is
+also the top of the barrier (Sec.~\ref{sec:ci-model-results}).  A packet that crosses
+from one well to the other must therefore pass close to the intersection, and
+at the same time it moves over an unstable saddle, where neighbouring
+trajectories separate exponentially.  The forces along the two coordinates
+involve $\hat\sigma_z$ and $\hat\sigma_x$ and do not commute, so the electronic
+state cannot be described by a single adiabatic surface.  The parameters, in
+atomic units, are $M=\revCIM$, a well frequency
+$\omega_x=(8\beta a^2/M)^{1/2}=\revCIomegax$, $V^\ddagger=\revCIVb$ (two vibrational
+quanta), so that $a=\revCIa$ and $\beta=\revCIbeta$, $\omega_y=\revCIomegay$,
+$\kappa=\revCIkappa$, which displaces the diabatic minima by
+$\pm\tfrac12\hbar\omega_x$, and $\lambda=\revCIlambda$.  The coupling $\lambda$ is
+chosen so that a classical Landau--Zener estimate gives a diabatic transition
+probability of one half for a passage through the seam $R_x=0$ at
+$|R_y|=2\sigma_y$, with $\sigma_y=(2M\omega_y)^{-1/2}$ (Sec.~\ref{S-sec:S12}).  Motion over
+the barrier top is unstable with the exponent
+$\lambda_b=(4\beta a^2/M)^{1/2}=\revLambdaB$, so that neighbouring trajectories
+separate by a factor $e$ in $1/\lambda_b=\revInvLambdaB$.
+}
+
+\DIFadd{The initial state is a product of Gaussian wave packets on diabatic state $1$.
+Along $R_x$ it sits at the minimum $R_{x0}=\revCIRxzero$ of the left diabatic
+well, with the width of the local harmonic ground state and a mean momentum
+$P_{x0}=\revCIPxzero$ that gives a mean energy of $\revCIEfactor\,V^\ddagger$;
+along $R_y$ it is the harmonic ground state displaced to $R_{y0}=2\sigma_y$
+with zero mean momentum.  The displacement breaks a symmetry of the
+Hamiltonian under which a packet centred at $R_y=0$ would keep $\rho^{12}\equiv0$.
+The reference calculations run to $T=\revCIT$; all methods are compared up to
+$t=500$, beyond which the first-order correction can no longer be trusted
+(Sec.~\ref{sec:horizon}).  The
+observables are }\DIFaddend $\rho^{22}$\DIFaddbegin \DIFadd{, $\rho^{12}$, the population of the upper adiabatic
+state, and the population of the right well, $R_x>0$}\DIFaddend .
+
+\DIFdelbegin %DIFDELCMD < \subsection{Direct propagation of the coefficient equations}
+%DIFDELCMD < %%%
+\DIFdelend \DIFaddbegin \DIFadd{The QCLE is not exact for this model.  For a potential with a cubic
+derivative, the exact evolution of $\rho_W$ contains, besides the terms of
+Eq.~\eqref{eq:qcle}, the third-order Moyal term
+$-\hbar^2\beta R_x\,\partial^3\rho_W/\partial P_x^3$, which describes the
+quantum spreading of the packet in the anharmonic well that classical nuclear
+motion lacks; the linear diabatic terms add none.  Differences between the
+QCLE and exact quantum dynamics are therefore a property of the model, not
+of a numerical method.
+}
+
+\subsection{Direct propagation of the Hermite-coefficient equations}
+\label{sec:methods-gh}
+\DIFaddend 
+
+For $N=2$ the physical initial data lie in the even part of $\cV_2$, so
+Eq.~\eqref{eq:coeff} is propagated for $\nModesGH$ coefficient fields on a
+uniform periodic $(R,P)$ grid with Fourier derivatives (\DIFdelbegin \DIFdel{Table~\ref{tab:params}}\DIFdelend \DIFaddbegin \DIFadd{grids in
+Table~\ref{S-tab:params} of the supplementary material}\DIFaddend ).  The operator is
+applied as a whole, without splitting \DIFdelbegin \DIFdel{, }\DIFdelend and without forming a matrix.  \DIFdelbegin \DIFdel{The time propagation uses }\DIFdelend \DIFaddbegin \DIFadd{For the
+dual avoided crossing the propagator is }\DIFaddend the exponential of the semi-discrete
+operator, applied to the state by the Arnoldi
+method\cite{saad1992,hochbruck1997} with a subspace of $\ghMHigh$ vectors
+($\ghMLow$ at $P_0=10$, where memory limits it)\DIFdelbegin \DIFdel{.
+We choose the substep from }\DIFdelend \DIFaddbegin \DIFadd{, and the time substep is set by
+}\DIFaddend the endpoint Arnoldi residual\DIFdelbegin \DIFdel{,\cite{botchev2013} using a relative residual }\DIFdelend \DIFaddbegin \DIFadd{\cite{botchev2013} with a relative }\DIFaddend tolerance of
+$\krylovTol$.  \DIFdelbegin \DIFdel{Because
+}\DIFdelend \DIFaddbegin \DIFadd{Since }\DIFaddend $\mathsf B\,{\rm vec}(\rho_W)$ is real for a Hermitian
+$\rho_W$ and $\mathsf R$ and $\mathsf G$ are real, the propagation \DIFdelbegin \DIFdel{is carried out in }\DIFdelend \DIFaddbegin \DIFadd{uses }\DIFaddend real
+arithmetic.  The initial coefficients are $\mathsf B\,{\rm vec}(\rho_W)$, the
+density matrix is read out with $\mathsf D$\DIFdelbegin \DIFdel{at the recorded times}\DIFdelend , and the physical sector is never
+imposed during the propagation\DIFdelbegin \DIFdel{.
+}%DIFDELCMD < 
+
+%DIFDELCMD < %%%
+\DIFdelend \DIFaddbegin \DIFadd{, so the propagation itself tests the closure.
+For the conical-intersection model the same equations, with a sum over both
+coordinates, are propagated on a four-dimensional grid of $\revCIghGrid$
+points in $(R_x,R_y,P_x,P_y)$ up to $t=\revCIghT$ with the fourth-order
+Runge--Kutta method (Sec.~\ref{S-sec:S12}).  }\DIFaddend To test the closure \DIFdelbegin \DIFdel{itself}\DIFdelend \DIFaddbegin \DIFadd{directly}\DIFaddend , the
+calculation at $P_0=\clPZero$ was repeated on a $\clGrid$ grid in the basis of
+all even orders up to four ($\clModes$ modes, of which $\clModesFour$ are of
+order four) and, for parity, in the basis of all orders up to three
+($\parModes$ modes, $\parModesOdd$ of odd order)\DIFdelbegin \DIFdel{.  These
+}\DIFdelend \DIFaddbegin \DIFadd{; these }\DIFaddend bases contain the
+sectors that the theory predicts to \DIFdelbegin \DIFdel{remain empty, so the
+calculations would reveal a failure of the closure}\DIFdelend \DIFaddbegin \DIFadd{stay empty}\DIFaddend .
+
+\subsection{Reference calculations}
+\DIFaddbegin \label{sec:methods-ref}
+\DIFaddend 
+
+\emph{Full quantum dynamics.}  The two-state wave packet is propagated with the
+split-operator method\cite{feit1982} \DIFdelbegin \DIFdel{with }\DIFdelend \DIFaddbegin \DIFadd{on }\DIFaddend a Fourier grid\DIFdelbegin \DIFdel{representation\cite{kosloff1983}  on }\DIFdelend \DIFaddbegin \DIFadd{.\cite{kosloff1983}  For
+the dual avoided crossing we use }\DIFaddend $\qNRProdLow$ grid points ($\qNRProdHigh$ for
+$P_0\ge70$) \DIFdelbegin \DIFdel{with a time step of }\DIFdelend \DIFaddbegin \DIFadd{and the time step }\DIFaddend $\qDtProd$\DIFdelbegin \DIFdel{.  The
+reference values are those of }\DIFdelend \DIFaddbegin \DIFadd{; the reference values come from }\DIFaddend a
+calculation with a quarter of that \DIFaddbegin \DIFadd{time }\DIFaddend step, twice the grid density and a
+larger box\DIFdelbegin \DIFdel{; the remaining
+uncertainty, taken as }\DIFdelend \DIFaddbegin \DIFadd{, and their uncertainty, }\DIFaddend the larger of the Richardson estimate \DIFdelbegin \DIFdel{at the finest step
+}\DIFdelend and
+the changes \DIFdelbegin \DIFdel{produced by the }\DIFdelend \DIFaddbegin \DIFadd{under }\DIFaddend grid and box \DIFdelbegin \DIFdel{refinements}\DIFdelend \DIFaddbegin \DIFadd{refinement}\DIFaddend , is at most $\qUncMax$ in
+$\rho^{22}(T)$.  \DIFdelbegin %DIFDELCMD < 
+
+%DIFDELCMD < %%%
+\DIFdel{\emph{Subsystem QCLE.}  Equation~\eqref{eq:qcle} is solved by two independent
+codes.  The first advances the four real fields $\rho_W^{11}$,
+$\rho_W^{22}$}\DIFdelend \DIFaddbegin \DIFadd{For the conical-intersection model we use a $\revCIqmGrid$
+grid in $(R_x,R_y)$ and the time step $\revCIqmDt$; refining the grid}\DIFaddend , \DIFdelbegin \DIFdel{${\rm Re}\,\rho_W^{12}$ and ${\rm Im}\,\rho_W^{12}$ with Fourier
+derivatives and the classical fourth-order Runge--Kutta method (RK4) at a
+step below its stability limit ($\gridDtSmall$ or $\gridDtLarge$).  It uses the grid of the coefficient
+propagation in every regime except $P_0=10$, where it was run on a gridcoarser by a factor of two in each direction.  Where this was tested
+($P_0\ge20$), halving its step changes $\rho^{22}(T)$ by at most
+$\gridDtHalfMax$ and halving its grid resolution in each direction }\DIFdelend \DIFaddbegin \DIFadd{the time
+step or the box changes the observables }\DIFaddend by at most \DIFdelbegin \DIFdel{$\gridSpatialMax$.
+The second is }\DIFdelend \DIFaddbegin \DIFadd{$\revCIuQM$.
+}
+
+\DIFadd{\emph{Subsystem QCLE.}  As an independent solution of Eq.~\eqref{eq:qcle} we
+use }\DIFaddend a Strang splitting\cite{strang1968} \DIFdelbegin \DIFdel{with the step $0.5$, }\DIFdelend in which the bath advection and the
+combined electronic and force terms are each integrated exactly (Sec.~\DIFdelbegin \DIFdel{S6}\DIFdelend \DIFaddbegin \DIFadd{\ref{S-sec:S6}}\DIFaddend ); it
+is second order in the \DIFdelbegin \DIFdel{step}\DIFdelend \DIFaddbegin \DIFadd{time step.  For the dual avoided crossing it runs with
+the time step $0.5$ on the grids of the Hermite-coefficient propagation.  A
+further solver, which advances the four real fields of $\rho_W$ with the
+fourth-order Runge--Kutta method, agrees with both and is described, with its
+limitations at $P_0=10$ and $100$, in Sec.~\ref{S-sec:S6}.  For the conical-intersection
+model the splitting is carried out on a four-dimensional grid, and the
+reference is the solution on a $\revCIqcleGrid$ grid with the time step
+$\revCIqcleDt$.  Its uncertainty $u_{\rm QCLE}$ combines the changes under grid
+and time-step refinement; it stays below $\revCIuWindow$ for every observable
+up to $t=\revCIqcleWindow$ (Sec.~\ref{S-sec:S12})}\DIFaddend .
+
+\DIFdelbegin %DIFDELCMD < \subsection{Poisson bracket mapping calculations}
+%DIFDELCMD < %%%
+\DIFdelend \DIFaddbegin \subsection{Trajectory calculations}
+\label{sec:methods-traj}
+\DIFaddend 
+
+\DIFdelbegin \DIFdel{The PBME density matrix is estimated }\DIFdelend \DIFaddbegin \DIFadd{\emph{PBME.}  The PBME estimates the density matrix }\DIFaddend without bias by sampling
+the projected density of Eq.~\eqref{eq:rhophys}.  Mapping variables are drawn
+from the importance density $\varphi|\Pi_{11}|/Z$ with $Z=4e^{-1/2}-1$, which
+keeps the signed weights $Z\,{\rm sgn}\,\Pi_{11}$ bounded, and bath variables
+from the initial Wigner function.  Each sample \DIFdelbegin \DIFdel{is propagated with }\DIFdelend \DIFaddbegin \DIFadd{follows }\DIFaddend Hamilton's equations
+for $H_m$\DIFdelbegin \DIFdel{at the step $0.5$, }\DIFdelend \DIFaddbegin \DIFadd{, integrated }\DIFaddend with a symmetric splitting in which the mapping rotation
+at fixed $R$ is \DIFdelbegin \DIFdel{integrated exactly}\DIFdelend \DIFaddbegin \DIFadd{exact}\DIFaddend , and the density matrix is read out with the mapping
+symbols of the subsystem operators\DIFdelbegin \DIFdel{.  The weights are
+not renormalized, and }\DIFdelend \DIFaddbegin \DIFadd{; }\DIFaddend a control variate built from the known
+initial density matrix reduces the variance \DIFdelbegin \DIFdel{.  We }\DIFdelend \DIFaddbegin \DIFadd{(Sec.~\ref{S-sec:S6}).  For the dual avoided
+crossing we }\DIFaddend use $\pbNSamples$ trajectories ($\pbNSamplesMin$ at $P_0=20$) in
+blocks of $\pbBlockSize$\DIFdelbegin \DIFdel{and quote one
+standard error of the mean over the
+blocks }\DIFdelend \DIFaddbegin \DIFadd{.  The time step is $0.5$, and $0.125$ at $P_0=10$; the
+time-step error of $\rho^{22}(T)$ is below a tenth of the standard error at
+every momentum (Sec.~\ref{S-sec:S6}).  For the conical-intersection model we use
+$\revCIpbN$ trajectories with the time step $\revCIpbDt$; halving it changes no
+observable by more than $\revCIpbDtRatio$ standard errors (Sec.~\ref{S-sec:S12}).
+}
+
+\DIFadd{\emph{PF-PBME and PF-CCT.}  Trajectories start on the projected-focused (PF)
+ring of Sec.~\ref{sec:cct-pf} with a uniform relative phase and with bath variables
+drawn from the initial Wigner function.  The PBME flow is integrated with the
+fourth-order Runge--Kutta method, the sensitivities required by
+Eq.~\eqref{eq:cct} are propagated backward along each trajectory with the same
+scheme, and the time integral of the correction is evaluated by quadrature
+}\DIFaddend (Sec.~\DIFdelbegin \DIFdel{S6).  At $P_0=40$, halving }\DIFdelend \DIFaddbegin \DIFadd{\ref{S-sec:S10}).  For each incident momentum of the dual avoided crossing, PF-PBME
+uses $\revTullyPfN$ trajectories and the correction between
+$\revTullyOrbitsMin$ and $\revTullyOrbitsMax$ quarter-turn orbits; for the
+conical-intersection model, PF-PBME uses $\revCIpfN$ trajectories and the
+correction $\revCIorbits$ orbits.  Halving }\DIFaddend the time step changes \DIFdelbegin \DIFdel{$\rho^{22}(T)$ by $\pbDtChange$, a fraction $\pbDtOverSem$ of the standard error.For comparison we also report focused PBME,
+using focused initial distribution sampling,
+\cite{bonella2003} with $\focNSamples$
+trajectories, in which each mapping oscillator starts on a circle of fixed
+action with a random phase}\DIFdelend \DIFaddbegin \DIFadd{the mean
+corrections by at most $\revTullyRefineMax$ for the dual avoided crossing and
+by at most $\revCIrefineMax$ for the conical-intersection model at the times
+where its estimates are certified (Secs.~\ref{S-sec:S11} and \ref{S-sec:S12}).  At later times the
+correction of the latter model becomes too heavy-tailed for orbit sampling
+(Sec.~\ref{sec:horizon}).  At $\revCIlineN$ times between $t=\revCIlineFirst$ and
+$\revCIlineLast$ we therefore also evaluate it with a conditional estimator,
+which integrates the correction over the initial momentum $P_x$ by quadrature,
+with nodes concentrated where the trajectory lingers at the barrier top
+(Sec.~\ref{S-sec:S12}).  For Fig.~\ref{fig:ci} the PF-PBME and orbit calculations were
+repeated with the same draws and output every $11$ time units up to $t=495$;
+at the $\revDenseNcells$ combinations of time and observable shared with the
+original calculations they reproduce its values to within $\revDenseRepro$.
+The conditional estimator was also evaluated at $t=418$, $462$ and $484$ with
+half of the original draws (Sec.~\ref{S-sec:S12})}\DIFaddend .
+
+\subsection{Comparison of the calculations}
+\DIFaddbegin \label{sec:methods-compare}
+\DIFaddend 
+
+\DIFdelbegin \DIFdel{We }\DIFdelend \DIFaddbegin \DIFadd{For the dual avoided crossing we }\DIFaddend report the error of the QCLE with respect to
+full quantum dynamics, $E_{\rm QCLE}=|\rho^{22}_{\rm QCLE}(T)-\rho^{22}_{\rm
+quantum}(T)|$, with the QCLE value \DIFdelbegin \DIFdel{taken from the coefficient }\DIFdelend \DIFaddbegin \DIFadd{from the Hermite-coefficient }\DIFaddend propagation,
+and the \DIFdelbegin \DIFdel{change produced by the Poisson bracket approximation,
+$E_{\rm PBME}=|\rho^{22}_{\rm PBME}(T)-\rho^{22}_{\rm QCLE}(T)|$, with the
+PBME value taken from the projected-density estimator; both }\DIFdelend \DIFaddbegin \DIFadd{errors of the trajectory methods with respect to the QCLE; all }\DIFaddend are
+formed from unrounded values\DIFdelbegin \DIFdel{.  Differences between }\DIFdelend \DIFaddbegin \DIFadd{, and }\DIFaddend time series are \DIFdelbegin \DIFdel{formed }\DIFdelend \DIFaddbegin \DIFadd{compared }\DIFaddend only at instants
+recorded by both calculations\DIFdelbegin \DIFdel{; no series is interpolated.  }%DIFDELCMD < 
+
+%DIFDELCMD < %%%
+\DIFdel{At $t=T$ the calculations are also compared on the densities themselves.
+The partial Wigner transform of the converged wave function is evaluated on
+the nodes of the coefficient propagation, and the four-field solution, whose
+nodes lie at cell centres, is moved onto them by an exact Fourier
+translation.The PBME density is the projected-density estimator of the same
+trajectories as above, resolved by phase-space cell, on cells of $\psCellRPThirty\times\psCellPPThirty$
+in $R$ and $P$ at $P_0=30$ }\DIFdelend \DIFaddbegin \DIFadd{.  A trajectory estimate $\hat O$ with standard
+error $s$ is compared with a reference $O_{\rm ref}$ of uncertainty $u$
+through the error $e=\hat O-O_{\rm ref}$.  We call the estimate accurate if
+$|e|+1.96\,s+u\le\revEps$, in error if $|e|-1.96\,s-u>\revEps$, and unresolved
+otherwise.  For the conical-intersection model an estimate that fails the
+check of Sec.~\ref{sec:cct-stats} is not assessed; for the dual avoided
+crossing it is not compared with other estimates.  The tolerance $\revEps$ and
+these rules were fixed before the calculations.  For the dual avoided
+crossing the PF-CCT assessment uses $\revTullyCells$ registered combinations
+of incident momentum and time, four per momentum, during and after the
+passage through the interaction region, with the Strang solution as the QCLE
+reference }\DIFaddend (Sec.~\DIFdelbegin \DIFdel{S7).  A grid density is compared with it through its exact average over the same cells.  We }\DIFdelend \DIFaddbegin \DIFadd{\ref{S-sec:S11}).  For the conical-intersection model it uses $\rho^{22}$
+and both parts of $\rho^{12}$ at the $\revCIcells$ combinations of time and
+observable with $121<t\le\revCIwindowT$, and mean and largest errors are
+taken over the $\revSumCiAssessed$ combinations at which PF-CCT is assessed, so
+that all methods are compared on the same estimates.  Costs are wall times on
+one workstation, for the dual avoided crossing over the range of incident
+momenta; a PF-CCT calculation adds its orbits to a PF-PBME run.  A difference between two
+trajectory estimates is called significant if it exceeds $1.96$ times their
+combined standard error.  For the
+conical-intersection model we also }\DIFaddend report the negative \DIFdelbegin \DIFdel{volume
+$N_a=\int dR\,dP\,\max(-\rho_W^{aa},0)$ }\DIFdelend \DIFaddbegin \DIFadd{weights of the
+marginal distributions }\DIFaddend of each diagonal density \DIFdelbegin \DIFdel{and the
+distance $D_a=\int dP\,|n_a(P)-n_a^{\rm quantum}(P)|/\rho^{aa}_{\rm
+quantum}(T)$ between momentum distributions $n_a(P)=\int dR\,\rho_W^{aa}$}\DIFdelend \DIFaddbegin \DIFadd{in $R_x$ and in $P_x$, which
+for exact quantum dynamics cannot be negative}\DIFaddend .
+
+\subsection{Use of artificial intelligence tools}
+\DIFaddbegin \label{sec:ai}
+\DIFaddend 
+
+\DIFdelbegin \DIFdel{A large language model, }\DIFdelend \DIFaddbegin \label{rev:ai}\DIFadd{Large language models were used in preparing this work.  }\DIFaddend Anthropic's
+Claude \DIFdelbegin \DIFdel{, model }\DIFdelend \DIFaddbegin \DIFadd{(}\DIFaddend Opus 5.5\DIFdelbegin \DIFdel{,  was used to help with writing the manuscript }\DIFdelend \DIFaddbegin \DIFadd{) assisted with drafting and editing the text, including the
+figure captions, with writing }\DIFaddend and checking the simulation \DIFdelbegin \DIFdel{codes. }\DIFdelend \DIFaddbegin \DIFadd{and analysis codes,
+and with checking derivations; }\DIFaddend OpenAI's Codex assisted with editing,
+reference checks, formatting and submission preparation.  The authors
+\DIFdelbegin \DIFdel{reviewed }\DIFdelend \DIFaddbegin \DIFadd{directed the work, checked the derivations and }\DIFaddend the output of these tools\DIFaddbegin \DIFadd{, }\DIFaddend and
+take full responsibility for the content.  \DIFaddbegin \DIFadd{The numerical results reported
+here are generated by scripts from archived calculation outputs whose
+integrity is checked by cryptographic hashes (see Data availability).
+}\DIFaddend 
+
+
+
+\DIFdelbegin %DIFDELCMD < \begin{table*}[t]
+%DIFDELCMD < %%%
+%DIFDELCMD < \caption{%
+{%DIFAUXCMD
+%DIFDELCMD < \label{tab:params}%%%
+\DIFdelFL{Parameters of the coefficient propagation: initial
+width, final time, bath grid and box, number of exponential substeps and wall
+time on one workstation.}}
+%DIFAUXCMD
+%DIFDELCMD < \begin{ruledtabular}
+%DIFDELCMD < \begin{tabular}{rrrcccrr}
+%DIFDELCMD < %%%
+\DIFdelFL{$P_0$ }%DIFDELCMD < & %%%
+\DIFdelFL{$\sigma_R$ }%DIFDELCMD < & %%%
+\DIFdelFL{$T$ }%DIFDELCMD < & %%%
+\DIFdelFL{$n_R\times n_P$ }%DIFDELCMD < & %%%
+\DIFdelFL{$R$ range }%DIFDELCMD < & %%%
+\DIFdelFL{$P$ range }%DIFDELCMD < & %%%
+\DIFdelFL{substeps }%DIFDELCMD < & %%%
+\DIFdelFL{wall time (h)}%DIFDELCMD < \\
+%DIFDELCMD < \colrule
+%DIFDELCMD < %%%
+\DIFdelFL{10  }%DIFDELCMD < & %%%
+\DIFdelFL{$\sigRPTen$ }%DIFDELCMD < & %%%
+\DIFdelFL{$\TTPTen$ }%DIFDELCMD < & %%%
+\DIFdelFL{$\ghGridPTen$ }%DIFDELCMD < & %%%
+\DIFdelFL{$\ghRboxPTen$ }%DIFDELCMD < & %%%
+\DIFdelFL{$\ghPboxPTen$ }%DIFDELCMD < & %%%
+\DIFdelFL{$\ghSubstepsPTen$ }%DIFDELCMD < & %%%
+\DIFdelFL{$\ghHoursPTen$}%DIFDELCMD < \\
+%DIFDELCMD < %%%
+\DIFdelFL{20  }%DIFDELCMD < & %%%
+\DIFdelFL{$\sigRPTwenty$ }%DIFDELCMD < & %%%
+\DIFdelFL{$\TTPTwenty$ }%DIFDELCMD < & %%%
+\DIFdelFL{$\ghGridPTwenty$ }%DIFDELCMD < & %%%
+\DIFdelFL{$\ghRboxPTwenty$ }%DIFDELCMD < & %%%
+\DIFdelFL{$\ghPboxPTwenty$ }%DIFDELCMD < & %%%
+\DIFdelFL{$\ghSubstepsPTwenty$ }%DIFDELCMD < & %%%
+\DIFdelFL{$\ghHoursPTwenty$}%DIFDELCMD < \\
+%DIFDELCMD < %%%
+\DIFdelFL{30  }%DIFDELCMD < & %%%
+\DIFdelFL{$\sigRPThirty$ }%DIFDELCMD < & %%%
+\DIFdelFL{$\TTPThirty$ }%DIFDELCMD < & %%%
+\DIFdelFL{$\ghGridPThirty$ }%DIFDELCMD < & %%%
+\DIFdelFL{$\ghRboxPThirty$ }%DIFDELCMD < & %%%
+\DIFdelFL{$\ghPboxPThirty$ }%DIFDELCMD < & %%%
+\DIFdelFL{$\ghSubstepsPThirty$ }%DIFDELCMD < & %%%
+\DIFdelFL{$\ghHoursPThirty$}%DIFDELCMD < \\
+%DIFDELCMD < %%%
+\DIFdelFL{40  }%DIFDELCMD < & %%%
+\DIFdelFL{$\sigRPForty$ }%DIFDELCMD < & %%%
+\DIFdelFL{$\TTPForty$ }%DIFDELCMD < & %%%
+\DIFdelFL{$\ghGridPForty$ }%DIFDELCMD < & %%%
+\DIFdelFL{$\ghRboxPForty$ }%DIFDELCMD < & %%%
+\DIFdelFL{$\ghPboxPForty$ }%DIFDELCMD < & %%%
+\DIFdelFL{$\ghSubstepsPForty$ }%DIFDELCMD < & %%%
+\DIFdelFL{$\ghHoursPForty$}%DIFDELCMD < \\
+%DIFDELCMD < %%%
+\DIFdelFL{70  }%DIFDELCMD < & %%%
+\DIFdelFL{$\sigRPSeventy$ }%DIFDELCMD < & %%%
+\DIFdelFL{$\TTPSeventy$ }%DIFDELCMD < & %%%
+\DIFdelFL{$\ghGridPSeventy$ }%DIFDELCMD < & %%%
+\DIFdelFL{$\ghRboxPSeventy$ }%DIFDELCMD < & %%%
+\DIFdelFL{$\ghPboxPSeventy$ }%DIFDELCMD < & %%%
+\DIFdelFL{$\ghSubstepsPSeventy$ }%DIFDELCMD < & %%%
+\DIFdelFL{$\ghHoursPSeventy$}%DIFDELCMD < \\
+%DIFDELCMD < %%%
+\DIFdelFL{100 }%DIFDELCMD < & %%%
+\DIFdelFL{$\sigRPOneHundred$ }%DIFDELCMD < & %%%
+\DIFdelFL{$\TTPOneHundred$ }%DIFDELCMD < & %%%
+\DIFdelFL{$\ghGridPOneHundred$ }%DIFDELCMD < & %%%
+\DIFdelFL{$\ghRboxPOneHundred$ }%DIFDELCMD < & %%%
+\DIFdelFL{$\ghPboxPOneHundred$ }%DIFDELCMD < & %%%
+\DIFdelFL{$\ghSubstepsPOneHundred$ }%DIFDELCMD < & %%%
+\DIFdelFL{$\ghHoursPOneHundred$}%DIFDELCMD < \\
+%DIFDELCMD < \end{tabular}
+%DIFDELCMD < \end{ruledtabular}
+%DIFDELCMD < \end{table*}
+%DIFDELCMD < 
+
+%DIFDELCMD < %%%
+%DIF <  =====================================================================
+\DIFdelend \section{Results}
+\label{sec:results}
+%DIF <  =====================================================================
+
+\DIFdelbegin %DIFDELCMD < \subsection{The closure in computation}
+%DIFDELCMD < %%%
+\DIFdelend \DIFaddbegin \subsection{The closure holds in computation}
+\DIFaddend \label{sec:closure-results}
+
+\DIFaddbegin \DIFadd{The cancellation of Sec.~\ref{sec:raising} can be watched directly.  }\DIFaddend In the
+basis of all even orders up to four, the calculation at $P_0=\clPZero$ was
+started from physical data and carried to $T=\clT$, through the interaction
+region.  The fourth-order content $E_4=\sum_{|\n|=4}\int dR\,dP\,|c_{\n}|^2$
+\DIFdelbegin \DIFdel{was }\DIFdelend \DIFaddbegin \DIFadd{stayed }\DIFaddend exactly zero at every recorded time, as it must \DIFdelbegin \DIFdel{be }\DIFdelend when no element of the
+operator \DIFdelbegin \DIFdel{couples into }\DIFdelend \DIFaddbegin \DIFadd{feeds }\DIFaddend that sector.  The sector is \DIFdelbegin \DIFdel{nevertheless dynamically connected to the rest}\DIFdelend \DIFaddbegin \DIFadd{not dynamically isolated, however}\DIFaddend :
+started instead from fourth-order data with $E_4=\clCtlEFour$, the same
+calculation builds up second-order content $E_2=\clCtlETwo$ from zero within
+$t=\clCtlT$.  \DIFaddbegin \DIFadd{The fourth-order components can flow down, but nothing flows up.
+}\DIFaddend In the basis containing both parities the odd content likewise \DIFdelbegin \DIFdel{remained }\DIFdelend \DIFaddbegin \DIFadd{stayed }\DIFaddend exactly
+zero, while odd initial data with $E_{\rm odd}=\parCtlEOdd$ evolved to
+$\parCtlEOddFinal$ without generating even content (Sec.~\DIFdelbegin \DIFdel{S7).  In }\DIFdelend \DIFaddbegin \DIFadd{\ref{S-sec:S7}).  Throughout }\DIFaddend the
+fourth-order calculation the residual of Eq.~\eqref{eq:eps} stayed below
+$\clFrame$, so the physical sector is invariant inside a space larger than
+$\cV_2$, as the projector result requires.
+
+In the production calculations the residual \DIFdelbegin \DIFdel{of the physical sector }\DIFdelend stays below $\ghFrameMax$ in all
+six regimes [Fig.~\ref{fig:numerics}(a)].  It rises as the packet enters the
+interaction region and \DIFaddbegin \DIFadd{then }\DIFaddend remains at the level of the residual tolerance
+requested \DIFdelbegin \DIFdel{per }\DIFdelend \DIFaddbegin \DIFadd{for each }\DIFaddend substep of the exponential propagator\DIFdelbegin \DIFdel{.  The
+}\DIFdelend \DIFaddbegin \DIFadd{; the }\DIFaddend trace is
+conserved to $\ghTraceMax$, and the \DIFdelbegin \DIFdel{odd-parity }\DIFdelend \DIFaddbegin \DIFadd{odd }\DIFaddend content and the Hermiticity error of
+the read-out density matrix are exactly zero\DIFdelbegin \DIFdel{, because
+the operator contains no element that could produce them.
+}%DIFDELCMD < 
+
+%DIFDELCMD < \begin{figure*}[t]
+%DIFDELCMD < \centering
+%DIFDELCMD < \includegraphics[width=\textwidth]{figures/paper_fig2_numerics.pdf}
+%DIFDELCMD < %%%
+%DIFDELCMD < \caption{%
+{%DIFAUXCMD
+%DIFDELCMD < \label{fig:numerics}%%%
+\DIFdelFL{(a) Physical-sector residual, Eq.~\eqref{eq:eps}, of
+the coefficient propagation; the dashed line is the requested residual tolerance per
+substep.  (b) The two physical errors, with two standard errors for
+$E_{\rm PBME}$, and the differences of the coefficient propagation from the
+Strang solution and, for $P_0\ge20$, the RK4 solution, against the incident
+momentum; crosses: uncertainty of the quantum reference.}}
+%DIFAUXCMD
+%DIFDELCMD < \end{figure*}
+%DIFDELCMD < 
+
+%DIFDELCMD < \subsection{Comparison with solvers of the subsystem QCLE}
+%DIFDELCMD < \label{sec:benchmark}
+%DIFDELCMD < 
+
+%DIFDELCMD < %%%
+\DIFdel{On a common grid the coefficient propagation and the RK4 solution of
+Eq.~\eqref{eq:qcle} agree in $\rho^{22}(T)$ to within $\eGridFinMax$, and to
+within $\eGridMaxAll$ at every instant recorded by both
+}%DIFDELCMD < [%%%
+\DIFdel{Fig.~\ref{fig:numerics}(b); values for each regime in Sec.~S6}%DIFDELCMD < ]%%%
+\DIFdel{.  The two
+solve the same equation in different variables with unrelated time
+integrators, so their agreement bounds the time-integration error of each; the
+error of their common spatial discretization, measured by coarsening the grid
+of the four-field solver, is below $\gridSpatialMax$.
+At $P_0=10$ the four-field solver was run only on a grid coarser by two in
+each direction.  Its difference from the coefficient propagation,
+$\eGridPTen$, therefore compares solutions on different grids rather than the
+two solvers; it is listed in Table~SIII but not shown in
+Fig.~\ref{fig:numerics}(b), and at this momentum the independent check is the }\DIFdelend \DIFaddbegin \DIFadd{.  The closure holds equally for
+the conical-intersection model, with two nuclear coordinates and forces that
+do not commute: up to $t=\revCIghQcleT$ the Hermite-coefficient propagation
+agrees with the time-converged }\DIFaddend Strang solution on the same grid \DIFdelbegin \DIFdel{.
+}%DIFDELCMD < 
+
+%DIFDELCMD < %%%
+\DIFdel{The agreement extends to the densities themselves.  At $t=T$ the four-field
+solution differs from the coefficient propagation, node by node, by at most
+$\psGridPeakLowMax$ of the peak density at $P_0=20$ and $30$, and by
+$\psGridPeakPSeventy$ and $\psGridPeakPOneHundred$ at $P_0=70$ and $100$.
+At $P_0=\psRkList$ this difference is the error of the Runge--Kutta steps in
+free flight.  Away from the crossing each Fourier component of the density is
+advanced over a step by a known factor, which the scheme replaces by its
+Taylor polynomial of degree four; the ratio of the two, accumulated over the
+run and applied to the coefficient-propagation density, reproduces the
+difference to within
+a relative residual of $\psRkResidMax$, and what remains is at
+most $\psRkAfterMax$ of the peak }\DIFdelend \DIFaddbegin \DIFadd{to within
+$\revCIghQcleMax$ in every observable }\DIFaddend (Sec.~\DIFdelbegin \DIFdel{S7).
+For the diagonal densities the
+ratio is one at zero wavenumber, so the populations do not register this
+error.
+}\DIFdelend \DIFaddbegin \DIFadd{\ref{S-sec:S12}).
+}\DIFaddend 
+
+The Strang solution \DIFaddbegin \DIFadd{of the subsystem QCLE }\DIFaddend differs from the
+\DIFdelbegin \DIFdel{coefficient propagation by amounts
+ranging from }\DIFdelend \DIFaddbegin \DIFadd{Hermite-coefficient propagation by between }\DIFaddend $\eStrangPTen$ at $P_0=10$ \DIFdelbegin \DIFdel{to }\DIFdelend \DIFaddbegin \DIFadd{and
+}\DIFaddend $\eStrangPOneHundred$ at $P_0=100$ [Fig.~\ref{fig:numerics}(b)].  \DIFdelbegin \DIFdel{The difference }\DIFdelend \DIFaddbegin \DIFadd{This }\DIFaddend is the
+splitting error of the scheme: halving the \DIFdelbegin \DIFdel{step reduces its difference from the RK4 solution }\DIFdelend \DIFaddbegin \DIFadd{time step reduces it }\DIFaddend by factors
+between $\strangHalveMin$ and $\strangHalveMax$, as \DIFdelbegin \DIFdel{expected of }\DIFdelend \DIFaddbegin \DIFadd{for }\DIFaddend a second-order method
+(Sec.~\DIFdelbegin \DIFdel{S6}\DIFdelend \DIFaddbegin \DIFadd{\ref{S-sec:S6}}\DIFaddend ).  At $P_0=100$ \DIFdelbegin \DIFdel{the
+splitting error }\DIFdelend \DIFaddbegin \DIFadd{it }\DIFaddend is $\strangOverQclePOneHundred$ times the error of the
+QCLE itself, so a Strang calculation at this \DIFdelbegin \DIFdel{step cannot resolve the physical
+error it would be used to measure }\DIFdelend \DIFaddbegin \DIFadd{time step could not measure that
+error}\DIFaddend ; time-converged solutions are needed there.  \DIFdelbegin %DIFDELCMD < 
+
+%DIFDELCMD < %%%
+\DIFdel{The coefficient }\DIFdelend \DIFaddbegin \DIFadd{The Hermite-coefficient
+}\DIFaddend propagation carries eleven fields instead of four, \DIFdelbegin \DIFdel{and for
+physical data seven combinations of them vanish identically; on the same grid
+and machine }\DIFdelend \DIFaddbegin \DIFadd{seven of which vanish for
+physical data, and }\DIFaddend it took between $\ghOverGridMin$ and $\ghOverGridMax$ times the
+wall time of \DIFdelbegin \DIFdel{the }\DIFdelend \DIFaddbegin \DIFadd{a }\DIFaddend four-field solver \DIFdelbegin \DIFdel{.  The costs are comparable, and we do not propose the coefficient }\DIFdelend \DIFaddbegin \DIFadd{on the same grid.  We therefore do not offer
+the Hermite-coefficient }\DIFaddend equations as a faster route to the subsystem QCLE;
+their use lies \DIFdelbegin \DIFdel{elsewhere (}\DIFdelend \DIFaddbegin \DIFadd{in the analysis below and in the construction of
+}\DIFaddend Sec.~\DIFdelbegin \DIFdel{\ref{sec:discussion})}\DIFdelend \DIFaddbegin \DIFadd{\ref{sec:cct}}\DIFaddend .
+
+\DIFdelbegin %DIFDELCMD < \subsection{Quantum--classical error and Poisson bracket error}
+%DIFDELCMD < %%%
+\DIFdelend \DIFaddbegin \begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/paper_fig2_numerics_s3.pdf}
+\caption{\label{fig:numerics}\DIFaddFL{(a) Physical-sector residual of the Hermite-coefficient propagation,
+Eq.~\eqref{eq:eps}, for the six incident momenta; dashed line, the tolerance per
+time substep.  (b) Differences of the final population of diabatic state $2$
+between pairs of calculations against the incident momentum; bars, two
+standard errors.}}
+\end{figure*}
+
+\subsection{Dual avoided crossing: the QCLE is accurate, the PBME is not}
+\DIFaddend \label{sec:errors}
+
+Table~\ref{tab:results} and Fig.~\ref{fig:numerics}(b) separate the two
+\DIFdelbegin \DIFdel{physical errors.  }\DIFdelend \DIFaddbegin \DIFadd{sources of error.  The figure compares the final populations of pairs of
+calculations: the QCLE against full quantum dynamics, together with the
+uncertainty of the quantum reference; the Strang solution at the time step
+$0.5$ against the QCLE; and the PBME, PF-PBME and PF-CCT against the QCLE,
+where a PF-CCT difference that is not resolved is shown by its upper bound,
+the difference plus two standard errors.  Here and below the QCLE values are
+those of the Hermite-coefficient propagation.  }\DIFaddend The final population of the QCLE differs from the quantum
+\DIFdelbegin \DIFdel{one }\DIFdelend \DIFaddbegin \DIFadd{result }\DIFaddend by $\eQclePTwenty$ at $P_0=20$, where the difference is largest, and by
+$\eQclePOneHundred$ at $P_0=100$; \DIFdelbegin \DIFdel{beyond }\DIFdelend \DIFaddbegin \DIFadd{above }\DIFaddend $P_0=20$ the difference decreases
+steadily with the momentum\DIFaddbegin \DIFadd{, as the nuclei become more classical over the
+time the packet spends in the coupling region}\DIFaddend .  The numerical uncertainty of
+the QCLE values \DIFdelbegin \DIFdel{, from
+refinement of the time step and of the bath grid, }\DIFdelend is at most $\numUncHigh$ for $P_0\ge20$ and $\numUncPTen$ at
+$P_0=10$ \DIFdelbegin \DIFdel{, where the slow packet makes the
+calculation most demanding }\DIFdelend (Sec.~\DIFdelbegin \DIFdel{S6); }\DIFdelend \DIFaddbegin \DIFadd{\ref{S-sec:S6}), and }\DIFaddend the quantum reference is uncertain by at most
+$\qUncMax$\DIFdelbegin \DIFdel{.  }\DIFdelend \DIFaddbegin \DIFadd{; }\DIFaddend $E_{\rm QCLE}$ exceeds these by factors of at least
+$\qcleOverNumMin$ and $\qcleOverQMin$, \DIFdelbegin \DIFdel{respectively, }\DIFdelend so it is a property of the equation and
+not of its \DIFaddbegin \DIFadd{numerical }\DIFaddend solution.  The final population varies non-monotonically
+with $P_0$, reflecting the St\"uckelberg interference \DIFdelbegin \DIFdel{that the model was designed to exhibit}\DIFdelend \DIFaddbegin \DIFadd{between the two
+crossings}\DIFaddend , and the QCLE follows this variation in every regime.
+
+\DIFdelbegin %DIFDELCMD < \begin{table*}[t]
+%DIFDELCMD < %%%
+%DIFDELCMD < \caption{%
+{%DIFAUXCMD
+%DIFDELCMD < \label{tab:results}%%%
+\DIFdelFL{Final population of diabatic state $2$ and the two
+physical errors.  QCLE: coefficient propagation; PBME: projected-density
+estimator; focused: focused-sampling estimator.  Parentheses: one standard
+error in units of the last digit.}}
+%DIFAUXCMD
+%DIFDELCMD < \begin{ruledtabular}
+%DIFDELCMD < \begin{tabular}{rllllccr}
+%DIFDELCMD <  & \multicolumn{4}{c}{$\rho^{22}(T)$} & \multicolumn{2}{c}{Errors} & \\
+%DIFDELCMD < \cline{2-5}\cline{6-7}
+%DIFDELCMD < %%%
+\DIFdelFL{$P_0$ }%DIFDELCMD < & %%%
+\DIFdelFL{quantum }%DIFDELCMD < & %%%
+\DIFdelFL{QCLE }%DIFDELCMD < & %%%
+\DIFdelFL{PBME }%DIFDELCMD < & %%%
+\DIFdelFL{focused }%DIFDELCMD < & %%%
+\DIFdelFL{$E_{\rm QCLE}$ }%DIFDELCMD < & %%%
+\DIFdelFL{$E_{\rm PBME}$ }%DIFDELCMD < &
+%DIFDELCMD < %%%
+\DIFdelFL{$E_{\rm PBME}/E_{\rm QCLE}$}%DIFDELCMD < \\
+%DIFDELCMD < \colrule
+%DIFDELCMD < %%%
+\DIFdelFL{10  }%DIFDELCMD < & %%%
+\DIFdelFL{$\qPopPTen$ }%DIFDELCMD < & %%%
+\DIFdelFL{$\ghPopPTen$ }%DIFDELCMD < & %%%
+\DIFdelFL{$\pbPopTabPTen$ }%DIFDELCMD < & %%%
+\DIFdelFL{$\focPopTabPTen$ }%DIFDELCMD < & %%%
+\DIFdelFL{$\eQcleTabPTen$ }%DIFDELCMD < & %%%
+\DIFdelFL{$\ePbmeTabPTen$ }%DIFDELCMD < & %%%
+\DIFdelFL{$\ratioPTen$}%DIFDELCMD < \\
+%DIFDELCMD < %%%
+\DIFdelFL{20  }%DIFDELCMD < & %%%
+\DIFdelFL{$\qPopPTwenty$ }%DIFDELCMD < & %%%
+\DIFdelFL{$\ghPopPTwenty$ }%DIFDELCMD < & %%%
+\DIFdelFL{$\pbPopTabPTwenty$ }%DIFDELCMD < & %%%
+\DIFdelFL{$\focPopTabPTwenty$ }%DIFDELCMD < & %%%
+\DIFdelFL{$\eQcleTabPTwenty$ }%DIFDELCMD < & %%%
+\DIFdelFL{$\ePbmeTabPTwenty$ }%DIFDELCMD < & %%%
+\DIFdelFL{$\ratioPTwenty$}%DIFDELCMD < \\
+%DIFDELCMD < %%%
+\DIFdelFL{30  }%DIFDELCMD < & %%%
+\DIFdelFL{$\qPopPThirty$ }%DIFDELCMD < & %%%
+\DIFdelFL{$\ghPopPThirty$ }%DIFDELCMD < & %%%
+\DIFdelFL{$\pbPopTabPThirty$ }%DIFDELCMD < & %%%
+\DIFdelFL{$\focPopTabPThirty$ }%DIFDELCMD < & %%%
+\DIFdelFL{$\eQcleTabPThirty$ }%DIFDELCMD < & %%%
+\DIFdelFL{$\ePbmeTabPThirty$ }%DIFDELCMD < & %%%
+\DIFdelFL{$\ratioPThirty$}%DIFDELCMD < \\
+%DIFDELCMD < %%%
+\DIFdelFL{40  }%DIFDELCMD < & %%%
+\DIFdelFL{$\qPopPForty$ }%DIFDELCMD < & %%%
+\DIFdelFL{$\ghPopPForty$ }%DIFDELCMD < & %%%
+\DIFdelFL{$\pbPopTabPForty$ }%DIFDELCMD < & %%%
+\DIFdelFL{$\focPopTabPForty$ }%DIFDELCMD < & %%%
+\DIFdelFL{$\eQcleTabPForty$ }%DIFDELCMD < & %%%
+\DIFdelFL{$\ePbmeTabPForty$ }%DIFDELCMD < & %%%
+\DIFdelFL{$\ratioPForty$}%DIFDELCMD < \\
+%DIFDELCMD < %%%
+\DIFdelFL{70  }%DIFDELCMD < & %%%
+\DIFdelFL{$\qPopPSeventy$ }%DIFDELCMD < & %%%
+\DIFdelFL{$\ghPopPSeventy$ }%DIFDELCMD < & %%%
+\DIFdelFL{$\pbPopTabPSeventy$ }%DIFDELCMD < & %%%
+\DIFdelFL{$\focPopTabPSeventy$ }%DIFDELCMD < & %%%
+\DIFdelFL{$\eQcleTabPSeventy$ }%DIFDELCMD < & %%%
+\DIFdelFL{$\ePbmeTabPSeventy$ }%DIFDELCMD < & %%%
+\DIFdelFL{$\ratioPSeventy$}%DIFDELCMD < \\
+%DIFDELCMD < %%%
+\DIFdelFL{100 }%DIFDELCMD < & %%%
+\DIFdelFL{$\qPopPOneHundred$ }%DIFDELCMD < & %%%
+\DIFdelFL{$\ghPopPOneHundred$ }%DIFDELCMD < & %%%
+\DIFdelFL{$\pbPopTabPOneHundred$ }%DIFDELCMD < & %%%
+\DIFdelFL{$\focPopTabPOneHundred$ }%DIFDELCMD < & %%%
+\DIFdelFL{$\eQcleTabPOneHundred$ }%DIFDELCMD < & %%%
+\DIFdelFL{$\ePbmeTabPOneHundred$ }%DIFDELCMD < & %%%
+\DIFdelFL{$\ratioPOneHundred$}%DIFDELCMD < \\
+%DIFDELCMD < \end{tabular}
+%DIFDELCMD < \end{ruledtabular}
+%DIFDELCMD < \end{table*}
+%DIFDELCMD < %%%
+\DIFdelend \DIFaddbegin \input{tables/table_dac_final}
+\DIFaddend 
+
+The \DIFdelbegin \DIFdel{change produced by the Poisson bracket approximation }\DIFdelend \DIFaddbegin \DIFadd{PBME error }\DIFaddend is larger in every regime, by a factor of at least
+$\ratioMin$: \DIFdelbegin \DIFdel{$E_{\rm PBME}$ }\DIFdelend \DIFaddbegin \DIFadd{it }\DIFaddend falls from $\ePbmePTen$ at $P_0=10$ to $\ePbmePOneHundred$ at
+$P_0=100$ and is resolved above its statistical uncertainty \DIFdelbegin \DIFdel{in all six regimes}\DIFdelend \DIFaddbegin \DIFadd{everywhere}\DIFaddend .  On
+this model \DIFdelbegin \DIFdel{,
+therefore, }\DIFdelend it is the approximation to the mapping dynamics\DIFdelbegin \DIFdel{and }\DIFdelend \DIFaddbegin \DIFadd{, }\DIFaddend not the
+quantum--classical description\DIFaddbegin \DIFadd{, }\DIFaddend that limits a PBME calculation.  \DIFdelbegin %DIFDELCMD < 
+
+%DIFDELCMD < %%%
+\DIFdel{Figure~\ref{fig:populations} follows the diabatic and adiabatic populations
+in time.  The three solutions of the subsystem QCLE coincide on the scale of
+the figure and follow the quantum populations, whereas both PBME estimates
+depart from them while the packet crosses the interaction region.  The lower
+panels show the deviation of $\rho^{22}$ from the quantum result; every
+calculation conserves the trace, so $|\Delta\rho^{11}|=|\Delta\rho^{22}|$.
+The deviations arise during the crossing and, for $P_0\ge20$, change little
+afterwards.  At every instant recorded by the quantum, QCLE and
+projected-density PBME calculations at which the PBME deviation exceeds twice
+its standard error, it is larger than that of the QCLE by at least a factor
+$\ratioTimeMin$.
+}%DIFDELCMD < 
+
+%DIFDELCMD < %%%
+\DIFdel{The PBME }\DIFdelend \DIFaddbegin \DIFadd{The }\DIFaddend error is
+largest at the lowest momentum, where state $2$ is closed asymptotically\DIFdelbegin \DIFdel{and }\DIFdelend \DIFaddbegin \DIFadd{: }\DIFaddend its
+population rises while the packet \DIFdelbegin \DIFdel{crosses }\DIFdelend \DIFaddbegin \DIFadd{is in }\DIFaddend the interaction region and \DIFdelbegin \DIFdel{falls back afterwards.  The PBME carries this
+population }\DIFdelend \DIFaddbegin \DIFadd{should
+fall back afterwards, but the PBME carries it }\DIFaddend below zero, to
+$\rho^{22}(T)=\pbPopPTen\pm\pbSemPTen$, and the population of the upper
+adiabatic state with it, to $\pbAdPopPTen\pm\pbAdSemPTen$
+\DIFaddbegin [\DIFadd{Fig.~\ref{fig:populations}(a)}]\DIFadd{.  Figure~\ref{fig:populations} shows the
+populations of all methods against time; PF-PBME and PF-CCT, introduced
+below, are evaluated at the times $kT/10$.  Its lower panels give the error of
+$\rho^{22}$ relative to the QCLE on a scale that is linear within $\pm\revEps$
+and logarithmic outside, with the difference between full quantum dynamics
+and the QCLE as a black line.  The PBME is recorded at different instants from
+the Hermite-coefficient propagation, so its error is taken relative to the
+Strang solution of the QCLE at their shared instants, every $10$ time units;
+the Strang solution agrees with the Hermite-coefficient propagation far within
+the tolerance }[\DIFadd{Fig.~\ref{fig:numerics}(b)}]\DIFadd{. the focused PBME, the Strang solution and the
+four-field solver are compared in Fig.~\ref{S-fig:S-populations-rk4} of the
+supplementary material.  The QCLE gives $\ghPopPTen$ and
+$\ghAdPopPTen$, against quantum values $\qPopPTen$ and $\qAdPopPTen$}\DIFaddend .  Because
+the projected estimator is unbiased for the PBME dynamics, the negative values
+belong to the dynamics and not to the sampling.  The \DIFdelbegin \DIFdel{QCLE gives $\ghPopPTen$ and
+$\ghAdPopPTen$ for the two
+quantities, against quantum values $\qPopPTen$ and
+$\qAdPopPTen$.}%DIFDELCMD < 
+
+%DIFDELCMD < %%%
+\DIFdel{Focused sampling gives a biased estimate of the
+PBME density.  Its final populations differ from
+those of the projected-density estimator by between $\focDiffMin$ and
+}\DIFdelend \DIFaddbegin \DIFadd{coherences rank the two
+approximations in the same way (Fig.~\ref{S-fig:S-coherence} of the
+supplementary material).  Focused sampling changes the PBME result by up to
+}\DIFaddend $\focDiffMax$ \DIFdelbegin \DIFdel{, well above the statistical error of the latter, and lie }\DIFdelend \DIFaddbegin \DIFadd{and brings it }\DIFaddend closer to the quantum result in \focCloserCount{} of
+the six regimes\DIFdelbegin \DIFdel{(Table~\ref{tab:results}).  Its }\DIFdelend \DIFaddbegin \DIFadd{, so its }\DIFaddend sampling and readout approximations can \DIFdelbegin \DIFdel{therefore }\DIFdelend partly
+compensate the error of the \DIFdelbegin \DIFdel{Poisson bracket dynamics , so
+}\DIFdelend \DIFaddbegin \DIFadd{Poisson-bracket dynamics (Sec.~\ref{S-sec:S6}); }\DIFaddend agreement of
+such a calculation with \DIFdelbegin \DIFdel{full }\DIFdelend quantum results does not by itself \DIFdelbegin \DIFdel{establish the accuracy of }\DIFdelend \DIFaddbegin \DIFadd{show that }\DIFaddend the
+underlying equation \DIFaddbegin \DIFadd{is accurate}\DIFaddend .
+
+\DIFdelbegin %DIFDELCMD < \begin{figure*}[t]
+%DIFDELCMD < \centering
+%DIFDELCMD < \includegraphics[width=\textwidth]{figures/paper_fig3_populations.pdf}
+%DIFDELCMD < %%%
+%DIFDELCMD < \caption{%
+{%DIFAUXCMD
+%DIFDELCMD < \label{fig:populations}%%%
+\DIFdelFL{Populations against time for the six incident
+momenta, from all calculations: diabatic states (upper panels), adiabatic
+states (middle panels) and the deviation of $\rho^{22}$ from the quantum
+result (lower panels).}}
+%DIFAUXCMD
+%DIFDELCMD < \end{figure*}
+%DIFDELCMD < %%%
+\DIFdelend \DIFaddbegin \subsection{Correcting the trajectories}
+\label{sec:cct-tully}
+\DIFaddend 
+
+\DIFdelbegin \DIFdel{Figure~\ref{fig:coherence} shows the electronic coherence.
+Integrated over
+the bath, $\rho^{12}$ is the overlap of the components of the wave packet on the two states.  It forms as the packet enters the interaction region, reaches
+a modulus between $\cohPeakMin$ and $\cohPeakMax$ }\DIFdelend \DIFaddbegin \DIFadd{Can the PBME error be removed without a grid?  The answer comes in two steps,
+which Table~\ref{tab:summary} and Figs.~\ref{fig:method} and
+\ref{fig:populations} separate.
+}
+
+\DIFadd{The first step changes only how the trajectories are started and read.
+PF-PBME uses the same PBME flow, but with the ring and the projected
+observables of Sec.~\ref{sec:cct-pf}, which make the initial distribution and
+the readout exact.  Over the $\revTullyCells$ registered combinations of
+incident momentum and time, the mean absolute error of $\rho^{22}$ relative to
+the QCLE falls from $\revSumDacMaePBME\times10^{-3}$ for the projected-density
+PBME to $\revSumDacMaePFPBME\times10^{-3}$, and the number of accurate estimates
+rises from $\revSumDacAPBME$ to $\revSumDacAPFPBME$ (Table~\ref{tab:summary}).  With the
+same flow, the error thus depends strongly on how the trajectories are started
+and read.  What remains is the effect of the leakage of the trajectories
+during the propagation, and it has a definite sign and history
+}[\DIFadd{Fig.~\ref{fig:populations}, lower panels}]\DIFadd{: it appears }\DIFaddend as the packet \DIFdelbegin \DIFdel{centre
+crosses
+it, and afterwards persists as far as the two components continue to
+overlap: at $P_0=70$ and $100$, where they move with nearly the same momentum ,
+its modulus at $T$ is still $\cohTPSeventy$ and $\cohTPOneHundred$, whereas at
+$P_0=20$ it has fallen to $\cohTPTwenty$.  The three solutions of }\DIFdelend \DIFaddbegin \DIFadd{crosses
+the interaction region and changes little afterwards.
+}
+
+\DIFadd{The second step adds the first-order correction.  Figure~\ref{fig:method}(c)
+shows the result most directly: at }\DIFaddend the \DIFdelbegin \DIFdel{subsystem QCLE again coincide, the coefficient propagation and the RK4
+solution to within $\cohGridMax$ on a common grid,
+}\DIFdelend \DIFaddbegin \DIFadd{ten recorded times of each incident
+momentum and for four observables, $\rho^{22}$, the upper adiabatic
+population and both parts of $\rho^{12}$, the correction applied by PF-CCT is
+plotted against the correction needed to bring PF-PBME to the QCLE.  The points lie along the
+diagonal over the whole range, from corrections smaller than the tolerance to
+corrections of $\revMethodMaxNeed$, almost ten times the tolerance; of the $\revMethodNeed$ cases in which the
+needed correction exceeds twice the tolerance, the corrected estimate is
+closer to the QCLE in all $\revMethodToward$.  The first-order response to the
+excess coupling thus captures the physics that the PBME misses.  Over the
+registered combinations the mean absolute error falls further, to
+$\revSumDacMaeCCT\times10^{-3}$, with a largest error of
+$\revSumDacMaxCCT\times10^{-3}$; $\revTullyCatA$ estimates are accurate,
+$\revTullyCatB$ are in error and $\revTullyCatU$ are unresolved
+(Table~\ref{tab:summary}).  Compared with PF-PBME on the same trajectories, the
+correction reduces the error significantly at $\revTullyLblI$ combinations,
+leaves it unchanged within the statistical uncertainty at $\revTullyLblE$, and
+increases it at one, }\revTullyWcell\DIFadd{, from $\revTullyWpf$ to $\revTullyWcct$.
+}
+
+\DIFadd{The failures are confined to the three lowest momenta: the estimates at
+}\revTullyFailCells{} \DIFadd{are in error, }\DIFaddend and \DIFdelbegin \DIFdel{they differ from the quantum coherence by at most $\cohQclePTen$ at $P_0=10$ and
+$\cohQclePOneHundred$ at $P_0=100$.
+While the coherence is still negligible,
+the projected-density PBME estimate scatters about zero at
+the level of its
+standard error, between $\cohSemMin$ and $\cohSemMax$.  After the crossing its
+deviation from the quantum coherence reaches $\cohPbmePTen$ at $P_0=10$ }\DIFdelend \DIFaddbegin \DIFadd{those at }\revTullyUnresCells{} \DIFadd{are
+unresolved.  There the packet crosses the interaction region slowly, the
+excess coupling acts for the longest time, }\DIFaddend and \DIFdelbegin \DIFdel{$\cohPbmePOneHundred$ at $P_0=100$, at least $\cohPbmeOverSemMin$ standard
+errors and between $\cohRatioMin$ and $\cohRatioMax$ times the largest
+deviation of }\DIFdelend the \DIFdelbegin \DIFdel{QCLE in the same regime.  The largest deviation of the focused estimate ranges from $\cohFocMin$ to
+$\cohFocMax$ over the six regimes
+and again exceeds that of the QCLE in each.The coherences therefore rank the two
+approximations as }\DIFdelend \DIFaddbegin \DIFadd{terms of second order in
+it, which CCT neglects, are no longer small.  At $P_0=10$ the correction
+reverses the negative population of the PBME, but its statistical uncertainty
+is large after the passage }[\DIFadd{Fig.~\ref{fig:populations}(a)}]\DIFadd{, because the slow
+trajectories that linger in the interaction region are also the most
+sensitive to their starting points.  For the population of the upper adiabatic
+state the mean absolute error falls from $\revTullyMaeUpPBME$ to
+$\revTullyMaeUpCCT$, and }\DIFaddend the \DIFdelbegin \DIFdel{populations do}\DIFdelend \DIFaddbegin \DIFadd{coherences, whose PBME errors are smaller to
+begin with, improve as well; no coherence estimate of PF-CCT is in error
+(Sec.~\ref{S-sec:S11}).  Once corrected, the result also depends less on the
+representation: at $P_0\ge30$, where both PBME and CCT can also be evaluated
+with the physical density, the mean difference between the two
+representations falls from $\revTullySpreadPBME$ for the PBME to
+$\revTullySpreadCCT$ for CCT, as expected if both approach the same QCLE limit}\DIFaddend .
+
+\DIFaddbegin \input{tables/table_summary}
+
+\DIFaddend \begin{figure*}[t]
+\centering
+\DIFdelbeginFL %DIFDELCMD < \includegraphics[width=\textwidth]{figures/paper_fig_coherence.pdf}
+%DIFDELCMD < %%%
+\DIFdelendFL \DIFaddbeginFL \includegraphics[width=\textwidth]{figures/paper_fig3_populations_s3.pdf}
+\DIFaddendFL \caption{\DIFdelbeginFL %DIFDELCMD < \label{fig:coherence}%%%
+\DIFdelFL{Electronic coherence against time for the six
+incident momenta, from all calculations}\DIFdelendFL \DIFaddbeginFL \label{fig:populations}\DIFaddFL{Dual avoided crossing}\DIFaddendFL : \DIFdelbeginFL \DIFdelFL{real part }\DIFdelendFL \DIFaddbeginFL \DIFaddFL{diabatic }\DIFaddendFL (upper panels) \DIFdelbeginFL \DIFdelFL{, imaginary
+part }\DIFdelendFL \DIFaddbeginFL \DIFaddFL{and adiabatic
+}\DIFaddendFL (middle panels) \DIFaddbeginFL \DIFaddFL{populations against time for the six incident momenta, }\DIFaddendFL and \DIFdelbeginFL \DIFdelFL{modulus of }\DIFdelendFL the
+\DIFdelbeginFL \DIFdelFL{deviation from }\DIFdelendFL \DIFaddbeginFL \DIFaddFL{error of $\rho^{22}$ relative to }\DIFaddendFL the \DIFdelbeginFL \DIFdelFL{quantum result
+}\DIFdelendFL \DIFaddbeginFL \DIFaddFL{QCLE }\DIFaddendFL (lower panels).  \DIFaddbeginFL \DIFaddFL{Bands and bars, two
+standard errors; grey band, the tolerance.}\DIFaddendFL }
+\end{figure*}
+
+\DIFdelbegin %DIFDELCMD < \subsection{The errors in phase space}
+%DIFDELCMD < \label{sec:phasespace}
+%DIFDELCMD < %%%
+\DIFdelend \DIFaddbegin \subsection{Leakage seen by the grid and by the trajectories}
+\label{sec:leakage}
+\label{sec:defect-results}
+\DIFaddend 
+
+The \DIFdelbegin \DIFdel{populations are integrals over phase space, and their agreement does not
+imply that the densities agree.  Figure~\ref{fig:phasespace} compares the diagonal densities at $t=T$ for $P_0=20$ and $30$; the other regimes are
+shown in }\DIFdelend \DIFaddbegin \DIFadd{trajectory picture of the leakage can be compared with the grid picture
+of }\DIFaddend Sec.~\DIFdelbegin \DIFdel{S7, and $P_0=10$ is omitted because its terminal fields are not
+resolved on the grid.  The colour scale of each column is set by the larger of the quantum and QCLE maxima, and the PBME momentum distributions are shown
+with two standard errors.In the exact result each diagonal density is a single
+packet, sheared by free flight.  On state $2$, whose asymptotic energy is
+higher by $E_0$, a component of incident momentum $p$ leaves with the momentum
+$(p^2-2ME_0)^{1/2}$; at the incident momentum $P_0$ the
+loss is
+$\Delta P=P_0-(P_0^2-2ME_0)^{1/2}$, and in units of
+the momentum width
+$\Delta P/\sigma_P$ is $\psShiftPTwenty$, $\psShiftPThirty$, $\psShiftPSeventy$
+and $\psShiftPOneHundred$ at
+$P_0=20$, $30$, $70$ }\DIFdelend \DIFaddbegin \DIFadd{\ref{sec:pbme}.  The defect rate of Eq.~\eqref{eq:D4}, evaluated on
+QCLE solutions, rises by several orders of magnitude as the packet enters the
+interaction region, peaks when the packet centre crosses it, and decays
+afterwards }[\DIFadd{Fig.~\ref{fig:leakage}(a)}]\DIFadd{; for $P_0\ge20$ the curves nearly
+coincide when time is measured in units of $T$, with peak values between
+$\dhPeakRangeLo$ }\DIFaddend and \DIFdelbegin \DIFdel{$100$.The momentum dependence of the transition probability also reshapes both distributions, so
+their centres need not lie at }\DIFdelend \DIFaddbegin \DIFadd{$\dhPeakRangeHi$.  At $P_0=10$, where the passage is
+slowest, it keeps growing through the second half of }\DIFaddend the \DIFdelbegin \DIFdel{asymptotic momenta marked in the lower
+panels.  The exact diagonal densities are non-negative to within a negative
+volume of $\psNegQMax$}\DIFdelend \DIFaddbegin \DIFadd{propagation, to
+$\dhPeakPTen$ at $t=T$.  The closure bound measures the same leakage from the
+trajectories alone }[\DIFadd{Fig.~\ref{fig:leakage}(b),(c)}]\DIFadd{.  For PF-PBME it is
+negligible while the packet is far from the coupling, grows by many orders of
+magnitude during the passage, when the defect rate peaks, and then stays at
+its final level, as an accumulated error should.  For PF-CCT it is smaller by
+several orders of magnitude while the packet approaches the interaction
+region, as the higher short-time order of the corrected leakage
+(Sec.~\ref{sec:cct-bound}) implies.  Later it remains below the PF-PBME value
+at every momentum except $P_0=10$, where the ratio of the two rises above one
+during the passage }[\DIFadd{Fig.~\ref{fig:leakage}(d), which shows the ratio wherever
+both bounds are certified and not negligible}]\DIFadd{.  Over all $\revTullyAllCells$
+output times, ten per momentum, the bound flags $\revTullyFlagged$ at which the
+correction significantly increases the leakage, all at $P_0=10$ and $20$ (at
+$P_0=20$ the increase is in the coherences); none of these estimates is
+accurate.  It does not flag $\revTullyUnflaggedBU$
+estimates that are in error or unresolved, all at
+$P_0=\revTullyUnflaggedPzero$.  The bound therefore recognizes failures of the
+correction without a reference, but its silence does not certify accuracy}\DIFaddend .
+
+The \DIFdelbegin \DIFdel{second and third rows of Fig.~\ref{fig:phasespace} show the QCLE density
+from the
+coefficient propagation and from the four-field RK4 solver.  They
+cannot be told apart: in these two regimes they differ by at most
+$\psGridPeakLowMax$ of }\DIFdelend \DIFaddbegin \DIFadd{defect rate does not predict the size of }\DIFaddend the \DIFdelbegin \DIFdel{peak density }\DIFdelend \DIFaddbegin \DIFadd{PBME error quantitatively.  Along the
+momentum series and along a series of diabatic couplings the peak defect rate
+and the PBME error do not vary together }\DIFaddend (Sec.~\DIFdelbegin \DIFdel{\ref{sec:benchmark}), and in
+all four regimes their negative volumes and momentum distances, discussed
+next, agree to within $\psGridSameMeasures$.  The features described below
+are therefore properties of the QCLE, not of the method used to solve it.
+}%DIFDELCMD < 
+
+%DIFDELCMD < %%%
+\DIFdel{The QCLE places the two packets correctly, but its densities change sign in
+bands alongside them, and the bands cancel in the populations.  At $P_0=20$
+the bands of state $2$ fill the range between the momenta of the two surfaces: this density has a negative volume
+$N_2=\psNegQcleTwoPTwenty$, against apopulation of $\ghPopPTwenty$, and its
+momentum distribution changes sign and falls to $\psMomMinQcleTwoPTwenty$,
+whereas the exact distribution is positive everywhere, with a peak of
+$\psMomPeakQTwoPTwenty$ }%DIFDELCMD < [%%%
+\DIFdel{Fig.~\ref{fig:phasespace}(f) }%DIFDELCMD < ]%%%
+\DIFdel{.  The coherence, which
+the QCLE carries along }\DIFdelend \DIFaddbegin \DIFadd{\ref{S-sec:S8}): the rate is bilinear in
+$\partial_R\bh$ and $\partial_P\rho_W$, and for this model $\partial_R\bh$ is
+dominated by the diagonal term that splits the two states, whereas the
+coupling controls the energy gap and with it the nonadiabatic dynamics that
+determine the error.  The rate also omits the part of }\DIFaddend the \DIFdelbegin \DIFdel{mean }\DIFdelend \DIFaddbegin \DIFadd{error generated
+within the physical sector, Eq.~\eqref{eq:inframe}.
+}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/paper_fig_leakage_s3.pdf}
+\caption{\label{fig:leakage}\DIFaddFL{Leakage out of the physical sector for the dual avoided crossing.
+(a) Defect rate of the PBME, Eq.~\eqref{eq:D4}.  (b), (c) Closure bound $\beta$
+for $\rho^{22}$, Eq.~\eqref{eq:beta}, from PF-PBME and from PF-CCT.  (d) Ratio
+$\Lambda=\beta^2_{\rm PF\text{-}CCT}/\beta^2_{\rm PF\text{-}PBME}$; above the dashed
+line the correction increases the leakage.  Bars in (b)--(d), $95\%$ bootstrap
+intervals (in (b) and (c) mostly smaller than the symbols).}}
+\end{figure*}
+
+\subsection{A conical intersection at the top of a barrier}
+\label{sec:ci-model-results}
+
+\DIFadd{Figure~\ref{fig:ci-model} shows what happens in the second model.  Panel (a)
+shows the lower adiabatic surface $V_-$, with the intersection at the barrier
+top and the initial packet drawn by its contours at one and two standard
+deviations; panel (b) shows the diabatic surfaces at $R_y=0$ and the
+adiabatic surfaces at the initial $R_y=R_{y0}$, together with the initial
+density along $R_x$ and the mean energy $E$; and panels (d)--(k) show the
+quantum nuclear densities }\DIFaddend of the two diabatic \DIFdelbegin \DIFdel{forces, extends over the whole range of momenta between the two packets, whereas the
+exact coherence
+is an interference pattern confined midway between them (Sec.~S7).  The
+momentum distributions approach the exact ones as $\Delta P/\sigma_P$
+decreases: }\DIFdelend \DIFaddbegin \DIFadd{states at $t=121$, $242$, $330$
+and $440$.  The packet
+starts in the left well with an energy well above the barrier, crosses the
+barrier top, where the two adiabatic surfaces touch, and is in the right well
+almost entirely by $t\approx\revCIrightMaxT$ (population $\revCIrightMax$).  On
+the way the electronic state changes: diabatic state $2$, which is the lower
+state in the right well, is populated during the first passage and reaches a
+population of $\revCIpTwoMax$ at $t=\revCIpTwoMaxT$.  The packet is reflected by
+the outer wall of the right well, recrosses the barrier top and is back in the
+left well by $t\approx\revCIrightMinT$, where only $\revCIrightMin$ of it remains
+on the right.  The densities of }\DIFaddend the \DIFdelbegin \DIFdel{distance $D_2$ of the QCLE distribution
+from the exact one falls from $\psMomQcleTwoPTwenty$ at $P_0=20$ to
+$\psMomQcleTwoPThirty$ at $P_0=30$ and $\psMomQcleTwoPOneHundred$ at $P_0=100$, and $D_1$ stays below $\psMomQcleOneMax$ (Table~SV).  The negative
+regions of the densities persist, with volumes $N_1$ between
+$\psNegQcleOneMin$ and $\psNegQcleOneMax$ in all four regimes (Table~SIV), but they cancel almost entirely in the momentum distributions.  }%DIFDELCMD < 
+
+%DIFDELCMD < %%%
+\DIFdel{The PBME densities are distorted differently }%DIFDELCMD < [%%%
+\DIFdel{bottom row of Fig.~\ref{fig:phasespace}}%DIFDELCMD < ]%%%
+\DIFdel{.  At $P_0=30$ the momentum distributions of both
+states are broader than the exact ones, by factors of
+$\psWidthPbmeOnePThirty$ and $\psWidthPbmeTwoPThirty$ in their standard
+deviations }\DIFdelend \DIFaddbegin \DIFadd{two states develop nodal structure along
+$R_y$ after the passage, shaped by the coupling $\lambda R_y$, which vanishes on
+the line $R_y=0$ and changes sign across it }\DIFaddend [Fig.~\DIFdelbegin \DIFdel{\ref{fig:phasespace}(g),(h}\DIFdelend \DIFaddbegin \DIFadd{\ref{fig:ci-model}(h)--(k}\DIFaddend )]\DIFdelbegin \DIFdel{.  From $P_0=30$ upward the PBME
+also separates the two states in
+momentum by more than the exact dynamics:
+the mean momenta of states $1$ and $2$ differ by $\psSplitPbmePThirty$, $\psSplitPbmePSeventy$ and $\psSplitPbmePOneHundred$ at $P_0=30$, $70$ and
+$100$,
+against $\psSplitQPThirty$, $\psSplitQPSeventy$ and
+$\psSplitQPOneHundred$ exactly and $\psSplitQclePThirty$, $\psSplitQclePSeventy$
+and $\psSplitQclePOneHundred$ in the QCLE }\DIFdelend \DIFaddbegin \DIFadd{,
+and interference fringes along $R_x$ appear when the reflected and incoming
+parts of the packet overlap }[\DIFadd{Fig.~\ref{fig:ci-model}(g)}]\DIFaddend .
+\DIFdelbegin \DIFdel{At $P_0=20$ the PBME density of state $2$ is negative near the momentum of
+}\DIFdelend \DIFaddbegin 
+
+\DIFadd{The QCLE describes this motion well but not exactly.  (Its values in
+Fig.~\ref{fig:ci-model} come from the solution on the grid with $320$ points
+along $R_x$, for which the densities were stored.)  Up to $t=500$ its
+populations and coherences follow the quantum ones closely
+}[\DIFadd{Fig.~\ref{fig:ci-model}(c), Fig.~\ref{fig:ci}}]\DIFadd{; its largest deviations over the
+whole window of the reference are $\revCIqqMaxRe$ in ${\rm Re}\,\rho^{12}$,
+$\revCIqqMaxIm$ in ${\rm Im}\,\rho^{12}$, $\revCIqqMaxPtwo$ in $\rho^{22}$ and
+$\revCIqqMaxUp$ in the upper adiabatic population, and the population of the
+right well differs by up to $\revCIqcleQmMax$ at $t=\revCIqcleQmT$, after the
+window shown.  The differences are resolved above the uncertainties from
+$t=\revCIqqFirstBIm$ for the imaginary part of the coherence and from
+$t=\revCIqqFirstBRe$ for the real part.  They come from the anharmonic term
+that the QCLE omits (Sec.~\ref{sec:model-ci}): the QCLE moves the nuclear
+Wigner function classically, and its marginals therefore lack the
+interference fringes of the quantum ones }[\DIFadd{Fig.~\ref{fig:ci-model}(l)}] \DIFadd{and
+develop sharper features at the turning points.  The QCLE also loses
+positivity where exact quantum dynamics cannot.  The marginal distribution of
+diabatic }\DIFaddend state $1$ \DIFdelbegin \DIFdel{and positive over a broad
+range below it }\DIFdelend \DIFaddbegin \DIFadd{in $R_x$ acquires a negative part, resolved above its
+uncertainty from $t=\revCInegOneXFirst$ and of weight $\revCInegOneXFourForty$
+at $t=440$, and the other marginals follow }\DIFaddend [Fig.~\DIFdelbegin \DIFdel{\ref{fig:phasespace}(f}\DIFdelend \DIFaddbegin \DIFadd{\ref{fig:ci-model}(m}\DIFaddend )].  \DIFdelbegin \DIFdel{In every regime the PBME
+momentum distributions lie further from the exact ones than those of the QCLE ,
+with $D_a$ larger by factors between $\psMomRatioMin$ and $\psMomRatioMax$ and each at least $\psMomOverFloorMin$ times its statistical floor }\DIFdelend \DIFaddbegin \DIFadd{This
+extends the observation of Gu and Schofield\cite{gu2026} to a model with two
+nuclear coordinates and a conical intersection.
+}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig_ci_model.pdf}
+\caption{\label{fig:ci-model}\DIFaddFL{Conical intersection at the top of a double-well barrier.
+(a) Lower adiabatic surface, intersection (star) and initial packet.
+(b) Diabatic and adiabatic cuts along $R_x$, with the initial density.
+(c) Populations of the right well and of diabatic state $2$.  (d)--(k) Quantum
+nuclear densities of diabatic states $1$ and $2$.  (l) Marginal of state $1$
+along $R_x$ at $t=440$; the inset shows the negative region of the QCLE
+marginal.  (m) Negative weights of the QCLE marginals.}}
+\end{figure*}
+
+\subsection{Trajectory methods on the conical-intersection model}
+\label{sec:ci-results}
+
+\DIFadd{Figure~\ref{fig:ci} compares the trajectory methods with exact quantum
+dynamics and with the QCLE reference, whose uncertainty is shown as a band.
+The PBME and PF-PBME are shown every $11$ time units; PF-CCT is shown by its
+orbit estimates (open squares) while they are certified and by the
+conditional estimator (filled squares) where it was evaluated, and the dotted
+line marks $t=\revCIwindowT$, the end of the interval assessed in
+Table~\ref{tab:summary}.  Against this reference the PBME departs early.  Its errors
+grow during the first passage through the intersection and reach
+$\revSumCiMaxPBME\times10^{-3}$, more than six times the tolerance; up to
+$t=\revCIwindowT$ it is accurate at only $\revCIPBMECatA$ of the
+$\revCIcells$ combinations of time and observable and in error at
+$\revCIPBMECatB$ }\DIFaddend (Table~\DIFdelbegin \DIFdel{SV).  These distortions are consistent with the structure }\DIFdelend \DIFaddbegin \DIFadd{\ref{tab:summary}).  PF-PBME roughly halves the mean error but
+is still in error at $\revCIPFPBMECatB$ combinations; during the first passage
+its errors have the opposite sign to those }\DIFaddend of the PBME\DIFdelbegin \DIFdel{force, which
+combines the
+two diabatic forces in proportions set by the mapping variables
+of each trajectory; over the physical initial density these proportions are
+not confined between zero and one.  }\DIFdelend \DIFaddbegin \DIFadd{, so that here too the
+way the trajectories are started and read decides much of the result.  PF-CCT is accurate at
+$\revCICCTCatA$ combinations and in error at none, with $\revCICCTCatU$
+unresolved and $\revCICCTCatX$ not assessed; its mean error over the
+combinations at which it is assessed is $\revSumCiMaeCCT\times10^{-3}$, against
+$\revSumCiMaePFPBME\times10^{-3}$ for PF-PBME and $\revSumCiMaePBME\times10^{-3}$ for
+the PBME.  As for the dual avoided crossing, the applied correction tracks the
+needed one up to $t=\revCIwindowT$ }[\DIFadd{Fig.~\ref{fig:method}(d), with open
+symbols for orbit estimates and filled symbols for conditional estimates}]\DIFadd{.  The closure bound agrees: for
+$\rho^{22}$ the correction reduces the leakage at $\revCIboundPtwoReduced$ of
+the $\revCIboundN$ certified times and increases it at none.
+}\DIFaddend 
+
+\DIFdelbegin \DIFdel{Over the whole density the comparison is less one-sided.  The relative $L_2$
+distance of the cell-averaged QCLE density from the exact one exceeds that of
+the PBME for $\rho_W^{22}$ at $P_0=\psLtwoQcleWorseTwoList$ and }\DIFdelend \DIFaddbegin \DIFadd{With output every $11$ time units, the orbit estimates remain certified up to
+$t=\revCIorbitCertLast$ for the coherences and $t=\revCIorbitCertLastMax$ }\DIFaddend for
+\DIFdelbegin \DIFdel{the
+coherence at $P_0=\psLtwoQcleWorseCohList$ (Table~SVI), because the bands of the QCLE, which cancel in the momentum
+distributions, enter this distance in full.  The ordering of the two errors found in the populations therefore holds for the momentum
+distributions but not point by point, and at $P_0=20$, where $\Delta P$ is several times $\sigma_P$, neither description reproduces the momentum
+distribution of the transferred population,
+although the QCLE gives its
+weight with an error of $\eQclePTwenty$, $\ratioPTwenty$ times smaller than
+the change produced by the Poisson bracket approximation}\DIFdelend \DIFaddbegin \DIFadd{$\rho^{22}$.  The $\revDenseCctCert$ certified estimates after $t=330$, which
+are not counted in Table~\ref{tab:summary}, are all unresolved: their
+standard errors grow quickly as the tail of the corrections develops
+(Sec.~\ref{sec:horizon}).  Beyond these times the conditional estimator takes
+over.  At $t=\revCIwindowT$  it reproduces the needed correction within $\revCIaSixMaxZ$ standard errors for all three observables, with errors
+of at most $\revCIaSixMaxE$ relative to the QCLE.  At $t=550$ it fails: the
+error of ${\rm Re}\,\rho^{12}$ is $\revCIaSixReE\pm\revCIaSixReS$, outside the
+tolerance, and that of $\rho^{22}$ is $\revCIaSixPtwoE\pm\revCIaSixPtwoS$.  At the
+additional times $t=418$, $462$ and $484$, evaluated with half of the lines,
+the conditional estimates are all unresolved: their errors relative to the QCLE grow
+to $\revCondEmax\times10^{-3}$, comparable with the tolerance, with standard
+errors of up to $\revCondSeMax\times10^{-3}$ }[\DIFadd{Fig.~\ref{fig:ci}(d)--(f)}]\DIFadd{.  The
+first-order correction thus works for this model up to a time between
+$440$ and $550$, and we show the comparison only up to $t=500$.  Its cost is
+moderate: the orbits took $\revCostPQh$ hours, against $\revCostQXh$ hours for
+the QCLE on the finest grid (Table~\ref{tab:summary} and
+Table~\ref{S-tab:cost} of the supplementary material)}\DIFaddend .
+
+\begin{figure*}[t]
+\centering
+\DIFdelbeginFL %DIFDELCMD < \includegraphics[width=\textwidth]{figures/paper_fig_phasespace.pdf}
+%DIFDELCMD < %%%
+\DIFdelendFL \DIFaddbeginFL \includegraphics[width=\textwidth]{figures/fig_ci.pdf}
+\DIFaddendFL \caption{\DIFdelbeginFL %DIFDELCMD < \label{fig:phasespace}%%%
+\DIFdelFL{Diagonal densities at $t=T$ }\DIFdelendFL \DIFaddbeginFL \label{fig:ci}\DIFaddFL{Trajectory methods }\DIFaddendFL for \DIFdelbeginFL \DIFdelFL{$P_0=20$ and $30$}\DIFdelendFL \DIFaddbeginFL \DIFaddFL{the conical-intersection model up to $t=500$}\DIFaddendFL .
+(a)--(\DIFdelbeginFL \DIFdelFL{d}\DIFdelendFL \DIFaddbeginFL \DIFaddFL{c}\DIFaddendFL ) \DIFdelbeginFL \DIFdelFL{Rows from the top: full quantum dynamics, QCLE from the coefficient
+propagation, QCLE from the four-field RK4 solver, }\DIFdelendFL \DIFaddbeginFL \DIFaddFL{Population of diabatic state $2$ }\DIFaddendFL and \DIFdelbeginFL \DIFdelFL{PBME on phase-space
+cells.  }\DIFdelendFL \DIFaddbeginFL \DIFaddFL{both parts of $\rho^{12}$; }\DIFaddendFL (\DIFdelbeginFL \DIFdelFL{e}\DIFdelendFL \DIFaddbeginFL \DIFaddFL{d}\DIFaddendFL )--(\DIFdelbeginFL \DIFdelFL{h}\DIFdelendFL \DIFaddbeginFL \DIFaddFL{f}\DIFaddendFL )
+\DIFdelbeginFL \DIFdelFL{Momentum distributions of }\DIFdelendFL \DIFaddbeginFL \DIFaddFL{errors relative to }\DIFaddendFL the \DIFdelbeginFL \DIFdelFL{column above}\DIFdelendFL \DIFaddbeginFL \DIFaddFL{QCLE.  Bars and bands, two standard errors}\DIFaddendFL ; \DIFdelbeginFL \DIFdelFL{dotted lines
+mark the asymptotic momenta of }\DIFdelendFL \DIFaddbeginFL \DIFaddFL{grey band,
+}\DIFaddendFL the \DIFdelbeginFL \DIFdelFL{two surfaces}\DIFdelendFL \DIFaddbeginFL \DIFaddFL{tolerance; dotted line, $t=\revCIwindowT$}\DIFaddendFL .}
+\end{figure*}
+
+\DIFdelbegin %DIFDELCMD < \subsection{The fourth-order defect as an error indicator}
+%DIFDELCMD < \label{sec:defect-results}
+%DIFDELCMD < %%%
+\DIFdelend \DIFaddbegin \subsection{Why the first-order correction fails at the barrier top}
+\label{sec:horizon}
+\DIFaddend 
+
+\DIFdelbegin \DIFdel{The rate }\DIFdelend \DIFaddbegin \begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig_horizon.pdf}
+\caption{\label{fig:horizon}\DIFaddFL{Origin of the time horizon of first-order CCT.
+(a) Growth of the sensitivity of the PF-PBME flow for the conical-intersection
+model and four variants; dashed line, slope $2\lambda_b$.  (b) Tail index of
+the distribution of the PF-CCT orbit corrections for three observables; below
+two (dotted line) their variance is infinite.  (c) First-order term relative to
+the exact quantum correction in the reduced double-well model; bars, quadrature
+uncertainty.}}
+\end{figure*}
+
+\DIFadd{Why does a correction that works for the dual avoided crossing stop working
+for the conical-intersection model after $t\approx\revCIwindowT$?
+Figure~\ref{fig:horizon} traces the failure to the unstable motion at the top
+of the barrier, not to the intersection.  The correction }\DIFaddend of
+Eq.~\DIFdelbegin \DIFdel{\eqref{eq:D4} requires only a solution of the QCLE and its momentum gradient, which a grid calculation supplies.  We evaluate it on
+Strang solutions with the step $\dhDt$ ($\dhDtPSeventy$ at $P_0=70$) on the grids of Table~\ref{tab:params}; by the second-order scaling of Sec.~\ref{sec:benchmark}, their populations differ from the
+converged ones by
+less than $\dhSplitErr$, which is immaterial here.Figure~\ref{fig:defect}}\DIFdelend \DIFaddbegin \DIFadd{\eqref{eq:cct} contains third derivatives of the trajectory with respect
+to its starting point.  A trajectory that lingers near the barrier top
+separates from its neighbours as $e^{\lambda_bt}$, and its derivatives grow
+accordingly.  The mean of the cube of the norm of the sensitivity matrix $J$ of the
+PF-PBME flow, $\langle\|J\|^3\rangle$, therefore grows as $e^{2\lambda_bt}$
+}[\DIFadd{Fig.~\ref{fig:horizon}}\DIFaddend (a)\DIFdelbegin \DIFdel{shows the rate against time.  It rises by several
+orders of magnitude as the packet enters the interaction region, peaks when
+the packet centre crosses it, and decays afterwards; for $P_0\ge20$ the
+curves nearly coincide when time is measured in
+units of $T$, with peak values between $\dhPeakRangeLo$ and $\dhPeakRangeHi$.  At $P_0=10$, where the passage is slowest, it does not decay
+but grows through the second half of the propagation, to $\dhPeakPTen$ at
+$t=T$}\DIFdelend \DIFaddbegin \DIFadd{, curve DW}]\DIFadd{: between $t=220$ and $660$ its growth
+rate is $\revSensDWRate$, against $2\lambda_b=\revTwoLambdaB$.  Switching off
+the electronic coupling leaves this growth almost unchanged
+($\revSensZeroRate$, curve DW0), and so does starting from the PBME initial
+distribution instead of the ring ($\revSensPBRate$, curve PBME); moving the
+seam of the intersection away from the barrier top leaves the stretching at
+the barrier ($\revSensShiftRate$, curve DWshift), whereas a model with the
+same intersection and a harmonic potential along $R_x$ shows almost none
+($\revSensHoxRate$, curve HOX).  The intersection matters here only because the model
+places it on the barrier top, which is also the dividing surface between the
+wells}\DIFaddend .
+
+\DIFdelbegin \DIFdel{Whether the rate indicates the size of the PBME error can be tested along
+two directions in parameter space }\DIFdelend \DIFaddbegin \DIFadd{Large derivatives make the correction heavy-tailed.  Trajectories that start
+close to the stable direction of the barrier top dwell there for a long time,
+and their corrections are larger the closer they start, so that the
+distribution of corrections develops a power-law tail whose index falls with
+time }\DIFaddend [Fig.~\DIFdelbegin \DIFdel{\ref{fig:defect}}\DIFdelend \DIFaddbegin \DIFadd{\ref{fig:horizon}}\DIFaddend (b), \DIFdelbegin \DIFdel{(c)}\DIFdelend \DIFaddbegin \DIFadd{where the index is the Hill
+estimate\cite{hill1975} from the largest thirty of the one thousand orbit
+corrections}\DIFaddend ]\DIFdelbegin \DIFdel{.  Along the momentum series with $P_0\ge20$ its peak changes by a factor $\dhRangeMom$
+while $E_{\rm PBME}$ changes by a factor $\ePbmeRangeMom$; only the slowest
+regime, where both are largest , stands apart.  Along a series of diabatic
+couplings $C=\scanCList$ at $P_0=40$ the peak changes by a factor
+$\scanPeakRange$, while the PBME error is not even monotonic: it reaches
+$\scanRespMax$ near the model's own coupling and falls below $\scanBound$ at
+$C=\scanBoundC$, where it }\DIFdelend \DIFaddbegin \DIFadd{.  Once the index falls below two, the variance
+of the correction }\DIFaddend is no longer \DIFdelbegin \DIFdel{resolved.  For the coupling series the QCLE reference is the Strang solution, whose splitting error at this momentum,
+$\strangScanErr$, lies far below the resolved responses.
+The fourth-order rate is thus
+not a quantitative indicator of the PBME error on this model.  The reason is
+visible in Eq.~\eqref{eq:quartic}: the rate is bilinear in $\partial_R\bh$ and
+$\partial_P\rho_W$, and for this model $\partial_R\bh$ is dominated by the diagonal, state-splitting term , so that its size changes by only a factor
+$\scanGradSpan$ across the coupling series, whereas the coupling controls the
+energy gap and with it }\DIFdelend \DIFaddbegin \DIFadd{finite and its sample mean converges slowly
+and erratically; orbit sampling stops certifying the mean after
+$t=\revCIorbitCertLast$ for the coherences and after
+$t=\revCIorbitCertLastMax$ for $\rho^{22}$.  The PBME and PF-PBME trajectories are stretched in the same way, but
+their estimates do not differentiate the flow and remain bounded, so their
+statistical errors do not grow.
+}
+
+\DIFadd{Sampling is not }\DIFaddend the \DIFdelbegin \DIFdel{nonadiabatic dynamics that determine the error.  The rate also omits the part of the
+error generated
+within the physical sector, Eq.~\eqref{eq:inframe}.  Finally, it requires
+$\partial_P\rho_W$, which a trajectory calculation does not supply: estimated
+from a PBME ensemble by kernel density differentiation, }\DIFdelend \DIFaddbegin \DIFadd{only problem; the first-order expansion itself fails.
+This can be tested exactly in a reduced model that keeps only the double-well
+coordinate, in which the third-order Moyal term that separates classical from
+quantum dynamics plays the role of the excess coupling; it has the same
+structure, a third derivative in the momentum.  Evaluated by deterministic
+quadrature, without sampling, the first-order term accounts for
+$\revLeanRatioA$, $\revLeanRatioB$, $\revLeanRatioC$ and $\revLeanRatioD$ of the
+exact quantum correction at $t=330$, $440$, $550$ and $660$
+}[\DIFadd{Fig.~\ref{fig:horizon}(c)}]\DIFadd{: it is accurate to $t\approx440$, falls short at $550$
+and has the wrong sign at $660$.  The mean absolute value of the integrand grows
+at the rate $\revLeanRate$, again close to $2\lambda_b$, while the correction
+itself stays of order one, so that ever finer cancellation between
+trajectories is required.  The same onset, between $\lambda_bt=\revHorizonValid$
+and $\revHorizonFail$, is seen in the full model.  We therefore take a few
+instability times of }\DIFaddend the \DIFdelbegin \DIFdel{relative error of $\partial_P\rho_W$ decreases only slowly with the number of trajectories
+(Sec.  ~S8)}\DIFdelend \DIFaddbegin \DIFadd{barrier as the horizon of first-order CCT for motion
+over a barrier.  The growth rate explains the mechanism; the onset itself is
+an observation, not a prediction}\DIFaddend .
+
+
+
+\DIFdelbegin %DIFDELCMD < \begin{figure*}[t]
+%DIFDELCMD < \centering
+%DIFDELCMD < \includegraphics[width=\textwidth]{figures/paper_fig4_defect.pdf}
+%DIFDELCMD < %%%
+%DIFDELCMD < \caption{%
+{%DIFAUXCMD
+%DIFDELCMD < \label{fig:defect}%%%
+\DIFdelFL{(a) Fourth-order defect rate, Eq.~\eqref{eq:D4}.  (b),
+(c) Peak of $\mathcal D_4$ and $E_{\rm PBME}$ relative to their values at
+$P_0=40$, $C=0.015$, along the momentum series and along a series of
+diabatic couplings at $P_0=40$; the triangle is an upper bound on an
+unresolved $E_{\rm PBME}$.}}
+%DIFAUXCMD
+%DIFDELCMD < \end{figure*}
+%DIFDELCMD < 
+
+%DIFDELCMD < %%%
+%DIF <  =====================================================================
+\DIFdelend \section{Discussion}
+\label{sec:discussion}
+%DIF <  =====================================================================
+
+\DIFdelbegin \DIFdel{In the symmetrized Moyal expansion that produces Eq.~\eqref{eq:mqcle-excess}, the back-reaction force enters at leadingorder.  Because the force }\DIFdelend \DIFaddbegin \DIFadd{Why does the excess coupling cancel the raising part of the force so
+precisely?  Both terms come from the same expansion of the Moyal bracket in
+derivatives with respect to the bath.  The force term belongs to its leading,
+Poisson-bracket part: the bath momentum changes at a rate that }\DIFaddend depends
+quadratically on the mapping variables, \DIFdelbegin \DIFdel{it }\DIFdelend \DIFaddbegin \DIFadd{so the force }\DIFaddend multiplies the mapping
+density by a \DIFdelbegin \DIFdel{function that }\DIFdelend \DIFaddbegin \DIFadd{quadratic function and }\DIFaddend raises its Hermite order.  The excess
+coupling \DIFdelbegin \DIFdel{term }\DIFdelend is the next \DIFdelbegin \DIFdel{order of the same expansion, }\DIFdelend \DIFaddbegin \DIFadd{term of the expansion, with two derivatives in the mapping
+variables and one in the bath momentum, }\DIFaddend and in the Gaussian--Hermite basis it
+is \DIFdelbegin \DIFdel{exactly
+the raising operator that undoes this.  The exact }\DIFdelend \DIFaddbegin \DIFadd{a pure raising operator of the opposite sign.  The }\DIFaddend quantum--classical
+dynamics of the mapping oscillators therefore never \DIFdelbegin \DIFdel{generates }\DIFdelend \DIFaddbegin \DIFadd{builds }\DIFaddend structure of higher
+order than it starts with, whereas the Poisson bracket \DIFdelbegin \DIFdel{, the leading classical part
+of the expansion, lacks }\DIFdelend \DIFaddbegin \DIFadd{keeps the push without
+}\DIFaddend the counter-term.  The physical sector, whose invariance Kelly \emph{et al.}
+established,\cite{kelly2012} thus lies \DIFdelbegin \DIFdel{within }\DIFdelend \DIFaddbegin \DIFadd{inside }\DIFaddend a nested sequence of invariant
+spaces, one for every Hermite order, and the Poisson bracket approximation
+breaks every one of them.
+
+\DIFdelbegin \DIFdel{On the
+model studied, the Poisson bracket approximation introduces a larger
+error than the quantum--classical description does , in the populations and the coherences of every regime }\DIFdelend \DIFaddbegin \label{rev:Q1}\DIFadd{The closure also answers whether a trajectory method built on the
+Gaussian--Hermite representation, rather than on the subsystem basis, can
+improve the PBME.  It can, in two separate ways.  The first does not touch the
+dynamics.  Under the full mapping Liouville operator, all initial densities
+that agree in the physical sector give the same projected observables, and for
+a density confined to that sector it does not matter whether the observables
+are projected.  Under the Poisson bracket neither holds: density moves between
+the physical sector and the rest of mapping space, and the components outside
+the sector, which differ from one representation to another, reach the
+observables }\DIFaddend (Sec.~\DIFdelbegin \DIFdel{\ref{sec:errors})}\DIFdelend \DIFaddbegin \DIFadd{\ref{S-sec:S10-repr}).  The PBME error is therefore a
+property of the dynamics together with the way the trajectories are started
+and read}\DIFaddend , and the \DIFdelbegin \DIFdel{comparison in
+phase space refines this conclusion.  How well the QCLE represents momentum-resolved observables depends on the momentum change between the
+surfaces relative to the momentum
+width of the packet.  Where the
+change is below half of
+the width, the
+momentum distributionsof }\DIFdelend \DIFaddbegin \DIFadd{ring of fixed mapping actions with projected observables is a
+choice for which it is much smaller, on both models.  The second is the correction itself.  Along each
+trajectory the first-order response to the excess coupling supplies the
+change that the QCLE requires: for the dual avoided crossing it moves the
+estimate toward the QCLE whenever the required change is well above the
+tolerance, and on both models the applied correction follows the required one
+in sign and size until the expansion breaks down.  The ingredients have precedents: the expansion
+about an approximate propagator, the evaluation of a neglected derivative term
+as a response along classical trajectories,\cite{polkovnikov2010} and focused
+initial conditions.\cite{bonella2003}  What the closure contributes is the
+representation in which they work together.  The ring and the projected
+observables are exact for the QCLE, the selection of phase harmonics turns the
+mapping phase from a source of noise into a test of the dynamics, and the
+alternating harmonic gives a bound that needs no reference.  The correction
+fails where its own assumption fails: on the dual avoided crossing at the
+lowest incident momenta, where the excess coupling acts for so long that its
+second-order effects are no longer small, and on the conical-intersection model
+once the trajectories become unstable.
+}
+
+\label{rev:Q2}\DIFadd{Can the representation limit leakage from the physical sector
+without a grid in the bath phase space?  In part.  Leakage shows up in a
+trajectory estimate as higher harmonics of the mapping phase, which the
+quarter-turn orbits isolate, and their root-mean-square value bounds the error
+of the estimate from below using the trajectories alone.  This bound follows
+the same physics as the defect rate of the grid calculation: on the dual
+avoided crossing it grows while the packet crosses the coupling region and
+then stays at its accumulated level.  The correction lowers it except at the
+lowest momenta, and there the bound flags failures of the correction without a
+reference, although not all of them; on the conical-intersection model the
+correction lowers it at nearly every certified time and raises it at none.
+The bound is one-sided: it flags failures, but its silence does not certify
+accuracy.  Nor can the higher harmonics simply be discarded.  Projecting each
+estimate onto the lowest harmonics would remove the leakage from the
+individual estimates but leave their mean unchanged, because only the zeroth
+harmonic enters the mean.  Using the higher harmonics to reduce the error of
+the mean would require a second-order theory, which we have not attempted.
+}
+
+\label{rev:Q3}\DIFadd{Is the QCLE the right starting point for trajectory
+approximations, given that it does not preserve the positivity of marginal
+distributions?  Our results support a qualified yes.  The QCLE is the leading
+term of the expansion of the exact dynamics in the ratio of the subsystem and
+bath masses, and it is exact for a harmonic bath with linear coupling.  On both
+models its errors in the populations and coherences are smaller than those of
+the PBME, by a wide margin for the dual avoided crossing and at most times for
+}\DIFaddend the \DIFdelbegin \DIFdel{QCLE differ from the exact ones by at most
+$\psMomQcleHighMax$ (at $P_0=\psShiftHighList$).  At $P_0=30$ the distances
+are $\psMomQcleOnePThirty$ for state $1$ and $\psMomQcleTwoPThirty$ for
+state
+$2$, and at }\DIFdelend \DIFaddbegin \DIFadd{conical-intersection model.  Its marginals do become negative on both
+models, as for the models of Gu and Schofield,\cite{gu2026} so no ensemble of independent
+trajectories with positive weights can represent the QCLE density.  CCT does
+not need one: its corrections carry signs, and its projected observables are
+signed functions from the outset.  The price is that CCT inherits the errors of
+the QCLE.  On the conical-intersection model the QCLE departs from exact
+quantum dynamics well before the correction fails, so a better approximation to
+the QCLE would not by itself bring the calculation closer to the exact result.
+The term that the QCLE omits there, the third-order Moyal term of
+Sec.~\ref{sec:model-ci}, has the same structure as the excess coupling, a third
+derivative in the bath momentum, and its first-order effect can be computed
+along the same trajectories.  In the reduced model of Sec.~\ref{sec:horizon}
+this first-order quantum correction is accurate up to the same horizon as CCT;
+in the full model we have not tested it.
+}
+
+\DIFadd{Populations alone can hide errors of either approximation.  For the dual
+avoided crossing the QCLE reproduces the momentum distributions of the exact
+dynamics closely when the momentum change between the surfaces is small
+compared with the momentum width of the packet, but not when it is
+comparable.  At }\DIFaddend $P_0=20$ the \DIFaddbegin \DIFadd{QCLE }\DIFaddend momentum distribution of the transferred
+population \DIFdelbegin \DIFdel{is qualitatively wrong}\DIFdelend \DIFaddbegin \DIFadd{even changes sign}\DIFaddend , although the error in the population itself is
+\DIFdelbegin \DIFdel{$\eQclePTwenty$.  The Poisson bracket approximation }\DIFdelend \DIFaddbegin \DIFadd{small.  The PBME
+}\DIFaddend distorts the momentum distributions of both states in every regime, including
+those in which its population error is small \DIFdelbegin \DIFdel{.  Comparisons of mapping methods
+on populations alone can therefore conceal errors of either kind}\DIFdelend \DIFaddbegin \DIFadd{(Sec.~\ref{S-sec:S7-phase} and
+Fig.~\ref{S-fig:S-phasespace} of the supplementary material).  The negative
+marginals of the conical-intersection model make the same point for the
+QCLE: agreement of populations and coherences does not imply agreement of the
+underlying phase-space densities}\DIFaddend .
+
+For exact dynamics from physical initial data the \DIFdelbegin \DIFdel{coefficient }\DIFdelend \DIFaddbegin \DIFadd{Hermite-coefficient }\DIFaddend equations
+contain nothing that the subsystem QCLE does not, and they cost more\DIFdelbegin \DIFdel{; their
+}\DIFdelend \DIFaddbegin \DIFadd{.  Their }\DIFaddend use
+is for dynamics or data that leave the physical sector.  The PBME is one
+example\DIFdelbegin \DIFdel{, and }\DIFdelend \DIFaddbegin \DIFadd{: }\DIFaddend Eq.~\eqref{eq:PBcoeff} writes it as an explicit Hermite hierarchy,
+which makes it possible to settle a question that the present calculations
+leave open\DIFdelbegin \DIFdel{: truncating }\DIFdelend \DIFaddbegin \DIFadd{.  Truncating }\DIFaddend Eq.~\eqref{eq:PBcoeff} at second order \DIFdelbegin \DIFdel{retains }\DIFdelend \DIFaddbegin \DIFadd{keeps }\DIFaddend exactly the
+part of the PBME error generated within the physical sector,
+Eq.~\eqref{eq:inframe}, and removes the leak into higher orders, so \DIFdelbegin \DIFdel{that }\DIFdelend comparing
+the truncated hierarchy with the full PBME would \DIFdelbegin \DIFdel{apportion }\DIFdelend \DIFaddbegin \DIFadd{divide }\DIFaddend the error of
+Table~\ref{tab:results} between the two mechanisms.  \DIFdelbegin \DIFdel{Initial distributions used by trajectory methods that }\DIFdelend \DIFaddbegin \DIFadd{The rings of
+Sec.~\ref{sec:cct-pf}, which }\DIFaddend do not lie in the physical sector, and
+approximations to $i\cL_m$ other than $i\cL_m^{\PB}$ \DIFdelbegin \DIFdel{,
+can be treated }\DIFdelend \DIFaddbegin \DIFadd{can be analysed }\DIFaddend in the
+same way, since $i\cL_m$ evolves any density in $\cV_K$ within $\cV_K$.
+
+The Hermite structure also limits what a change of mapping coordinates can \DIFdelbegin \DIFdel{achieve.
+The grading }\DIFdelend \DIFaddbegin \DIFadd{do.
+The decomposition into Hermite orders }\DIFaddend is defined by the isotropic Gaussian,
+and the linear maps of \DIFdelbegin \DIFdel{the }\DIFdelend mapping space that preserve \DIFdelbegin \DIFdel{it }\DIFdelend \DIFaddbegin \DIFadd{both this Gaussian }\DIFaddend and the
+Poisson bracket are the unitary changes of the subsystem basis\DIFdelbegin \DIFdel{; }\DIFdelend \DIFaddbegin \DIFadd{.  Both }\DIFaddend $i\cL_m$
+and $i\cL_m^{\PB}$ transform covariantly under them, so no such \DIFdelbegin \DIFdel{choice }\DIFdelend \DIFaddbegin \DIFadd{change }\DIFaddend removes
+the defect, and nonlinear maps do not preserve the \DIFdelbegin \DIFdel{grading }\DIFdelend \DIFaddbegin \DIFadd{decomposition }\DIFaddend at all
+(Sec.~\DIFdelbegin \DIFdel{S9}\DIFdelend \DIFaddbegin \DIFadd{\ref{S-sec:S9}}\DIFaddend ).  Within \DIFdelbegin \DIFdel{the linearized mapping family }\DIFdelend \DIFaddbegin \DIFadd{linearized mapping methods }\DIFaddend the defect is \DIFdelbegin \DIFdel{therefore }\DIFdelend a
+property of the dynamics, not of the coordinates in which it is written.
+
+\DIFaddbegin \label{rev:limits}\DIFaddend The calculations concern \DIFdelbegin \DIFdel{one model with one bath coordinate and two states}\DIFdelend \DIFaddbegin \DIFadd{two models with two electronic
+states and at most two nuclear coordinates}\DIFaddend , and the relative size of the
+quantum--classical and Poisson bracket errors, \DIFdelbegin \DIFdel{and the failure of the fourth-order rate as an indicator, }\DIFdelend \DIFaddbegin \DIFadd{the accuracy of the corrected
+trajectories and the weak link between the defect rate and the PBME error }\DIFaddend are
+established for \DIFdelbegin \DIFdel{that model }\DIFdelend \DIFaddbegin \DIFadd{these models }\DIFaddend only.  The closure itself holds for any number of
+states and bath coordinates.  \DIFdelbegin \DIFdel{The number of coefficient fields at second order grows as
+$1+N(2N+1)$, against $N^2$ for the subsystem QCLE, and }\DIFdelend \DIFaddbegin \DIFadd{CCT is a first-order method.  Its accuracy
+decreases with the time the excess coupling has to act, and where the
+classical motion is unstable, as at a barrier top, its corrections become
+heavy-tailed and the expansion fails after a few instability times.  The
+trajectories themselves give warning: on }\DIFaddend the \DIFdelbegin \DIFdel{bath is discretized on a grid, so the coefficient equations}\DIFdelend \DIFaddbegin \DIFadd{conical-intersection model the
+orbit estimates could no longer be certified shortly before the correction
+failed.  For motion over a barrier we therefore recommend trusting the
+first-order correction for a few instability times of the barrier and
+monitoring both the certification of the estimates and the closure bound.
+The corrected trajectories cost more than PBME trajectories, because each
+needs derivatives of the flow up to third order, but they need no grid.  The
+Hermite-coefficient equations, by contrast, }\DIFaddend are a tool for analysis and for
+low-dimensional benchmarks, not for many-mode baths\DIFaddbegin \DIFadd{: at second order they carry
+$1+N(2N+1)$ coefficient fields, against $N^2$ for the subsystem QCLE, and the
+bath is discretized on a grid}\DIFaddend .
+
+
+
+%DIF <  =====================================================================
+\section{Conclusion}
+%DIF <  =====================================================================
+\DIFaddbegin \label{sec:conclusion}
+\DIFaddend 
+
+In a basis of Gaussian-weighted Hermite functions of the mapping variables,
+the excess coupling term of the mapping quantum--classical Liouville equation
+\DIFdelbegin \DIFdel{is a pure raising operator that cancels the raising }\DIFdelend \DIFaddbegin \DIFadd{cancels the }\DIFaddend part of the back-reaction force \DIFaddbegin \DIFadd{that raises the Hermite order}\DIFaddend .  The
+full mapping \DIFdelbegin \DIFdel{Liouville operator therefore preserves every finite
+Hermite space,
+and the mapping dynamics }\DIFdelend \DIFaddbegin \DIFadd{dynamics therefore never raises the order: it }\DIFaddend closes on a finite,
+sparse set of \DIFdelbegin \DIFdel{coefficient
+equationsthat reduces }\DIFdelend \DIFaddbegin \DIFadd{Hermite-coefficient equations, which reduce }\DIFaddend to the subsystem
+QCLE \DIFdelbegin \DIFdel{on }\DIFdelend \DIFaddbegin \DIFadd{in }\DIFaddend the physical sector.  The Poisson bracket approximation \DIFdelbegin \DIFdel{retains }\DIFdelend \DIFaddbegin \DIFadd{keeps }\DIFaddend the
+raising part of the force\DIFdelbegin \DIFdel{: it }\DIFdelend \DIFaddbegin \DIFadd{.  It }\DIFaddend alters the back reaction within the physical
+sector and lifts the density out of it\DIFdelbegin \DIFdel{,
+into fourth order and beyond, with a fourth-order defect that has a closed
+form.  }\DIFdelend \DIFaddbegin \DIFadd{.
+}\DIFaddend 
+
+\DIFaddbegin \DIFadd{The closure tells how trajectories should be started, read and corrected.
+Started on a ring of fixed mapping actions and read with projected
+observables, PBME trajectories represent the initial QCLE state exactly, and
+on both models this alone removes much of the PBME error.  Adding the
+first-order response to the excess coupling along each trajectory removes most
+of the rest, and the phase of the mapping oscillators yields a bound on the
+remaining leakage that needs no reference calculation.  }\DIFaddend For Tully's dual
+avoided crossing, \DIFdelbegin \DIFdel{direct propagation of the coefficient
+equations confirms the closure and agrees with a converged independent solver
+of the subsystem QCLE
+in the populations, }\DIFdelend \DIFaddbegin \DIFadd{where the QCLE is close to exact quantum dynamics and the
+error of the PBME dominates, the corrected trajectories agree with }\DIFaddend the \DIFdelbegin \DIFdel{coherences and the phase-space
+densities, to the accuracy of the solvers; a second-order splitting at
+a customary step, by
+contrast, can have an error comparable to the physical effect it is meant to
+resolve.  Against full quantum
+dynamics , }\DIFdelend \DIFaddbegin \DIFadd{QCLE
+except at the lowest incident momenta, where the excess coupling acts longest.
+}
+
+\DIFadd{For a conical intersection at the top of a double-well barrier the corrected
+trajectories follow the QCLE where the PBME does not, until unstable motion at
+the barrier top, rather than the intersection, makes the first-order
+correction fail.  On this model the QCLE itself departs from exact quantum
+dynamics and loses positivity of its nuclear marginals, so the accuracy of any
+correction of the PBME is bounded by that of the QCLE; the quantum term that
+the QCLE omits has the same structure as the excess coupling and can be
+treated in }\DIFaddend the \DIFdelbegin \DIFdel{error introduced by the Poisson
+bracket approximation exceeds that of the quantum--classical description in
+every regime, by factors between $\ratioMin$ and $\ratioMax$ in the final
+populations and between $\cohRatioMin$ and $\cohRatioMax$ in the largest
+deviations of the coherences, and the size of the fourth-order defect does not
+track it.  Resolved in phase space, the Poisson bracket approximation also distorts the momentum distributions of both
+states, broadening them or displacing them against each other, more than the quantum--classical description does in every regime compared; at low incident
+momentum neither reproduces the momentum distribution of the
+transferred
+population}\DIFdelend \DIFaddbegin \DIFadd{same way.  Within these limits, a first-order correction with a
+finite horizon for unstable motion, the closure turns an exact property of the
+mapping QCLE into a trajectory method that needs no grid}\DIFaddend .
+
+
+
+% =====================================================================
+\section*{Supplementary material}
+% =====================================================================
+
+See the supplementary material for the normalization of the physical mapping
+density; the derivation of Eq.~\eqref{eq:mqcle-excess} from the Moyal product; the
+Hermite algebra behind Eqs.~\eqref{eq:raise}--\eqref{eq:RG}; the
+Poisson bracket approximation in both trace conventions; the computer-algebra
+verification; the numerical methods, their \DIFdelbegin \DIFdel{convergence }\DIFdelend \DIFaddbegin \DIFadd{parameters and convergence, the
+four-field cross-check and its limits, the time step of the PBME at every
+momentum }\DIFaddend and the statistics of the PBME estimators; the closure tests and the
+phase-space densities \DIFdelbegin \DIFdel{;
+the estimation of the defect rate }\DIFdelend \DIFaddbegin \DIFadd{and momentum distributions of the dual avoided crossing;
+the fourth-order defect rate, its relation to the PBME error and its
+estimation }\DIFaddend from trajectories; \DIFdelbegin \DIFdel{and }\DIFdelend changes of mapping coordinates\DIFaddbegin \DIFadd{; the derivation of
+closure-corrected trajectories, of the projected-focused representation and of
+the closure bound, the reason why the PBME depends on how its trajectories are
+started and read, a step-by-step description of PF-PBME and PF-CCT with
+practical guidance, and the rules by which the estimates are assessed; the
+coherences and further results of the corrected trajectories for the dual
+avoided crossing; and the design, the reference solutions, the trajectory
+calculations and the costs for the conical-intersection model}\DIFaddend .
+
+\begin{acknowledgments}
+We thank the late Jeremy Schofield for his guidance throughout this work, and
+Raymond Kapral for discussions of the quantum--classical Liouville equation
+and its mapping representation.  The authors received no specific funding for
+this work.
+\end{acknowledgments}
+
+\section*{Author declarations}
+\subsection*{Conflict of interest}
+The authors have no conflicts to disclose.
+
+\subsection*{Author contributions}
+
+\textbf{Sahand Nikzat:} Conceptualization (lead); data curation (lead);
+formal analysis (lead); investigation (lead); methodology (lead); software
+(lead); validation (lead); visualization (lead); writing -- original draft
+(lead); writing -- review and editing (lead).
+
+\begin{samepage}
+\noindent\textbf{Ali Nassimi:}
+Formal analysis (supporting); validation (supporting); writing -- review and
+editing (supporting).
+\end{samepage}
+
+\begin{samepage}
+\noindent\textbf{Rony Modak Parai:}
+Formal analysis (supporting); validation (supporting); writing -- review and
+editing (supporting).
+\end{samepage}
+
+\section*{Data availability}
+
+The data that support the findings of this study are openly available in
+GitHub at \url{https://github.com/sahandgit/mqcle-hermite-closure}.  The
+repository contains the source code, the configuration files and the
+computer-algebra scripts that reproduce every symbolic and numerical
+statement reported here, together with the processed output of every
+calculation.  Field archives larger than the repository's file-size limit
+are available from the corresponding author upon reasonable request.
+
+\bibliography{references}
+
+\end{document}

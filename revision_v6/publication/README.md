@@ -3,9 +3,11 @@
 Publication snapshot prepared 2 December 2026 for the revised manuscript
 "Exact Gaussian-Hermite closure of the mapping quantum-classical Liouville
 equation". The numerical sources and saved scientific evidence retain their
-original paths and bytes. Manuscript prose, response letters, submission
-documents, environments, duplicate ZIP archives, and temporary build files
-are outside this code/data publication.
+original paths and bytes. The complete latest revised manuscript workspace
+and final journal submission bundle are included under `04_MANUSCRIPT`.
+See [manuscript versions, dependencies and build commands](MANUSCRIPT.md).
+Installed environments, numerical ZIP duplicates and temporary validation
+outputs remain outside the publication.
 
 ## Get the code and full datasets
 
@@ -69,6 +71,9 @@ Use `--out /path/to/new-directory` to choose a fresh replay output directory.
 | `revision_v6/13_PIPELINE_RESULTS` | Unpacked production units, result tables, metadata and retained scientific classifications |
 | `revision_v6/27_TULLY_DAC_ALL_METHODS` | Extracted six-momentum series for every compared method, with checksums |
 | `revision_v6/04_MANUSCRIPT/revised/scripts` | Numerical-value and figure-generation scripts from the revised workspace |
+| `revision_v6/04_MANUSCRIPT/revised` | Complete latest authoring workspace, including all sources, PDFs, figures, tables, bibliography, response letter, alt text and historical build records |
+| `revision_v6/04_MANUSCRIPT/submission_R1_FINAL_20261202` | Final journal upload PDFs, alt-text DOCX, title/abstract and self-contained LaTeX source ZIP with checksums |
+| `revision_v6/04_MANUSCRIPT/submitted_src` | Four recovered original-source dependencies used to regenerate the marked revision |
 | `revision_v6/publication/inputs/paper_values.tex` | Generated baseline numerical macros required by the revised value checks; no manuscript prose |
 | `revision_v6/publication/MANIFEST.json` | SHA-256 index for this publication, including dependencies and data |
 

@@ -1,0 +1,201 @@
+%aipnum4-2.bst 2019-01-14 (MD) hand-edited version of apsrev4-1.bst
+%Control: key (0)
+%Control: author (8) initials jnrlst
+%Control: editor formatted (1) identically to author
+%Control: production of article title (0) allowed
+%Control: page (1) range
+%Control: year (1) truncated
+%Control: production of eprint (0) enabled
+\begin{thebibliography}{15}%
+\makeatletter
+\providecommand \@ifxundefined [1]{%
+ \@ifx{#1\undefined}
+}%
+\providecommand \@ifnum [1]{%
+ \ifnum #1\expandafter \@firstoftwo
+ \else \expandafter \@secondoftwo
+ \fi
+}%
+\providecommand \@ifx [1]{%
+ \ifx #1\expandafter \@firstoftwo
+ \else \expandafter \@secondoftwo
+ \fi
+}%
+\providecommand \natexlab [1]{#1}%
+\providecommand \enquote  [1]{``#1''}%
+\providecommand \bibnamefont  [1]{#1}%
+\providecommand \bibfnamefont [1]{#1}%
+\providecommand \citenamefont [1]{#1}%
+\providecommand \href@noop [0]{\@secondoftwo}%
+\providecommand \href [0]{\begingroup \@sanitize@url \@href}%
+\providecommand \@href[1]{\@@startlink{#1}\@@href}%
+\providecommand \@@href[1]{\endgroup#1\@@endlink}%
+\providecommand \@sanitize@url [0]{\catcode `\\12\catcode `\$12\catcode
+  `\&12\catcode `\#12\catcode `\^12\catcode `\_12\catcode `\%12\relax}%
+\providecommand \@@startlink[1]{}%
+\providecommand \@@endlink[0]{}%
+\providecommand \url  [0]{\begingroup\@sanitize@url \@url }%
+\providecommand \@url [1]{\endgroup\@href {#1}{\urlprefix }}%
+\providecommand \urlprefix  [0]{URL }%
+\providecommand \Eprint [0]{\href }%
+\providecommand \doibase [0]{https://doi.org/}%
+\providecommand \selectlanguage [0]{\@gobble}%
+\providecommand \bibinfo  [0]{\@secondoftwo}%
+\providecommand \bibfield  [0]{\@secondoftwo}%
+\providecommand \translation [1]{[#1]}%
+\providecommand \BibitemOpen [0]{}%
+\providecommand \bibitemStop [0]{}%
+\providecommand \bibitemNoStop [0]{.\EOS\space}%
+\providecommand \EOS [0]{\spacefactor3000\relax}%
+\providecommand \BibitemShut  [1]{\csname bibitem#1\endcsname}%
+\let\auto@bib@innerbib\@empty
+%</preamble>
+\bibitem [{\citenamefont {Kim}, \citenamefont {Nassimi},\ and\ \citenamefont
+  {Kapral}(2008)}]{kim2008}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {H.}~\bibnamefont
+  {Kim}}, \bibinfo {author} {\bibfnamefont {A.}~\bibnamefont {Nassimi}},\ and\
+  \bibinfo {author} {\bibfnamefont {R.}~\bibnamefont {Kapral}},\ }\bibfield
+  {title} {\enquote {\bibinfo {title} {Quantum-classical {L}iouville dynamics
+  in the mapping basis},}\ }\href {https://doi.org/10.1063/1.2971041}
+  {\bibfield  {journal} {\bibinfo  {journal} {J. Chem. Phys.}\ }\textbf
+  {\bibinfo {volume} {129}},\ \bibinfo {pages} {084102} (\bibinfo {year}
+  {2008})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Kapral}\ and\ \citenamefont
+  {Ciccotti}(1999)}]{kapral1999}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {R.}~\bibnamefont
+  {Kapral}}\ and\ \bibinfo {author} {\bibfnamefont {G.}~\bibnamefont
+  {Ciccotti}},\ }\bibfield  {title} {\enquote {\bibinfo {title} {Mixed
+  quantum-classical dynamics},}\ }\href {https://doi.org/10.1063/1.478811}
+  {\bibfield  {journal} {\bibinfo  {journal} {J. Chem. Phys.}\ }\textbf
+  {\bibinfo {volume} {110}},\ \bibinfo {pages} {8919--8929} (\bibinfo {year}
+  {1999})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Kelly}\ \emph {et~al.}(2012)\citenamefont {Kelly},
+  \citenamefont {van Zon}, \citenamefont {Schofield},\ and\ \citenamefont
+  {Kapral}}]{kelly2012}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.}~\bibnamefont
+  {Kelly}}, \bibinfo {author} {\bibfnamefont {R.}~\bibnamefont {van Zon}},
+  \bibinfo {author} {\bibfnamefont {J.}~\bibnamefont {Schofield}},\ and\
+  \bibinfo {author} {\bibfnamefont {R.}~\bibnamefont {Kapral}},\ }\bibfield
+  {title} {\enquote {\bibinfo {title} {Mapping quantum-classical {L}iouville
+  equation: Projectors and trajectories},}\ }\href
+  {https://doi.org/10.1063/1.3685420} {\bibfield  {journal} {\bibinfo
+  {journal} {J. Chem. Phys.}\ }\textbf {\bibinfo {volume} {136}},\ \bibinfo
+  {pages} {084101} (\bibinfo {year} {2012})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Saad}(1992)}]{saad1992}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {Y.}~\bibnamefont
+  {Saad}},\ }\bibfield  {title} {\enquote {\bibinfo {title} {Analysis of some
+  {K}rylov subspace approximations to the matrix exponential operator},}\
+  }\href {https://doi.org/10.1137/0729014} {\bibfield  {journal} {\bibinfo
+  {journal} {SIAM J. Numer. Anal.}\ }\textbf {\bibinfo {volume} {29}},\
+  \bibinfo {pages} {209--228} (\bibinfo {year} {1992})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Hochbruck}\ and\ \citenamefont
+  {Lubich}(1997)}]{hochbruck1997}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {M.}~\bibnamefont
+  {Hochbruck}}\ and\ \bibinfo {author} {\bibfnamefont {C.}~\bibnamefont
+  {Lubich}},\ }\bibfield  {title} {\enquote {\bibinfo {title} {On {K}rylov
+  subspace approximations to the matrix exponential operator},}\ }\href
+  {https://doi.org/10.1137/S0036142995280572} {\bibfield  {journal} {\bibinfo
+  {journal} {SIAM J. Numer. Anal.}\ }\textbf {\bibinfo {volume} {34}},\
+  \bibinfo {pages} {1911--1925} (\bibinfo {year} {1997})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Botchev}, \citenamefont {Grimm},\ and\ \citenamefont
+  {Hochbruck}(2013)}]{botchev2013}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {M.~A.}\ \bibnamefont
+  {Botchev}}, \bibinfo {author} {\bibfnamefont {V.}~\bibnamefont {Grimm}},\
+  and\ \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {Hochbruck}},\
+  }\bibfield  {title} {\enquote {\bibinfo {title} {Residual, restarting, and
+  {R}ichardson iteration for the matrix exponential},}\ }\href
+  {https://doi.org/10.1137/110820191} {\bibfield  {journal} {\bibinfo
+  {journal} {SIAM J. Sci. Comput.}\ }\textbf {\bibinfo {volume} {35}},\
+  \bibinfo {pages} {A1376--A1397} (\bibinfo {year} {2013})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Feit}, \citenamefont {Fleck},\ and\ \citenamefont
+  {Steiger}(1982)}]{feit1982}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {M.~D.}\ \bibnamefont
+  {Feit}}, \bibinfo {author} {\bibfnamefont {J.~A.}\ \bibnamefont {Fleck},
+  \bibfnamefont {Jr.}},\ and\ \bibinfo {author} {\bibfnamefont
+  {A.}~\bibnamefont {Steiger}},\ }\bibfield  {title} {\enquote {\bibinfo
+  {title} {Solution of the {S}chr{\"o}dinger equation by a spectral method},}\
+  }\href {https://doi.org/10.1016/0021-9991(82)90091-2} {\bibfield  {journal}
+  {\bibinfo  {journal} {J. Comput. Phys.}\ }\textbf {\bibinfo {volume} {47}},\
+  \bibinfo {pages} {412--433} (\bibinfo {year} {1982})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Kosloff}\ and\ \citenamefont
+  {Kosloff}(1983)}]{kosloff1983}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {D.}~\bibnamefont
+  {Kosloff}}\ and\ \bibinfo {author} {\bibfnamefont {R.}~\bibnamefont
+  {Kosloff}},\ }\bibfield  {title} {\enquote {\bibinfo {title} {A {F}ourier
+  method solution for the time dependent {S}chr{\"o}dinger equation as a tool
+  in molecular dynamics},}\ }\href
+  {https://doi.org/10.1016/0021-9991(83)90015-3} {\bibfield  {journal}
+  {\bibinfo  {journal} {J. Comput. Phys.}\ }\textbf {\bibinfo {volume} {52}},\
+  \bibinfo {pages} {35--53} (\bibinfo {year} {1983})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Bonella}\ and\ \citenamefont
+  {Coker}(2003)}]{bonella2003}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {S.}~\bibnamefont
+  {Bonella}}\ and\ \bibinfo {author} {\bibfnamefont {D.~F.}\ \bibnamefont
+  {Coker}},\ }\bibfield  {title} {\enquote {\bibinfo {title} {Semiclassical
+  implementation of the mapping {H}amiltonian approach for nonadiabatic
+  dynamics using focused initial distribution sampling},}\ }\href
+  {https://doi.org/10.1063/1.1542883} {\bibfield  {journal} {\bibinfo
+  {journal} {J. Chem. Phys.}\ }\textbf {\bibinfo {volume} {118}},\ \bibinfo
+  {pages} {4370--4385} (\bibinfo {year} {2003})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Gu}\ and\ \citenamefont {Schofield}(2026)}]{gu2026}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {K.}~\bibnamefont
+  {Gu}}\ and\ \bibinfo {author} {\bibfnamefont {J.}~\bibnamefont {Schofield}},\
+  }\bibfield  {title} {\enquote {\bibinfo {title} {Negative marginal densities
+  in mixed quantum--classical {L}iouville dynamics},}\ }\href@noop {}
+  {\bibfield  {journal} {\bibinfo  {journal} {J. Chem. Phys.}\ }\textbf
+  {\bibinfo {volume} {164}},\ \bibinfo {pages} {074108} (\bibinfo {year}
+  {2026})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Silverman}(1986)}]{silverman1986}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {B.~W.}\ \bibnamefont
+  {Silverman}},\ }\href
+  {https://www.routledge.com/Density-Estimation-for-Statistics-and-Data-Analysis/Silverman/p/book/9780412246203}
+  {\emph {\bibinfo {title} {Density Estimation for Statistics and Data
+  Analysis}}}\ (\bibinfo  {publisher} {Chapman and Hall},\ \bibinfo {address}
+  {London},\ \bibinfo {year} {1986})\ \bibinfo {note} {sec.~3.4.2, Eqs.~(3.28)
+  and (3.30), pp.~45--47}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Chac{\'o}n}, \citenamefont {Duong},\ and\
+  \citenamefont {Wand}(2011)}]{chacon2011}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.~E.}\ \bibnamefont
+  {Chac{\'o}n}}, \bibinfo {author} {\bibfnamefont {T.}~\bibnamefont {Duong}},\
+  and\ \bibinfo {author} {\bibfnamefont {M.~P.}\ \bibnamefont {Wand}},\
+  }\bibfield  {title} {\enquote {\bibinfo {title} {Asymptotics for general
+  multivariate kernel density derivative estimators},}\ }\href
+  {https://doi.org/10.5705/ss.2011.036a} {\bibfield  {journal} {\bibinfo
+  {journal} {Statist. Sinica}\ }\textbf {\bibinfo {volume} {21}},\ \bibinfo
+  {pages} {807--840} (\bibinfo {year} {2011})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Hill}(1975)}]{hill1975}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {B.~M.}\ \bibnamefont
+  {Hill}},\ }\bibfield  {title} {\enquote {\bibinfo {title} {A simple general
+  approach to inference about the tail of a distribution},}\ }\href
+  {https://doi.org/10.1214/aos/1176343247} {\bibfield  {journal} {\bibinfo
+  {journal} {Ann. Stat.}\ }\textbf {\bibinfo {volume} {3}},\ \bibinfo {pages}
+  {1163--1174} (\bibinfo {year} {1975})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Kish}(1965)}]{kish1965}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {L.}~\bibnamefont
+  {Kish}},\ }\href@noop {} {\emph {\bibinfo {title} {Survey Sampling}}}\
+  (\bibinfo  {publisher} {Wiley},\ \bibinfo {address} {New York},\ \bibinfo
+  {year} {1965})\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Zener}(1932)}]{zener1932}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {C.}~\bibnamefont
+  {Zener}},\ }\bibfield  {title} {\enquote {\bibinfo {title} {Non-adiabatic
+  crossing of energy levels},}\ }\href {https://doi.org/10.1098/rspa.1932.0165}
+  {\bibfield  {journal} {\bibinfo  {journal} {Proc. R. Soc. Lond. A}\ }\textbf
+  {\bibinfo {volume} {137}},\ \bibinfo {pages} {696--702} (\bibinfo {year}
+  {1932})}\BibitemShut {NoStop}%
+\end{thebibliography}%

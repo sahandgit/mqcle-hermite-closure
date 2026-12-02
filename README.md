@@ -9,6 +9,12 @@ benchmarks, full saved production data, and revised figure/value reproduction
 commands are documented in [the revised code/data release](revision_v6/publication/README.md).
 Run `git lfs pull` after cloning to retrieve the large scientific datasets.
 
+The latest revised manuscript, supplement, marked copy, response letter,
+alt text, complete authoring sources and journal submission bundle are in
+[`revision_v6/04_MANUSCRIPT`](revision_v6/04_MANUSCRIPT).
+See [manuscript build instructions](revision_v6/publication/MANUSCRIPT.md)
+for the selected version, dependencies and a build command for Windows CMD.
+
 In the Meyer–Miller–Stock–Thoss mapping representation, the Liouville operator
 of the quantum–classical Liouville equation (QCLE) contains an excess coupling
 term besides the Poisson bracket; discarding it gives the Poisson bracket
@@ -103,7 +109,8 @@ The production runs take days on one workstation; Table I of the article lists
 the wall times of the coefficient propagation.  Stages that the runner does not
 start record the command that produced them, and `results/PROVENANCE.md` lists
 the command of every archived output.  The Postprocess and Audit phases build
-and check the manuscript, whose sources are not part of this repository.
+and check the original manuscript. The latest revised sources and final
+submission documents are included under `revision_v6/04_MANUSCRIPT`.
 
 ## Large field archives through Git LFS
 

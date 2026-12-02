@@ -1,0 +1,156 @@
+\section{Discussion}
+\label{sec:discussion}
+% =====================================================================
+
+In the symmetrized Moyal expansion that produces Eq.~\eqref{eq:mqcle-excess}, the
+back-reaction force enters at leading order.  Because the force depends
+quadratically on the mapping variables, it multiplies the mapping density by a
+function that raises its Hermite order.  The excess coupling term is the next
+order of the same expansion, and in the Gaussian--Hermite basis it is exactly
+the raising operator that undoes this.  The exact quantum--classical dynamics
+of the mapping oscillators therefore never generates structure of higher order
+than it starts with, whereas the Poisson bracket, the leading classical part
+of the expansion, lacks the counter-term.  The physical sector, whose
+invariance Kelly \emph{et al.} established,\cite{kelly2012} thus lies within a
+nested sequence of invariant spaces, one for every Hermite order, and the
+Poisson bracket approximation breaks every one of them.
+
+The closure also answers whether a trajectory method built on the
+Gaussian--Hermite representation, rather than on the subsystem basis, can
+improve the PBME.  Closure-corrected trajectories are such a method.  Their
+ingredients have precedents: the expansion about an approximate propagator,
+the evaluation of a neglected derivative term as a response along classical
+trajectories,\cite{polkovnikov2010} and focused initial
+conditions.\cite{bonella2003}  What the closure contributes is the
+representation in which these ingredients work together.  The projected
+observables on the PF ring are exact for the QCLE; harmonic selection turns
+the mapping phase from a source of noise into a test of the dynamics; and the
+alternating harmonic provides a bound that needs no reference.  On the dual
+avoided crossing the corrected trajectories are accurate at every registered
+time for the three highest incident momenta and remove most of the PBME error
+at the others.  On the conical-intersection model they reproduce the QCLE for
+as long as the trajectories remain stable enough for a first-order
+correction.
+
+Can the representation limit leakage from the physical sector without a grid
+in the bath phase space?  In part.  The leakage of a trajectory estimate
+appears as higher harmonics of the mapping phase, which the quarter-turn
+orbits isolate; their root-mean-square value bounds the trajectory error from
+below and requires only the trajectories themselves.  CCT reduces this
+leakage at most of the times at which it is certified, on both models, but it
+does not remove it, and the leakage rises again where the first-order
+correction fails.  As a diagnostic the bound is one-sided: it flags failures,
+but its silence does not certify accuracy.  Projecting the trajectory
+estimates onto the lowest harmonics would remove the leakage from each of them
+but would leave their mean unchanged, because only the zeroth harmonic enters
+the mean.  Using the higher harmonics to reduce the error of the mean would
+require a second-order theory, which we have not attempted.
+
+Is the QCLE the right starting point for trajectory approximations, given that
+it does not preserve the positivity of marginal distributions?  Our results
+support a qualified yes.  The QCLE is the leading term of the expansion of the
+exact dynamics in the ratio of subsystem and bath masses and is exact for a
+harmonic bath with linear coupling.  On both models its errors in the
+populations and coherences are smaller than those of the PBME, by a wide
+margin for the dual avoided crossing and at most times for the
+conical-intersection model.  Its marginals do become negative, here as for the
+models of Gu and Schofield,\cite{gu2026} so no ensemble of independent
+trajectories with positive weights can represent the QCLE density.  CCT does
+not require one: its corrections carry signs, and its projected observables
+are signed functions from the outset.  The price is that CCT inherits the
+errors of the QCLE.  For the conical-intersection model the QCLE departs from
+exact quantum dynamics at times at which CCT still reproduces the QCLE, so a
+better approximation to the QCLE would not by itself bring the calculation
+closer to the exact result.  The term that the QCLE omits for this model, the
+third-order Moyal term of Sec.~\ref{sec:model-ci}, has the same structure as the
+excess coupling, a third derivative in the bath momentum, and could be added
+to the correction of Eq.~\eqref{eq:cct} in the same way; we have not tested
+this.
+
+For the dual avoided crossing, the comparison in phase space refines the
+ranking of the two approximations.  How well the QCLE represents
+momentum-resolved observables depends on the momentum change between the
+surfaces relative to the momentum width of the packet.  Where the change is
+below half of the width, the momentum distributions of the QCLE differ from
+the exact ones by at most $\psMomQcleHighMax$ (at $P_0=\psShiftHighList$).  At
+$P_0=30$ the distances are $\psMomQcleOnePThirty$ for state $1$ and
+$\psMomQcleTwoPThirty$ for state $2$, and at $P_0=20$ the momentum distribution
+of the transferred population is qualitatively wrong, although the error in
+the population itself is $\eQclePTwenty$.  The Poisson bracket approximation
+distorts the momentum distributions of both states in every regime, including
+those in which its population error is small.  Comparisons of mapping methods
+on populations alone can therefore conceal errors of either kind.
+
+For exact dynamics from physical initial data the Hermite-coefficient equations
+contain nothing that the subsystem QCLE does not, and they cost more; their
+use is for dynamics or data that leave the physical sector.  The PBME is one
+example, and Eq.~\eqref{eq:PBcoeff} writes it as an explicit Hermite
+hierarchy, which makes it possible to settle a question that the present
+calculations leave open: truncating Eq.~\eqref{eq:PBcoeff} at second order
+retains exactly the part of the PBME error generated within the physical
+sector, Eq.~\eqref{eq:inframe}, and removes the leak into higher orders, so
+that comparing the truncated hierarchy with the full PBME would apportion the
+error of Table~\ref{tab:results} between the two mechanisms.  Initial
+distributions that do not lie in the physical sector, such as the focused
+rings of Sec.~\ref{sec:cct-pf}, and approximations to $i\cL_m$ other than
+$i\cL_m^{\PB}$, can be treated in the same way, since $i\cL_m$ evolves any
+density in $\cV_K$ within $\cV_K$.
+
+The Hermite structure also limits what a change of mapping coordinates can
+achieve.  The Hermite-order decomposition is defined by the isotropic
+Gaussian, and the linear maps of the mapping space that preserve it and the
+Poisson bracket are the unitary changes of the subsystem basis; $i\cL_m$ and
+$i\cL_m^{\PB}$ transform covariantly under them, so no such choice removes the
+defect, and nonlinear maps do not preserve the decomposition at all
+(Sec.~S9).  Within the linearized mapping family the defect is therefore a
+property of the dynamics, not of the coordinates in which it is written.
+
+The calculations concern two models with two electronic states and at most
+two nuclear coordinates, and the relative size of the quantum--classical and
+Poisson bracket errors, the accuracy of CCT, and the failure of the
+fourth-order rate as an indicator are established for these models only.  The
+closure itself holds for any number of states and bath coordinates.  CCT is a
+first-order method.  Its accuracy decreases with the duration of the
+nonadiabatic dynamics, and where the classical motion is unstable, as at a
+barrier top, its corrections become heavy-tailed and the expansion fails
+after a few instability times.  Its trajectories are more expensive than
+those of the PBME, because each requires derivatives of the flow up to third
+order, but they need no grid.  The Hermite-coefficient equations, by
+contrast, are a tool for analysis and for low-dimensional benchmarks, not for
+many-mode baths: the number of coefficient fields at second order grows as
+$1+N(2N+1)$, against $N^2$ for the subsystem QCLE, and the bath is
+discretized on a grid.
+
+% =====================================================================
+\section{Conclusion}
+% =====================================================================
+
+In a basis of Gaussian-weighted Hermite functions of the mapping variables,
+the excess coupling term of the mapping quantum--classical Liouville equation
+is a pure raising operator that cancels the raising part of the back-reaction
+force.  The full mapping Liouville operator therefore preserves every finite
+Hermite space, and the mapping dynamics closes on a finite, sparse set of
+Hermite-coefficient equations that reduces to the subsystem QCLE on the
+physical sector.  The Poisson bracket approximation retains the raising part
+of the force: it alters the back reaction within the physical sector and lifts
+the density out of it, into fourth order and beyond.
+
+Restoring the excess coupling to first order along PBME trajectories gives
+closure-corrected trajectories.  The closure fixes the representation in which
+the correction is evaluated, a ring of fixed mapping actions with projected
+observables that is exact for the QCLE; it makes the mapping phase a test of
+the dynamics rather than a source of noise; and it yields a bound on the
+leakage that needs no reference calculation.  For Tully's dual avoided
+crossing, where the error of the PBME dominates that of the
+quantum--classical description, the corrected trajectories remove most of
+the PBME error, with remaining failures at the lowest incident momenta.
+
+For a conical intersection at the top of a double-well barrier, the corrected
+trajectories follow the QCLE where the PBME does not, until unstable motion at
+the barrier top, not the intersection, makes the first-order correction fail.
+On this model the QCLE itself departs from exact quantum dynamics and loses
+positivity of its nuclear marginals, so the accuracy of any correction of the
+PBME is bounded by that of the QCLE.  Within these limits, a first-order
+correction with a finite horizon for unstable motion, the closure turns an
+exact property of the mapping QCLE into a trajectory correction that needs no
+grid.

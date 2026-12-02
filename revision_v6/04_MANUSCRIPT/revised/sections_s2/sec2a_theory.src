@@ -1,0 +1,219 @@
+\section{Theory}
+\label{sec:theory}
+
+\subsection{Quantum--classical Liouville equation and its mapping form}
+\label{sec:mqcle}
+
+We consider a quantum subsystem with $N$ electronic states coupled to a heavy
+bath coordinate $R$ with conjugate momentum $P$ and mass $M$; for several bath
+coordinates the equations below simply acquire sums over $R_\alpha$ and
+$P_\alpha$.  The bath is described in phase space and the subsystem in Hilbert
+space.  This mixed description is obtained from the partial Wigner transform
+over the bath,
+\[
+\hat\rho_W(R,P,t)=\frac{1}{2\pi\hbar}\int dz\,e^{iPz/\hbar}
+\bigl\langle R-\tfrac z2\big|\hat\rho(t)\big|R+\tfrac z2\bigr\rangle,
+\]
+an operator on the subsystem that depends on the bath phase-space point.  To
+leading order in the ratio of the subsystem and bath masses it obeys the
+QCLE,\cite{kapral1999,kapral2006}
+<<EQ:eq:qcle-op>>
+which also fixes our sign convention for the quantum--classical Liouville
+operator $i\hat\cL$.  Here $\hat H_W=P^2/2M+V_b(R)+\hat h(R)$, $V_b$ is the
+bath potential, $\hat h(R)$ is the subsystem Hamiltonian together with its
+coupling to $R$, and
+$\{\hat A,\hat B\}=\partial_R\hat A\,\partial_P\hat B-\partial_P\hat A\,\partial_R\hat B$
+is the Poisson bracket with operator products kept in their written order.
+The commutator describes the electronic motion at a fixed nuclear
+configuration; the Poisson brackets move the bath.  Their symmetrized form
+expresses the essential physics of the back reaction: the force exerted on the
+bath by a subsystem density matrix element $\rho_W^{\lambda\lambda'}$ is the
+average of the forces of the two states $\lambda$ and $\lambda'$ that it
+connects.  The QCLE is exact when the bath Hamiltonian is quadratic and the
+coupling is linear in the bath variables;\cite{kim2008,kapral2015} otherwise it
+neglects terms of third and higher order in the bath momentum derivatives.  In
+a diabatic basis $\{|\lambda\rangle\}$ that does not depend on $R$, with $h$
+and $\rho_W$ the matrices of $\hat h$ and $\hat\rho_W$,
+<<EQ:eq:qcle>>
+where $V=V_b\one+h$ is the total potential matrix.  The force term contains
+the gradient of the bath potential and the gradient of $h$; the latter is the
+back reaction of the subsystem on the bath.\cite{nassimi2010}
+
+In the mapping representation each electronic state $\lambda$ is replaced by
+a harmonic oscillator with coordinate $r_\lambda$ and momentum $p_\lambda$,
+and the physical states are those with exactly one quantum distributed over
+the $N$ oscillators.  We collect the $N$ coordinates and the $N$ momenta in the
+vector $x$.  A Wigner transform over the oscillator coordinates turns
+$\hat H_W$ into the mapping Hamiltonian\cite{meyer1979,stock1997,kim2008}
+<<EQ:eq:Hm>>
+where $\HH$ is the real symmetric $2N\times2N$ form of $h$: for $h=A+iB$ with
+$A$ real symmetric and $B$ real antisymmetric,
+$\HH=\bigl(\begin{smallmatrix}A&-B\\ B&A\end{smallmatrix}\bigr)$.  For a real
+symmetric $h$, $x^{\mathsf T}\HH x=\sum_{\lambda\lambda'}h_{\lambda\lambda'}
+(r_\lambda r_{\lambda'}+p_\lambda p_{\lambda'})$, the form used in
+Ref.~\onlinecite{kim2008}.  The Hamiltonian is quadratic in $x$: the
+electronic motion becomes the motion of coupled oscillators whose frequencies
+and couplings depend on where the nuclei are.  A subsystem density matrix is
+carried by the physical mapping density\cite{kelly2012}
+<<EQ:eq:rhophys>>
+with $\phi(x)=(\pi\hbar)^{-N}e^{-x\cdot x/\hbar}$.  The functions
+$\phi\,\Pi_{\lambda\lambda'}$ are the Wigner functions of the singly excited
+oscillator states $|\lambda'\rangle\langle\lambda|$ (the functions
+$g_{\lambda\lambda'}$ of Ref.~\onlinecite{kelly2012}), so $\rho^{\rm phys}$ is
+the projected mapping density of that work.  The average over
+$\rho^{\rm phys}$ of the mapping symbol of a subsystem operator $\hat O$ is
+$\Tr(\hat O\rho_W)$ (supplementary material, Sec.~S1).  We call the span of the
+$N^2$ functions $\phi\,\Pi_{\lambda\lambda'}$ the physical sector.
+
+A mapping density $\rho_m(x,R,P,t)$ evolves according to the mapping
+QCLE,\cite{kim2008,nassimi2010,kelly2012}
+<<EQ:eq:mqcle-full>>
+in which the Poisson-bracket part generates the classical Hamiltonian flow of
+$H_m$ in the joint mapping--bath phase space $\cX=\{x,R,P\}$,
+<<EQ:eq:mqcle-pb>>
+and the remainder, the excess-coupling term, contains second derivatives with
+respect to the mapping variables and one derivative with respect to the bath
+momentum,
+<<EQ:eq:mqcle-excess>>
+with $i,j$ running over the $2N$ mapping coordinates and the derivatives
+acting on the density to their right.  The origin of this term is simple.
+The force on the bath, $\partial_RH_m$, is a quadratic function of the mapping
+variables, and in the QCLE it multiplies the density as an operator product.
+The Wigner transform of a product of two operators is not the product of
+their Wigner functions but their Moyal product; because $H_m$ is quadratic in
+$x$, the symmetrized Moyal product ends at second order, and the second-order
+term is Eq.~\eqref{eq:mqcle-excess} (supplementary material, Sec.~S2).  The
+excess coupling is therefore the part of the back reaction that a classical
+treatment of the mapping oscillators misses.  For real symmetric $h$ it is the
+operator of Refs.~\onlinecite{kim2008} and \onlinecite{kelly2012}; for complex
+Hermitian $h$ the block form written with $\HH$ is needed.  Dynamical
+variables evolve with the adjoint convention
+$dB_m/dt=i\cL_mB_m$.\cite{kim2008,kelly2012}
+
+Inserting Eq.~\eqref{eq:rhophys} into the full mapping QCLE,
+Eq.~\eqref{eq:mqcle-full}, reproduces Eq.~\eqref{eq:qcle} exactly; we have
+verified this identity by computer algebra for real and complex Hermitian $h$
+(supplementary material, Sec.~S5).  Dropping $i\cL_m'$ gives the PBME,
+$\partial_t\rho_m=-i\cL_m^{\PB}\rho_m$, whose solution is carried by independent
+classical trajectories of $H_m$.  Below we call $i\cL_m$ the full Liouville
+operator, exact with respect to the QCLE, and $i\cL_m^{\PB}$ its
+Poisson-bracket approximation.
+
+How the electronic Hamiltonian is split between $V_b$ and $h$ does not matter
+for the QCLE but matters for the PBME.  Writing $h=\bh+N^{-1}(\Tr h)\one$ and
+moving the scalar part into the bath potential leaves $V_b\one+h$, and hence
+Eq.~\eqref{eq:qcle}, unchanged; the full operator $i\cL_m$ acting on physical
+densities is also unchanged, provided the same traceless matrix is used in
+$H_m$ and $i\cL_m'$ (Sec.~S2).  The two parts $i\cL_m^{\PB}$ and $i\cL_m'$
+change separately, however, and the PBME changes with them.  We use the
+traceless convention, which Kelly \emph{et al.} found to reduce the occurrence
+of inverted potential surfaces.\cite{kelly2012}
+
+\subsection{Gaussian--Hermite representation}
+\label{sec:hermite}
+
+The Gaussian $\phi$ that appears in every physical density suggests expanding
+the mapping dependence of a density around it.  In the standardized
+variables $z=(2/\hbar)^{1/2}x$ the Gaussian becomes the unit Gaussian,
+$\phi(x)\,dx=\varphi(z)\,dz$ with $\varphi(z)=(2\pi)^{-N}e^{-z\cdot z/2}$;
+throughout, $\phi$ denotes the Gaussian in the mapping variables $x$ and
+$\varphi$ the unit Gaussian in $z$.  With the density $\rt(z,R,P,t)$ defined by
+$\rt\,dz=\rho_m\,dx$, we write
+<<EQ:eq:expansion>>
+where $\He_{\n}(z)=\prod_i\He_{n_i}(z_i)$ is a product of probabilists'
+Hermite polynomials, $\n=(n_1,\dots,n_{2N})$, and $|\n|=\sum_in_i$ is its
+order.  The functions $\varphi\He_{\n}$ are orthogonal,
+$\int dz\,\varphi\He_{\m}\He_{\n}=\n!\,\delta_{\m\n}$ with $\n!=\prod_in_i!$.
+Only the mapping dependence is expanded; the coefficients $c_{\n}$ remain
+fields on the bath phase space.  We denote by $\cV_K$ the densities with
+$c_{\n}=0$ for $|\n|>K$, and we call the splitting of a density into
+components of definite order its Hermite-order
+decomposition.\label{rev:hod}  In these variables
+$\Pi_{\lambda\lambda'}=z_\lambda z_{\lambda'}+z_{N+\lambda}z_{N+\lambda'}
+-i(z_\lambda z_{N+\lambda'}-z_{\lambda'}z_{N+\lambda})-\delta_{\lambda\lambda'}$
+is an even polynomial of second degree.  A physical density therefore has
+components of order zero and two only, and its order-zero coefficient is the
+trace, $c_{\bm 0}=\Tr\rho_W$.  The physical densities do not exhaust $\cV_2$:
+for $N=2$ the even part of $\cV_2$ has $1+N(2N+1)=11$ coefficient fields,
+while the physical densities span a four-dimensional subspace of it.
+Invariance of $\cV_2$ is therefore a weaker statement than invariance of the
+physical sector, and we keep the two apart below.
+
+\subsection{The excess coupling term is a raising operator}
+\label{sec:raising}
+
+The Hermite functions turn derivatives into a ladder.  Each derivative raises
+the order by one, $\partial_{z_i}(\varphi\He_{\n})=-\varphi\He_{\n+\e_i}$, so
+that
+<<EQ:eq:raise>>
+whereas multiplication by $z_i$ both raises and lowers it,
+$z_i\He_{\n}=\He_{\n+\e_i}+n_i\He_{\n-\e_i}$.  In the variables $z$ the excess
+term reads
+$i\cL_m'=\tfrac14\sum_{ij}\partial_R\HH_{ij}\,\partial_{z_i}\partial_{z_j}\partial_P$,
+and its contribution to the time derivative of each Hermite component is
+<<EQ:eq:excess-raise>>
+The excess coupling thus does one thing only: it moves every component two
+orders up the ladder, at a rate set by the momentum gradient of its
+coefficient and by the gradient of the electronic Hamiltonian.
+
+The Poisson-bracket operator $i\cL_m^{\PB}$ has three parts, and only one of
+them changes the order.  The mapping part generates the flow $\dot x=Kx$ with
+$K=\hbar^{-1}\JJ\HH$ and
+$\JJ=\bigl(\begin{smallmatrix}0&\one\\-\one&0\end{smallmatrix}\bigr)$.
+Because $\HH$ commutes with $\JJ$ for every Hermitian $h$, $K$ is
+antisymmetric, and the flow is a rotation of mapping space: it preserves the
+Gaussian and every subspace of fixed total order, mixing functions only within
+it.  The bath advection $-(P/M)\partial_R$ does not touch $z$ at all.  The
+force term of $-i\cL_m^{\PB}\rho_m$, $\partial_RH_m\,\partial_P\rho_m$,
+multiplies the momentum derivative of the density by
+$\partial_RH_m=\partial_RV_b+\tfrac14\sum_{ij}\partial_R\HH_{ij}(z_iz_j-\delta_{ij})$,
+and applying the recurrence for $z_i\He_{\n}$ twice separates this
+multiplication into a raising part and the rest,
+<<EQ:eq:force-split>>
+with
+<<EQ:eq:T>>
+where terms with a negative Hermite index vanish.  The raising part of the
+force enters the time derivative with the coefficient
+$+\tfrac14\partial_R\HH_{ij}$ and the same Hermite function as
+Eq.~\eqref{eq:excess-raise}, which carries $-\tfrac14\partial_R\HH_{ij}$.  The
+two cancel exactly, for every $\n$.  What remains of the force, $\cT_{ij}$,
+keeps the order or lowers it by two.  The full Liouville operator therefore
+never raises the Hermite order: the excess coupling removes exactly the upward
+push that the mapping-dependent force on the bath would otherwise exert.
+
+Collecting coefficients in $\cc(R,P,t)$ turns the full mapping QCLE into the
+Hermite-coefficient equations
+<<EQ:eq:coeff>>
+with
+<<EQ:eq:RG>>
+The matrices $\mathsf N^{ij}_{\m\n}=n_i\,\delta_{\m,\n-\e_i+\e_j}$ and
+$\mathsf T^{ij}$, whose elements are the coefficients in Eq.~\eqref{eq:T}, are
+sparse integer matrices fixed by the Hermite basis.  The matrices $\mathsf R$
+and $\mathsf G$ in Eqs.~\eqref{eq:coeff} and \eqref{eq:PBcoeff} depend on $R$;
+the model enters only through the fields $K(R)$, $\partial_R\HH(R)$ and
+$\partial_RV_b(R)$.  We have checked Eqs.~\eqref{eq:coeff} and \eqref{eq:RG}
+against the full mapping QCLE by computer algebra on every Hermite function
+of order up to four (supplementary material, Sec.~S5).  The rotation couples
+$\n$ to $\n-\e_i+\e_j$ at the same order, and the force couples it to the same
+targets and to $\n-\e_i-\e_j$.  A coefficient of order $k$ is therefore driven
+only by coefficients of orders $k$ and $k+2$: parity is conserved and every
+$\cV_K$ is invariant.  A density that starts with components up to order $K$
+can be propagated exactly with a truncation at order $K$.
+Figure~\ref{fig:ladder} shows the coupling pattern for $N=2$ in the basis of
+all even orders up to four ($\clModes$ modes), together with that of the
+Poisson-bracket approximation of Sec.~\ref{sec:pbme}, in which the raising part
+of the force survives.
+
+<<FIG:fig:ladder>>
+
+Part of this cancellation is known from the physical sector.  Evaluated
+between physical states, the force and the excess coupling each produce a
+traced term with coefficient $\pm\tfrac14$, and the two
+cancel;\cite{nassimi2010,kelly2012} Kelly \emph{et al.} showed, moreover, that
+$i\cL_m$ commutes with the projector onto the physical
+sector.\cite{kelly2012}  The cancellation derived here holds for every Hermite
+function, and this is what makes each $\cV_K$ invariant.  It does not by
+itself show that the physical sector, a four-dimensional subspace of the
+eleven-dimensional even part of $\cV_2$ for $N=2$, is invariant; that is the
+result of Ref.~\onlinecite{kelly2012}, which in the present variables takes
+the following form.

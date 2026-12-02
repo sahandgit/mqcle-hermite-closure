@@ -1,0 +1,51 @@
+\subsection{Closure-corrected trajectories for the dual avoided crossing}
+\label{sec:cct-tully}
+
+Can the correction of Sec.~\ref{sec:cct} remove the error of the PBME
+without a grid?  Table~\ref{tab:cct-tully} and the square symbols of
+Figs.~\ref{fig:populations} and \ref{fig:coherence} answer this for the dual
+avoided crossing.  Over the $\revTullyCells$ registered combinations of
+incident momentum and time, PF-CCT reduces the mean absolute error of
+$\rho^{22}$ relative to the QCLE from $\revTullyMaePBME$ for the
+projected-density PBME of Sec.~\ref{sec:errors} to $\revTullyMaeCCT$, with a
+largest error of $\revTullyMaxCCT$.  It is significantly more accurate than the
+PBME at $\revTullyBetter$ of the $\revTullyCells$ combinations and significantly
+less accurate at none.  Against the tolerance of Sec.~\ref{sec:methods-compare},
+$\revTullyCatA$ estimates are accurate, $\revTullyCatB$ are in error and
+$\revTullyCatU$ are unresolved.  The failures are confined to the three lowest
+momenta: the estimates at \revTullyFailCells{} are in error, and those at
+\revTullyUnresCells{} are unresolved.  In these regimes the packet crosses the
+interaction region slowly, and the excess coupling acts over the longest
+time; the error is consistent with the terms of second order in the excess
+coupling that CCT neglects.
+
+The comparison with PF-PBME, which uses the same representation without the
+correction, isolates the effect of the correction from that of the ring.  The
+correction reduces the error significantly at $\revTullyLblI$ combinations,
+leaves it unchanged within the statistical uncertainty at $\revTullyLblE$, and
+increases it at one, \revTullyWcell, from $\revTullyWpf$ to $\revTullyWcct$; one
+comparison is unresolved and one cannot be assessed.  After the correction the
+representation also matters less.  At $P_0\ge30$, where the PBME and CCT can
+both be evaluated with the exact physical density as well, the mean
+difference between the two representations falls from $\revTullySpreadPBME$
+for the PBME to $\revTullySpreadCCT$ for CCT, as expected if both approach the
+same QCLE limit.
+
+For the population of the upper adiabatic state the mean absolute error falls
+from $\revTullyMaeUpPBME$ to $\revTullyMaeUpCCT$, although $\revTullyUpCatB$
+estimates remain in error.  The PBME errors of the coherences are smaller to
+begin with, and so are the gains: from $\revTullyMaeRePBME$ to
+$\revTullyMaeReCCT$ for the real part and from $\revTullyMaeImPBME$ to
+$\revTullyMaeImCCT$ for the imaginary part.  No coherence estimate of PF-CCT is
+in error, but $\revTullyReCatU$ and $\revTullyImCatU$ are unresolved, mostly at
+$P_0=10$, where the statistical uncertainty of the coherence is largest.
+
+The closure bound of Sec.~\ref{sec:cct-bound} recognizes most of these
+failures without a reference.  Over all $\revTullyAllCells$ output times, ten per
+momentum, it flags $\revTullyFlagged$ at which the correction significantly
+increases the leakage; $\revTullyFlaggedA$ of them are accurate.  It does not
+flag $\revTullyUnflaggedBU$ estimates that are in error or unresolved, all at
+$P_0=\revTullyUnflaggedPzero$.  The bound therefore identifies failures, but its
+silence does not certify accuracy.
+
+\input{tables/table_cct_tully}

@@ -1,0 +1,1407 @@
+% =====================================================================
+%  Supplementary material -- The Journal of Chemical Physics
+%  Numbers are macros from paper_values.tex (scripts/15_paper_values.py);
+%  equation numbers of the main text are read from its .aux file (xr).
+% =====================================================================
+\documentclass[aip,jcp,amsmath,amssymb,preprint,floatfix,nofootinbib]{revtex4-2}
+
+\usepackage{graphicx}
+\usepackage{bm}
+\usepackage{xr}
+\usepackage{url}
+% REVTeX's table preamble requires the legacy array implementation.
+\usepackage{array}[=2016-10-06]
+\externaldocument[M-]{mqcle_hermite_closure}
+
+\newcommand{\bh}{\bar h}
+\newcommand{\cL}{\mathcal L}
+\newcommand{\cX}{\mathcal X}
+\newcommand{\cV}{\mathcal V}
+\newcommand{\cT}{\mathcal T}
+\newcommand{\cU}{\mathcal U}
+\newcommand{\HH}{\mathbb H}
+\newcommand{\JJ}{\mathbb J}
+\newcommand{\PB}{\mathrm{PB}}
+\newcommand{\He}{\mathrm{He}}
+\newcommand{\rt}{\widetilde\rho}
+\newcommand{\n}{\bm n}
+\newcommand{\m}{\bm m}
+\newcommand{\e}{\bm e}
+\newcommand{\cc}{\bm c}
+\newcommand{\Tr}{\operatorname{Tr}}
+% double-struck one (REVTeX's \openone), reduced in script styles
+\newcommand{\one}{\mathchoice{\openone}{\openone}{\scalebox{0.72}{$\openone$}}{\scalebox{0.55}{$\openone$}}}
+\newcommand{\wick}[1]{\mathopen{:}#1\mathclose{:}}
+\newcommand{\Meq}[1]{Eq.~(\ref{M-#1}) of the main text}
+\newcommand{\Meqs}[2]{Eqs.~(\ref{M-#1})--(\ref{M-#2}) of the main text}
+\newcommand{\Mref}[1]{\ref{M-#1}}
+
+\renewcommand{\thesection}{S\arabic{section}}
+\renewcommand{\thesubsection}{\thesection.\arabic{subsection}}
+% REVTeX prefixes subsection references with the section number ("IV B");
+% \thesubsection already contains it here
+\makeatletter\renewcommand{\p@subsection}{}\makeatother
+\renewcommand{\theequation}{S\arabic{equation}}
+\renewcommand{\thefigure}{S\arabic{figure}}
+\renewcommand{\thetable}{S\Roman{table}}
+
+\input{paper_values}
+\input{paper_values_rev}
+% small counts in running text are spelled out
+\newcommand{\numword}[1]{\ifcase#1 zero\or one\or two\or three\or four\or five\or six\or seven\or eight\or nine\else #1\fi}
+
+\begin{document}
+
+\title{Supplementary material for ``Exact Gaussian--Hermite closure of the
+mapping quantum--classical Liouville equation''}
+
+\author{Sahand Nikzat}
+\email{sahand.nikzat@mail.utoronto.ca}
+\thanks{ORCID: \url{https://orcid.org/0009-0000-4224-4482}}
+\affiliation{Chemical Physics Theory Group, Department of Chemistry,
+University of Toronto, 80 St.\ George Street, Toronto, Ontario M5S 3H6,
+Canada}
+\author{Ali Nassimi}
+\email{anasimi@gmail.com}
+\thanks{ORCID: \url{https://orcid.org/0000-0002-2639-0962}}
+\affiliation{Independent Researcher, St. John's, Newfoundland and Labrador,
+Canada}
+\author{Rony Modak Parai}
+\email{ronyparai176@gmail.com}
+\thanks{ORCID: \url{https://orcid.org/0009-0000-9785-6216}}
+\affiliation{Chemical Physics Theory Group, Department of Chemistry,
+University of Toronto, 80 St.\ George Street, Toronto, Ontario M5S 3H6,
+Canada}
+
+\date{Revised version, December 2026}
+
+\maketitle
+
+This supplement gives the derivations and numerical details behind
+the results in the main text.  Its equations, figures and tables carry the
+prefix S; references without this prefix point to the main text.
+
+We follow the notation introduced in the main text.  The mapping coordinates
+and momenta form the vector $x=(r_1,\dots,r_N,p_1,\dots,p_N)$, which we
+rescale as $z=(2/\hbar)^{1/2}x$.  In these variables, the Gaussian weight
+used in the Hermite expansion is $\varphi(z)=(2\pi)^{-N}e^{-z\cdot z/2}$.
+The matrix $\HH$ is the real $2N\times2N$ representation of $h$, and
+$\JJ=\bigl(\begin{smallmatrix}0&\one\\-\one&0\end{smallmatrix}\bigr)$ is
+the symplectic matrix.  The multi-index $\n$ specifies the Hermite order
+in each of the $2N$ mapping variables.
+
+% =====================================================================
+\section{Normalization of the physical mapping density}
+\label{sec:S1}
+% =====================================================================
+
+The algebra of the physical mapping density is most transparent in the
+complex amplitudes
+\begin{equation}
+w_\lambda=\frac{z_\lambda+i\,z_{N+\lambda}}{\sqrt2},\qquad \lambda=1,\dots,N .
+\label{eq:w}
+\end{equation}
+The projector polynomial of \Meq{eq:rhophys} and the Weyl symbol of
+$\hat a^\dagger_\lambda\hat a_{\lambda'}$ are
+\begin{equation}
+\begin{gathered}
+\Pi_{\lambda\lambda'}=2\,w_\lambda w_{\lambda'}^*-\delta_{\lambda\lambda'},\\
+\bigl(\hat a^\dagger_\lambda\hat a_{\lambda'}\bigr)_W
+=\frac{1}{2\hbar}\Bigl[r_\lambda r_{\lambda'}+p_\lambda p_{\lambda'}
++i\bigl(r_\lambda p_{\lambda'}-p_\lambda r_{\lambda'}\bigr)
+-\hbar\,\delta_{\lambda\lambda'}\Bigr]
+=\frac12\bigl(w_\lambda^*w_{\lambda'}-\delta_{\lambda\lambda'}\bigr).
+\end{gathered}
+\label{eq:Pi-w}
+\end{equation}
+Under the Gaussian $\phi(x)\,dx=\varphi(z)\,dz$ the $w_\lambda$ are
+independent complex Gaussian variables with
+$\langle w_\lambda w_{\lambda'}^*\rangle=\delta_{\lambda\lambda'}$ and
+$\langle w_\lambda w_{\lambda'}\rangle=0$, and Wick's theorem gives
+\begin{equation}
+\langle\Pi_{\lambda\lambda'}\rangle=\delta_{\lambda\lambda'},\qquad
+\bigl\langle(\hat a^\dagger_k\hat a_{k'})_W\,\Pi_{\lambda\lambda'}\bigr\rangle
+=\delta_{k\lambda}\,\delta_{k'\lambda'} .
+\label{eq:wick-norm}
+\end{equation}
+Hence $\int dx\,\rho^{\rm phys}=\Tr\rho_W$ and
+$\int dx\,(\hat a^\dagger_k\hat a_{k'})_W\,\rho^{\rm phys}=\rho_W^{k'k}
+=\Tr\bigl(|k\rangle\langle k'|\,\rho_W\bigr)$.  By linearity the phase-space
+average of the mapping symbol $O_m=\sum_{kk'}O_{kk'}(\hat
+a^\dagger_k\hat a_{k'})_W$ of any subsystem operator $\hat O$ is
+$\Tr(\hat O\rho_W)$.  With $h$ in place of $O$ the same symbol is the
+mapping part of \Meq{eq:Hm},
+$(2\hbar)^{-1}\bigl[x^{\mathsf T}\HH x-\hbar\Tr h\bigr]
+=\sum_{\lambda\lambda'}h_{\lambda\lambda'}(\hat a^\dagger_\lambda\hat
+a_{\lambda'})_W$, for every Hermitian $h$.
+
+Equation~\eqref{eq:wick-norm} fixes three conventions at once: the prefactor
+$2/\hbar$ of $\Pi_{\lambda\lambda'}$, its constant term, and the pairing of
+$\Pi_{\lambda\lambda'}$ with $\rho_W^{\lambda'\lambda}$.  The opposite pairing
+leaves the diagonal entries and real parts of the coherences unchanged,
+but reverses the signs of their imaginary parts.
+
+Two consequences are used in the main text.  First, since
+$w_\lambda^*w_{\lambda'}-\delta_{\lambda\lambda'}$ is a sum of products of two
+different variables and of $\tfrac12\He_2$ terms, every mapping symbol
+$(\hat a^\dagger_k\hat a_{k'})_W$ is a pure second-order Hermite function.  The
+readout of subsystem observables from any mapping density therefore involves
+only its second-order Hermite coefficients; components of order zero, or of
+order four and higher, are invisible to it at the instant they are present.
+Second, the Hermite coefficients of the projector polynomial are
+\begin{equation}
+\begin{gathered}
+\Pi_{\lambda\lambda}=1+\He_2(z_\lambda)+\He_2(z_{N+\lambda}),\\
+\Pi_{\lambda\lambda'}=\He_{\e_\lambda+\e_{\lambda'}}
++\He_{\e_{N+\lambda}+\e_{N+\lambda'}}
+-i\,\He_{\e_\lambda+\e_{N+\lambda'}}
++i\,\He_{\e_{\lambda'}+\e_{N+\lambda}}\qquad(\lambda\neq\lambda'),
+\end{gathered}
+\label{eq:Pi-hermite}
+\end{equation}
+which are the columns of the matrix $\mathsf B$ of
+Sec.~\Mref{sec:physical}.  In particular the lowest coefficient of a physical
+density is $c_{\bm 0}=\Tr\rho_W$.
+
+% =====================================================================
+\section{The mapping QCLE from the Moyal product}
+\label{sec:S2}
+% =====================================================================
+
+Following Kim, Nassimi and Kapral,\cite{kim2008} each subsystem state is
+represented by a singly excited mapping oscillator, $|\lambda\rangle\to\hat
+a^\dagger_\lambda|0\rangle$, and each subsystem operator by
+$\sum_{\lambda\lambda'}O_{\lambda\lambda'}\hat a^\dagger_\lambda\hat
+a_{\lambda'}$.  On the singly excited subspace the representation preserves
+products, because $\hat a^\dagger_\lambda\hat a_{\lambda'}\hat
+a^\dagger_\mu\hat a_{\mu'}=\delta_{\lambda'\mu}\hat a^\dagger_\lambda\hat
+a_{\mu'}+\hat a^\dagger_\lambda\hat a^\dagger_\mu\hat a_{\lambda'}\hat a_{\mu'}$
+and the last term annihilates every singly excited state.  The QCLE,
+\Meq{eq:qcle-op}, with the operator order kept in each product, therefore
+holds unchanged for operators of the oscillators on that
+subspace.\cite{kapral1999,kim2008}  A
+Wigner transform over the oscillator coordinates replaces each operator by its
+Weyl symbol and each product by the Moyal product
+\begin{equation}
+A\star B=A\,\exp\Bigl(\frac{i\hbar}{2}\Lambda\Bigr)B,\qquad
+\Lambda=\sum_{ij}\overleftarrow{\partial}_{x_i}\,\JJ_{ij}\,\overrightarrow{\partial}_{x_j},
+\label{eq:moyal}
+\end{equation}
+so that $A\Lambda B=\{A,B\}_x$ is the Poisson bracket in the mapping
+variables.  The symbol of $\hat H_W$ is $H_m$ of \Meq{eq:Hm}.
+
+The commutator part of $-i\hat\cL\hat\rho_W$ becomes
+\begin{equation}
+-\frac{i}{\hbar}\bigl(H_m\star\rho-\rho\star H_m\bigr)
+=\frac{2}{\hbar}\,H_m\sin\Bigl(\frac{\hbar}{2}\Lambda\Bigr)\rho
+=\{H_m,\rho\}_x ,
+\label{eq:sine}
+\end{equation}
+exactly, because every term of the sine series beyond the first contains at
+least three derivatives of $H_m$, which is quadratic in $x$.  With
+$\partial_PH_m=P/M$, the bath term becomes
+\begin{equation}
+\frac12\bigl(\partial_RH_m\star\partial_P\rho+\partial_P\rho\star\partial_RH_m\bigr)
+-\frac{P}{M}\,\partial_R\rho
+=\partial_RH_m\cos\Bigl(\frac{\hbar}{2}\Lambda\Bigr)\partial_P\rho
+-\frac{P}{M}\,\partial_R\rho .
+\label{eq:cosine}
+\end{equation}
+The potential gradient $\partial_RH_m$ is also quadratic in $x$, with
+$\partial_{x_i}\partial_{x_j}\partial_RH_m=\hbar^{-1}\partial_R\HH_{ij}$, so the
+cosine ends after its second term:
+\begin{equation}
+\partial_RH_m\cos\Bigl(\frac{\hbar}{2}\Lambda\Bigr)\partial_P\rho
+=\partial_RH_m\,\partial_P\rho
+-\frac{\hbar}{8}\sum_{ij}\bigl(\JJ^{\mathsf T}\partial_R\HH\,\JJ\bigr)_{ij}\,
+\frac{\partial^2}{\partial x_i\partial x_j}\,\partial_P\rho .
+\label{eq:cosine2}
+\end{equation}
+The matrix $\HH$ is the real form of multiplication by the complex matrix $h$,
+so it commutes with $\JJ$, which is the real form of multiplication by $-i$;
+hence $\JJ^{\mathsf T}\partial_R\HH\,\JJ=\partial_R\HH$ and the last term is
+$-i\cL_m'\rho$.  The remaining terms combine into
+$\{H_m,\rho\}_{\cX}=-i\cL_m^{\PB}\rho$, and collecting
+Eqs.~\eqref{eq:sine}--\eqref{eq:cosine2} gives
+\Meqs{eq:mqcle-full}{eq:mqcle-excess}.  Nothing has been neglected: both series terminate because the
+Hamiltonian is quadratic in the mapping variables.
+
+Three remarks complete the derivation.  (i) For real symmetric $h$,
+$\sum_{ij}\partial_R\HH_{ij}\partial_{x_i}\partial_{x_j}
+=\sum_{\lambda\lambda'}\partial_Rh_{\lambda\lambda'}
+(\partial_{r_\lambda}\partial_{r_{\lambda'}}+\partial_{p_\lambda}\partial_{p_{\lambda'}})$,
+the operator of Refs.~\onlinecite{kim2008} and \onlinecite{kelly2012}.  For
+$h=A+iB$ with $B\ne0$ the $\HH$ form contains in addition
+$2\sum_{\lambda\lambda'}\partial_RB_{\lambda\lambda'}\,\partial_{p_\lambda}\partial_{r_{\lambda'}}$,
+which the real-symmetric form omits; without it the subsystem QCLE is not
+reproduced (Sec.~\ref{sec:S5}).  (ii) Dynamical variables evolve with the same
+operator, $dB_m/dt=i\cL_mB_m$,\cite{kim2008,kelly2012} because $i\cL_m$ is
+anti-self-adjoint in the phase-space inner product: $i\cL_m^{\PB}$ generates a
+volume-preserving flow, and $i\cL_m'$ contains three derivatives with an
+$R$-dependent coefficient.  (iii) Writing $h=\bh+c\,\one$ with $c=N^{-1}\Tr h$,
+the mapping Hamiltonian with $h$ and $V_b$ and the one with $\bh$ and $V_b+c$
+differ by
+\begin{equation}
+\delta H_m=c(R)\bigl[\one_m(x)-1\bigr],\qquad
+\one_m(x)=\sum_\lambda(\hat a^\dagger_\lambda\hat a_\lambda)_W
+=\frac{x\cdot x-N\hbar}{2\hbar},
+\label{eq:trace-shift}
+\end{equation}
+and the two excess coupling terms by
+$i\cL_m'(h)-i\cL_m'(\bh)=\tfrac{\hbar}{8}\partial_Rc\sum_i\partial_{x_i}^2\partial_P$.
+The operator $\sum_\lambda\hat a^\dagger_\lambda\hat a_\lambda-1$ vanishes on
+the singly excited subspace, but its symbol $\one_m-1$ is not zero, so the
+Liouville operator of \Meq{eq:mqcle-full} changes.  The change vanishes on the
+physical densities: the flow generated by $\one_m$ multiplies every
+$w_\lambda$ by a common phase, which leaves $\varphi$ and every
+$\Pi_{\lambda\lambda'}$ unchanged, and in the notation of Sec.~\ref{sec:S3}
+the two force terms combine into
+$\partial_Rc\,\bigl[\tfrac14\sum_i\cT_{ii}-1\bigr]\partial_P$, which annihilates
+every physical amplitude.  Both conventions therefore reproduce the subsystem
+QCLE, as the computer algebra confirms (Sec.~\ref{sec:S5}), but
+$i\cL_m^{\PB}$ and $i\cL_m'$ change separately, and the PBME with them.
+Using $h$ in one of $H_m$ and $i\cL_m'$ and $\bh$ in the other adds
+$\pm\tfrac{\hbar}{8}\partial_Rc\sum_i\partial_{x_i}^2\partial_P$ to $i\cL_m$, a
+pure raising operator in the Hermite basis, and destroys the closure; the
+computer algebra confirms this for $h$ in $H_m$ and $\bh$ in $i\cL_m'$
+(Sec.~\ref{sec:S5}).
+
+% =====================================================================
+\section{Hermite algebra and the Hermite-coefficient equations}
+\label{sec:S3}
+% =====================================================================
+
+\subsection{One-dimensional identities}
+
+With $\varphi_1(z)=(2\pi)^{-1/2}e^{-z^2/2}$ the probabilists' Hermite
+polynomials satisfy $\varphi_1\He_n=(-1)^n\,d^n\varphi_1/dz^n$, so that
+\begin{equation}
+\frac{d}{dz}\bigl(\varphi_1\He_n\bigr)=-\varphi_1\He_{n+1},\qquad
+z\He_n=\He_{n+1}+n\He_{n-1},\qquad
+\frac{d\He_n}{dz}=n\He_{n-1},
+\label{eq:1d}
+\end{equation}
+and $\int dz\,\varphi_1\He_m\He_n=n!\,\delta_{mn}$.  For
+$\varphi\He_{\n}=\prod_i\varphi_1(z_i)\He_{n_i}(z_i)$ all three hold in each
+variable.  Two applications of the first give \Meq{eq:raise}; two of the
+second give \Meq{eq:force-split}.
+
+\subsection{The coupling of the force and the excess term}
+
+For a density $f=\varphi q$ with amplitude $q$, $\partial_{z_i}f=\varphi(\partial_{z_i}-z_i)q$
+and hence
+\begin{equation}
+\varphi^{-1}\,\partial_{z_i}\partial_{z_j}\bigl(\varphi q\bigr)
+=\bigl[\partial_{z_i}\partial_{z_j}-z_i\partial_{z_j}-z_j\partial_{z_i}
++(z_iz_j-\delta_{ij})\bigr]q .
+\label{eq:conjugation}
+\end{equation}
+In the variables $z$ the bath-momentum term differentiates the amplitude
+with respect to $P$ and multiplies it by
+$\partial_RV_b+\tfrac14\sum_{ij}\partial_R\HH_{ij}(z_iz_j-\delta_{ij})$.  The
+excess term $-i\cL_m'$ takes the same derivative and applies
+$-\tfrac14\sum_{ij}\partial_R\HH_{ij}\,\varphi^{-1}\partial_{z_i}\partial_{z_j}\varphi$.
+By Eq.~\eqref{eq:conjugation} their sum is
+\begin{equation}
+\Bigl[\partial_RV_b+\frac14\sum_{ij}\partial_R\HH_{ij}\,\cT_{ij}\Bigr]\partial_Pq,
+\qquad
+\cT_{ij}=z_i\partial_{z_j}+z_j\partial_{z_i}-\partial_{z_i}\partial_{z_j} .
+\label{eq:Tij}
+\end{equation}
+The multiplication by $z_iz_j$, the only operation that raises the polynomial
+degree, has cancelled; in $\cT_{ij}$ every factor of $z$ is accompanied by a
+derivative.  Its action on $\He_{\n}$ follows from Eq.~\eqref{eq:1d}:
+\begin{equation}
+z_i\partial_{z_j}\He_{\n}=n_j\He_{\n+\e_i-\e_j}
++n_j(n_i-\delta_{ij})\He_{\n-\e_i-\e_j},\qquad
+\partial_{z_i}\partial_{z_j}\He_{\n}=n_j(n_i-\delta_{ij})\He_{\n-\e_i-\e_j},
+\label{eq:Tparts}
+\end{equation}
+and adding the three pieces gives \Meq{eq:T}.  For $i=j$ it reduces to
+$\cT_{ii}\He_{\n}=2n_i\He_{\n}+n_i(n_i-1)\He_{\n-2\e_i}$.
+
+\subsection{The mapping flow}
+
+The mapping part of the Poisson bracket is $\{H_m,f\}_x=-(Kx)\cdot\nabla_xf$
+with $K=\hbar^{-1}\JJ\HH$.  Because $\HH$ is symmetric and commutes with
+$\JJ$, $K^{\mathsf T}=-\hbar^{-1}\HH\JJ=-K$: the flow is a rotation, and it is
+the same linear map in the variables $z$.  On $f=\varphi q$,
+\begin{equation}
+-\sum_{ij}K_{ij}z_j\partial_{z_i}(\varphi q)
+=\varphi\Bigl[-\sum_{ij}K_{ij}z_j\partial_{z_i}q+\sum_{ij}K_{ij}z_iz_j\,q\Bigr],
+\end{equation}
+and the last sum vanishes because $K$ is antisymmetric.  By
+Eq.~\eqref{eq:1d},
+$-\sum_{ij}K_{ij}z_j\partial_{z_i}\He_{\n}=-\sum_{ij}K_{ij}n_i\bigl[\He_{\n-\e_i+\e_j}
++(n_j-\delta_{ij})\He_{\n-\e_i-\e_j}\bigr]$.  The coefficient $n_i(n_j-\delta_{ij})$ and
+the function $\He_{\n-\e_i-\e_j}$ are symmetric under $i\leftrightarrow j$, so
+the second term vanishes against the antisymmetric $K_{ij}$, and the rotation
+acts as $\mathsf R=-\sum_{ij}K_{ij}\mathsf N^{ij}$ of \Meq{eq:RG}.  It
+preserves the order of every Hermite function.
+
+\subsection{The Hermite-coefficient equations and the physical sector}
+
+The bath advection $-(P/M)\partial_R$ does not act on $z$.  Collecting the
+three parts gives \Meqs{eq:coeff}{eq:RG}.  Every element of $\mathsf R$ and
+$\mathsf T^{ij}$ couples $\n$ to a multi-index of the same order or of order
+lower by two, so the equations for the coefficients of order $k$ involve those
+of orders $k$ and $k+2$ only.  Information flows down the Hermite ladder and
+never up; the parity of the order is conserved; and every $\cV_K$ is invariant.
+The Hermite-coefficient equations have been verified against the Liouville operator
+of \Meq{eq:mqcle-full} on every Hermite function of order up to four
+(Sec.~\ref{sec:S5}).
+
+For $N=2$ the even part of $\cV_2$ has $1+N(2N+1)=11$ coefficient fields, and
+the $N^2=4$ columns of $\mathsf B$ are the coefficient vectors of
+Eq.~\eqref{eq:Pi-hermite}.  The readout
+$\mathsf D=(\mathsf B^\dagger\mathsf W\mathsf B)^{-1}\mathsf B^\dagger\mathsf W$
+is the left inverse of $\mathsf B$ that is orthogonal in the Hermite metric
+$\mathsf W={\rm diag}(\n!)$; the unweighted pseudoinverse is not, and does not
+recover $\rho_W$ from a vector with components outside the physical sector.
+For a vector inside it, $\mathsf D$ and the readout through mapping symbols of
+Sec.~\ref{sec:S1} coincide.
+
+\subsection{Mode ordering used by the code}
+
+For $N=2$ the production code orders the eleven coefficient fields of the
+even part of $\cV_2$ lexicographically in
+$\n=(n_{r_1},n_{r_2},n_{p_1},n_{p_2})$, Table~\ref{tab:modes}.  Mode $0$
+carries $c_{\bm 0}=\Tr\rho_W$; the other ten span the second-order block, in
+which the four physical combinations of Eq.~\eqref{eq:Pi-hermite} lie.
+
+\begin{table}
+\caption{\label{tab:modes}Ordering of the eleven coefficient fields for $N=2$, with
+$\n=(n_{r_1},n_{r_2},n_{p_1},n_{p_2})$.}
+\begin{ruledtabular}
+\begin{tabular}{rlrl}
+0 & $(0,0,0,0)$ & 6 & $(0,2,0,0)$\\
+1 & $(0,0,0,2)$ & 7 & $(1,0,0,1)$\\
+2 & $(0,0,1,1)$ & 8 & $(1,0,1,0)$\\
+3 & $(0,0,2,0)$ & 9 & $(1,1,0,0)$\\
+4 & $(0,1,0,1)$ & 10 & $(2,0,0,0)$\\
+5 & $(0,1,1,0)$ & & \\
+\end{tabular}
+\end{ruledtabular}
+\par\smallskip{\footnotesize Alt text: a table listing the integer label and the multi-index of each of the
+eleven modes.}
+\end{table}
+
+% =====================================================================
+\section{The Poisson bracket approximation}
+\label{sec:S4}
+% =====================================================================
+
+\subsection{Liouville operator}
+
+Removing $i\cL_m'$ from $i\cL_m$ leaves uncancelled the raising part
+of the force, which carries each component $c_{\n}\varphi\He_{\n}$ into
+$\tfrac14\sum_{ij}\partial_R\HH_{ij}\,\partial_Pc_{\n}\,\varphi\He_{\n+\e_i+\e_j}$.
+The PBME in \Meq{eq:PBcoeff} consists of the full coefficient operator
+and this additional term, with
+$\mathsf U^{ij}_{\m\n}=\delta_{\m,\n+\e_i+\e_j}$.  Acting on a physical density
+it produces two terms.
+
+\subsection{The raised trace}
+
+The order-zero component $c_{\bm 0}=\Tr\rho_W$ is raised into
+$\tfrac14\partial_P\Tr\rho_W\sum_{ij}\partial_R\HH_{ij}\He_{\e_i+\e_j}$.  For any
+Hermitian matrix $a$ with real form $\mathbb A$, Eq.~\eqref{eq:Pi-w} gives
+$z^{\mathsf T}\mathbb Az=2\sum_{\lambda\lambda'}a_{\lambda\lambda'}w_\lambda^*w_{\lambda'}
+=\sum_{\lambda\lambda'}\Pi_{\lambda\lambda'}a_{\lambda'\lambda}+\Tr a$, and
+$\Tr\mathbb A=2\Tr a$, so that
+\begin{equation}
+\sum_{ij}\mathbb A_{ij}\He_{\e_i+\e_j}
+=\sum_{ij}\mathbb A_{ij}(z_iz_j-\delta_{ij})
+=\sum_{\lambda\lambda'}\Pi_{\lambda\lambda'}\,a_{\lambda'\lambda}-\Tr a .
+\label{eq:quadratic-identity}
+\end{equation}
+With $a=\partial_Rh$ the raised trace is
+\begin{equation}
+\frac14\,\partial_P\Tr\rho_W\Bigl[\sum_{\lambda\lambda'}\Pi_{\lambda\lambda'}
+\bigl(\partial_Rh\bigr)_{\lambda'\lambda}-\Tr\partial_Rh\Bigr].
+\label{eq:raised-trace}
+\end{equation}
+In the traceless convention $\Tr\partial_R\bh=0$ and the term is the physical
+density whose density matrix is $\tfrac14(\partial_R\bh)\,\partial_P\Tr\rho_W$,
+\Meq{eq:inframe}.  Kelly \emph{et al.} obtained this matrix element in
+Eq.~(B8) of Ref.~\onlinecite{kelly2012}.  In the Hermite expansion it comes
+from raising the order-zero component.  In the untraced convention the term is the physical density
+of $\tfrac14(\partial_Rh)\,\partial_P\Tr\rho_W$ minus
+$\tfrac14\Tr(\partial_Rh)\,\partial_P\Tr\rho_W$ times the Gaussian itself.  The
+Gaussian alone is not a physical density: every physical density with a
+nonzero trace carries second-order components with it,
+Eq.~\eqref{eq:Pi-hermite}.  The Gaussian component is invisible to the readout
+of observables (Sec.~\ref{sec:S1}) but is raised again by $i\cL_m^{\PB}$ at
+later times.  The two conventions therefore give different Poisson bracket
+approximations with different errors within the physical sector, which is why
+the convention has to be stated with every PBME result.
+
+\subsection{The fourth-order defect}
+
+The second-order components of a physical amplitude are
+$\sum_{\lambda\lambda'}\wick{\Pi^{(2)}_{\lambda\lambda'}}\rho_W^{\lambda'\lambda}$,
+since $\Pi_{\lambda\lambda'}=\wick{\Pi^{(2)}_{\lambda\lambda'}}+\delta_{\lambda\lambda'}$
+by Eq.~\eqref{eq:Pi-hermite}.  For $|\n|=2$ the raised function is
+$\He_{\n+\e_i+\e_j}=\wick{z^{\n}z_iz_j}$, so the fourth-order part of the PBME
+deviation is the Hermite-ordered product $\wick{q^{(4)}}$ of
+\Meq{eq:quartic}.  The plain product $q^{(4)}$ differs from it by terms of
+orders zero and two, which are not orthogonal to $\cV_2$; for $N=2$ its
+monomial expansion has $\symTermsTop$ terms, that of $\wick{q^{(4)}}$
+$\symTermsHerm$.  For generic $h$ and $\rho_W$ the defect occupies
+$\nQuarticModes$ of the $\symOrderFourTotal$ Hermite functions of order four,
+for real symmetric and complex Hermitian $h$ alike.  Each component is
+bilinear in $\partial_R\HH$ and $\partial_P\rho_W$.  Under repeated
+application of $i\cL_m^{\PB}$ the highest order reached from a physical
+density is $2+2k$ after $k$ applications, verified for $k\le\symPowers$,
+while under $i\cL_m$ it stays at two.
+
+The defect rate of \Meq{eq:D4} uses the norm of \Meq{eq:eps}, which is the
+norm of the amplitude in $L^2(\varphi\,dz\,dR\,dP)$.  Since $i\cL_m$
+keeps a physical density in $\cV_2$, $(\mathsf 1-\mathsf P_2)q_{\PB}$ equals the
+fourth-order part of the deviation, $\wick{q^{(4)}}$, and is evaluated from
+the $\nQuarticModes$ Hermite coefficients of that polynomial, each a bilinear
+form in $\partial_R\bh$ and $\partial_P\rho_W$ computed on the grid.
+
+% =====================================================================
+\section{Computer-algebra verification}
+\label{sec:S5}
+% =====================================================================
+
+The statements of Sec.~\Mref{sec:theory} were checked by exact computer
+algebra with arbitrary functions $h(R)$, $V_b(R)$ and $\rho_W(R,P)$, so each
+check is a proof for the stated number of states and bath coordinates and not a
+numerical test.  Densities are represented as the Gaussian times a polynomial
+amplitude, the operators are built from their definitions (the Poisson bracket
+in $(r,p,R,P)$ and $i\cL_m'$ with the coefficient $\hbar/8$), Hermite coefficients are
+extracted by exact peeling of the highest order, and every comparison is a
+test for an exact zero.  Table~\ref{tab:symbolic} lists the checks; all
+passed.  The scripts are part of the deposited data.
+
+\begin{table*}
+\footnotesize
+\caption{\label{tab:symbolic}Computer-algebra checks.  $N$: number of subsystem
+states; $N_b$: number of bath coordinates; ``real'' and ``complex'': real
+symmetric and complex Hermitian $h$; ``both conventions'': traceless and
+untraced.}
+\begin{ruledtabular}
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.52\textwidth}>{\raggedright\arraybackslash}p{0.29\textwidth}>{\raggedright\arraybackslash}p{0.12\textwidth}}
+Statement & Cases & Outcome\\
+\colrule
+Eq.~(\Mref{eq:mqcle-full}) on $\rho^{\rm phys}$ reproduces Eq.~(\Mref{eq:qcle}) in every matrix element &
+$N=2,3$, $N_b=1$; $N=2$, $N_b=2$; real and complex; both conventions & exact zero\\
+Real-symmetric form of $i\cL_m'$ with complex $h$ & $N=2$ & fails, as it must\\
+Mixed convention ($h$ in $H_m$, $\bh$ in $i\cL_m'$) & $N=2$ & closure lost\\
+Normalization, Eq.~\eqref{eq:wick-norm}, and $H_m-P^2/(2M)-V_b=\sum h_{\lambda\lambda'}(\hat a^\dagger_\lambda\hat a_{\lambda'})_W$ &
+$N=2$; real and complex & exact\\
+Hermite orders of the image of $\rho^{\rm phys}$: $i\cL_m$ $\{0,2\}$; $i\cL_m^{\PB}$ $\{0,2,4\}$; $i\cL_m'$ alone $\{2,4\}$ although its polynomial degrees are $\{0,2,4\}$ &
+$N=2,3$, $N_b=1,2$; real and complex & as stated\\
+Repeated application: highest degree $2,2,2$ (exact) and $4,6,8$ (Poisson bracket) &
+$N=2$, $1$ to $\symPowers$ applications & as stated\\
+Every $\cV_K$ invariant under $i\cL_m$; $i\cL_m^{\PB}$ raises each basis function by exactly two &
+all $\symVkCount$ Hermite functions of orders $0$ to $\symVkMax$, $N=2$ & as stated\\
+Image of $\rho^{\rm phys}$ in the physical sector: $i\cL_m$ yes, $i\cL_m^{\PB}$ no &
+$N=2,3$, $N_b=1,2$; real and complex & as stated\\
+Eqs.~(\Mref{eq:raise}), (\Mref{eq:force-split}) and (\Mref{eq:T}) &
+all $|\n|\le\symIdOrder$, $N=2$: $\symIdCases$ cases of $(\n,i,j)$ & exact\\
+$-i\cL_m$ on $c(R,P)\varphi\He_{\n}$ equals Eqs.~(\Mref{eq:coeff})--(\Mref{eq:RG}); $-i\cL_m^{\PB}$ alone equals Eq.~(\Mref{eq:PBcoeff}) &
+all $\symOpBasis$ functions with $|\n|\le\symOpOrder$, $N=2$; real and complex & exact\\
+PBME deviation on $\rho^{\rm phys}$: orders $\{2,4\}$; order two is Eq.~(\Mref{eq:inframe}) (traceless) or Eq.~\eqref{eq:raised-trace} (untraced); order four is $\wick{q^{(4)}}$, occupying $\nQuarticModes$ of $\symOrderFourTotal$ functions; $q^{(4)}\ne\wick{q^{(4)}}$ &
+$N=2$; real and complex; both conventions & as stated\\
+\end{tabular}
+\end{ruledtabular}
+\par\smallskip{\footnotesize Alt text: a table of eleven symbolic checks with the cases covered and the outcome
+of each.}
+\end{table*}
+
+The sparse matrices of the production code were also checked against
+\Meq{eq:force-split} in the basis of all even orders up to four, in which the
+coupling pattern of Fig.~\Mref{fig:ladder}(b) is drawn: the product with
+$z_iz_j-\delta_{ij}$ equals $\mathsf T^{ij}$ plus the raising matrix
+$\mathsf U^{ij}$ element by element.
+
+% =====================================================================
+\section{Numerical methods and convergence}
+\label{sec:S6}
+% =====================================================================
+
+\subsection{Common setting}
+
+Atomic units are used throughout.  The initial partial Wigner function is
+\begin{equation}
+\rho_W^{\lambda\lambda'}(R,P,0)=\delta_{\lambda1}\delta_{\lambda'1}\,
+\frac{1}{\pi\hbar}\exp\Bigl[-\frac{(R-R_0)^2}{2\sigma_R^2}
+-\frac{(P-P_0)^2}{2\sigma_P^2}\Bigr],\qquad \sigma_P=\frac{\hbar}{2\sigma_R},
+\label{eq:rho0}
+\end{equation}
+the Wigner function of the minimum-uncertainty packet of the main text.  All
+phase-space calculations use uniform periodic grids in $R$ and $P$,
+derivatives by fast Fourier transform with the Nyquist component removed, and
+the rectangle rule for integrals.  The grids of the Hermite-coefficient propagation
+and of the Strang solver place nodes at $R_{\min}+i\Delta R$, those of the
+four-field solver at cell centres.  Where fields are compared point by point
+(Sec.~\ref{sec:S7-phase}), the four-field solution is first moved onto the
+nodes of the Hermite-coefficient propagation by an exact Fourier translation.
+
+\subsection{Hermite-coefficient propagation}
+
+Table~\ref{tab:params} lists, for each incident momentum, the initial width,
+the final time, the bath grid and box, the number of exponential substeps and
+the wall time.
+
+\begin{table*}[t]
+\caption{\label{tab:params}Parameters of the Hermite-coefficient propagation for the dual avoided crossing: initial
+width, final time, bath grid and box, number of exponential substeps and wall
+time on one workstation.}
+\begin{ruledtabular}
+\begin{tabular}{rrrcccrr}
+$P_0$ & $\sigma_R$ & $T$ & $n_R\times n_P$ & $R$ range & $P$ range & substeps & wall time (h)\\
+\colrule
+10  & $\sigRPTen$ & $\TTPTen$ & $\ghGridPTen$ & $\ghRboxPTen$ & $\ghPboxPTen$ & $\ghSubstepsPTen$ & $\ghHoursPTen$\\
+20  & $\sigRPTwenty$ & $\TTPTwenty$ & $\ghGridPTwenty$ & $\ghRboxPTwenty$ & $\ghPboxPTwenty$ & $\ghSubstepsPTwenty$ & $\ghHoursPTwenty$\\
+30  & $\sigRPThirty$ & $\TTPThirty$ & $\ghGridPThirty$ & $\ghRboxPThirty$ & $\ghPboxPThirty$ & $\ghSubstepsPThirty$ & $\ghHoursPThirty$\\
+40  & $\sigRPForty$ & $\TTPForty$ & $\ghGridPForty$ & $\ghRboxPForty$ & $\ghPboxPForty$ & $\ghSubstepsPForty$ & $\ghHoursPForty$\\
+70  & $\sigRPSeventy$ & $\TTPSeventy$ & $\ghGridPSeventy$ & $\ghRboxPSeventy$ & $\ghPboxPSeventy$ & $\ghSubstepsPSeventy$ & $\ghHoursPSeventy$\\
+100 & $\sigRPOneHundred$ & $\TTPOneHundred$ & $\ghGridPOneHundred$ & $\ghRboxPOneHundred$ & $\ghPboxPOneHundred$ & $\ghSubstepsPOneHundred$ & $\ghHoursPOneHundred$\\
+\end{tabular}
+\end{ruledtabular}
+\par\smallskip{\footnotesize Alt text: a table of the initial width, final time, grid, box, number of exponential
+substeps and wall time of the Hermite-coefficient propagation for six initial
+momenta; the lowest momentum needs the largest grid, the most substeps and by
+far the longest run.}
+\end{table*}
+
+The semi-discrete operator $\mathbb L$ on the right-hand side of \Meq{eq:coeff}
+is applied without
+forming a matrix: $\mathsf R(R)$ and $\mathsf G(R)$ are $11\times11$ matrices
+built once at each grid point $R$, and the derivatives are applied by Fourier
+transform.  A substep of length $\tau$ replaces the state $v$ by
+$\beta V_me^{\tau H_m}\bm e_1$, where $\beta=\|v\|$, the columns of $V_m$ span
+the Krylov space $\{v,\mathbb Lv,\dots,\mathbb L^{m-1}v\}$ and $H_m$ is the
+Arnoldi Hessenberg matrix.\cite{saad1992,hochbruck1997}  In our implementation,
+the Arnoldi process uses classical Gram--Schmidt orthogonalization and a second
+pass when the first loses more than a factor $\sqrt2$ in norm.  The
+substep is accepted when the endpoint Arnoldi residual norm,\cite{botchev2013}
+$\beta\,h_{m+1,m}\,|(e^{\tau H_m})_{m1}|$, is below $\krylovTol\,\beta$;
+otherwise $\tau$ is reduced by the factor
+$\max\{0.2,\;0.9\,(\krylovTol\,\beta/{\rm err})^{1/m}\}$ and the estimate
+repeated with the same basis.  We use the residual to choose the substep and
+check the propagation error independently with the Runge--Kutta calculation
+below.  After an accepted substep $\tau$ may grow by at
+most a factor of five.  A breakdown of the Arnoldi process makes the substep
+exact.  The subspace dimension, $m=12$ ($8$ at $P_0=10$), is limited by the
+memory needed for $m+1$ copies of the state, not by accuracy.
+
+As an independent check of the propagator, the same semi-discrete equations
+were integrated with the classical fourth-order Runge--Kutta method at a
+sequence of time steps, at $P_0=40$ up to $t=\ghRkT$ on a $\ghRkGrid$ grid.
+The Runge--Kutta solution converges to the exponential propagation at order
+$\ghRkOrder$, and at the smallest time step, $\ghRkDt$, the two differ by
+$\ghRkErr$ relative to the norm of the full coefficient state.
+
+\subsection{Four-field solver of the subsystem QCLE}
+
+With $A=\rho_W^{11}$, $C=\rho_W^{22}$, $\rho_W^{12}=b_R+ib_I$, $V=V_b\one+h$
+and $V_0'=\tfrac12(\partial_RV_{11}+\partial_RV_{22})$, \Meq{eq:qcle} for real
+symmetric $h$ reads
+\begin{equation}
+\begin{aligned}
+\partial_tA&=-\frac PM\partial_RA+\partial_RV_{11}\,\partial_PA
++\partial_RV_{12}\,\partial_Pb_R-\frac{2h_{12}}{\hbar}\,b_I,\\
+\partial_tC&=-\frac PM\partial_RC+\partial_RV_{22}\,\partial_PC
++\partial_RV_{12}\,\partial_Pb_R+\frac{2h_{12}}{\hbar}\,b_I,\\
+\partial_tb_R&=-\frac PM\partial_Rb_R+V_0'\,\partial_Pb_R
++\frac12\partial_RV_{12}\,\partial_P(A+C)+\frac{h_{11}-h_{22}}{\hbar}\,b_I,\\
+\partial_tb_I&=-\frac PM\partial_Rb_I+V_0'\,\partial_Pb_I
++\frac{h_{12}(A-C)-(h_{11}-h_{22})\,b_R}{\hbar}.
+\end{aligned}
+\label{eq:fourfield}
+\end{equation}
+These four real fields are advanced with the classical fourth-order
+Runge--Kutta method.  It is a separate code that uses neither the right-hand side nor the
+propagator of the other two solvers; on a common grid its right-hand side
+agrees with the subsystem-QCLE operator of the Strang code to round-off.  The time step is below the stability limit set by the largest
+advection and force frequencies of the grid: $\gridDtSmall$ at
+$P_0=\gridDtSmallList$ and $\gridDtLarge$ otherwise.  It uses the grids of
+Table~\ref{tab:params}, except at $P_0=10$, where it was run on a grid
+coarser by two in each direction.  Table~\ref{tab:convergence} lists the
+changes of $\rho^{22}(T)$ under halving of its time step and of its grid
+resolution.
+
+\emph{Limits at $P_0=10$ and $100$.}  In the paper the four-field solution
+serves only as a cross-check of the other two solvers, because at two momenta
+it does not meet the criteria we apply to a reference.  At $P_0=10$, on its
+coarser grid, the density within one cell of the edges of the box reaches
+$\revRkTenBR$ in $R$ and $\revRkTenBP$ in $P$, and the energy is conserved
+only to $\revRkTenEnergy$; a further coarsening changes $\rho^{22}(T)$ by
+$\gridCoarsePTen$ (Table~\ref{tab:convergence}).  On the production grid of
+Table~\ref{tab:params} the Strang solution has edge masses of
+$\revStrangTenBR$ in $R$ and $\revStrangTenBP$ in $P$; we take these masses
+as bounds on the error that the finite box causes in a population, and they
+enter the bound $u_{\rm ref}$ of Sec.~\ref{sec:S6-summary}.  At $P_0=100$ the
+four-field solution passes every check except the measured order of
+convergence in the time step.  Halving the time step changes $\rho^{22}(T)$ only at the
+level of round-off (Table~\ref{tab:convergence}), so that the measured order,
+$\revRkHundredOrder$, carries no information about the scheme; the edge
+masses are below $\revRkHundredBmax$.  No calculation was repeated for this
+revision.
+Figure~\ref{fig:S-populations-rk4} shows the populations of
+Fig.~\Mref{fig:populations} with the four-field solution added.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.74\textwidth]{figures/si_rk4/paper_fig3_populations.pdf}
+\caption{\label{fig:S-populations-rk4}Populations against time for the six
+incident momenta, as in Fig.~\Mref{fig:populations} but with the four-field
+Runge--Kutta solution and without PF-CCT: diabatic states (upper panels),
+adiabatic states (middle panels) and the deviation of $\rho^{22}$ from the
+quantum result (lower panels).  Full quantum dynamics (black line); QCLE from
+the Hermite-coefficient propagation (circles), from the four-field
+Runge--Kutta solver (squares) and from the Strang splitting (triangles);
+projected-density PBME (thick line, with a band of two standard errors);
+focused PBME (dash-dotted line).  At $P_0=10$ the four-field solution was
+computed on a grid coarser by two in each direction.}
+\par\smallskip{\footnotesize Alt text: six blocks of three panels, one per initial momentum, showing diabatic and
+adiabatic populations against time and the deviation of the state-2 population
+from quantum dynamics; the three QCLE solutions lie on top of one another, and
+the projected-density PBME deviates most from the quantum result.}
+\end{figure*}
+
+\subsection{Strang splitting}
+
+The Strang solver splits \Meq{eq:qcle} into the bath advection
+$-(P/M)\partial_R$, diagonal in the Fourier variable $k_R$ at fixed $P$, and
+the combined electronic and force terms, diagonal in $k_P$ at fixed $R$.  In
+the second, with $\partial_P\to ik_P$,
+\begin{equation}
+\partial_t\hat\rho=-i\mathsf A\hat\rho+i\hat\rho\,\mathsf B,\qquad
+\mathsf A=\frac{h}{\hbar}+\frac{k_P}{2}F,\quad
+\mathsf B=\frac{h}{\hbar}-\frac{k_P}{2}F,
+\label{eq:strang}
+\end{equation}
+with $F=-\partial_R(V_b\one+h)$, and the exact solution is
+$\hat\rho(t)=e^{-i\mathsf At}\hat\rho(0)e^{i\mathsf Bt}$ with $\mathsf A$ and
+$\mathsf B$ real symmetric.  Both sub-flows are therefore integrated exactly;
+every factor is unitary, so the scheme is stable at any time step, conserves the
+trace ($\mathsf A=\mathsf B$ at $k_P=0$) and preserves Hermiticity.  The only
+error is that of the splitting, of second order in the time step.  At the time step
+$0.5$ its maximum deviation over time from the four-field solution falls by
+factors between $\strangHalveMin$ and $\strangHalveMax$ when the time step is
+halved [Fig.~\ref{fig:convergence}(a)].  At $P_0=10$ the two were compared on
+the coarser grid of the four-field solver, where they differ by
+$\strangLinfPTen$ whether the Strang time step is $0.5$ or $0.25$; this difference
+is set by the grid and does not resolve the splitting error.
+
+\subsection{Full quantum reference}
+
+The two-component wave function is propagated by the split-operator
+method,\cite{feit1982} using a Fourier grid representation.\cite{kosloff1983}
+Half time steps of the kinetic energy in
+momentum space surround a full time step of the electronic propagator, obtained at
+each grid point from the eigenvectors of $h(R)$.  Production runs use
+$\qNRProdLow$ grid points ($\qNRProdHigh$ for $P_0\ge70$) and the time step
+$\qDtProd$.  Halving the time step twice gives the observed order of the splitting,
+between $\qOrderMin$ and $\qOrderMax$, and a Richardson estimate of the error
+remaining at the finest time step; separate runs double the grid density and
+enlarge the box.  The value used as the reference comes from a run that
+combines all three refinements, with $\qNRRefLow$ grid points
+($\qNRRefHigh$ for $P_0\ge70$) and the time step $\qDtRef$; its uncertainty
+is the largest of the Richardson estimate and the two spatial changes
+(Table~\ref{tab:convergence}).  The
+norm is conserved to $\qNormDrift$.  Adiabatic populations are obtained by
+projecting the wave function on the eigenvectors of $h(R)$ at each grid point.
+
+\subsection{PBME estimators}
+
+\emph{Projected density.}  For the initial state $\lambda=1$ the physical
+density is $\phi\,\Pi_{11}\,\rho_W^{11}(R,P,0)$, with
+$\Pi_{11}=2|w_1|^2-1$ by Eq.~\eqref{eq:Pi-w}.  Under $\varphi$, $u=|w_1|^2$ is
+exponentially distributed with unit mean, so
+$Z=\langle|\Pi_{11}|\rangle=\int_0^\infty du\,e^{-u}|2u-1|=4e^{-1/2}-1$.  Mapping
+variables are drawn from $\varphi|\Pi_{11}|/Z$ and bath variables from
+$\rho_W^{11}(R,P,0)$, and sample $s$ carries the weight
+$Z\,{\rm sgn}\,\Pi_{11}(x_s)$; a fraction
+$(2e^{-1/2}-1)/Z=0.149$ of the samples carries a negative weight, as found in
+the calculations ($\pbNegFrac$).  Each sample is propagated with Hamilton's
+equations for $H_m$ by a symmetric time step: half a time step of the bath momentum
+under $-\partial_RH_m$, half a time step of the bath coordinate, the exact rotation
+of the mapping variables at fixed $R$, and the same two half time steps in reverse
+order.  The time step is reversible to round-off.
+
+The PBME value of $\int dR\,dP\,\rho_W^{k'k}(t)$ is the phase-space average of
+$(\hat a^\dagger_k\hat a_{k'})_W$ over the PBME density, which at $t=0$ equals
+it by Eq.~\eqref{eq:wick-norm}.  Because Hamiltonian flow conserves
+phase-space volume, it is estimated without bias by
+\begin{equation}
+\hat\rho^{k'k}(t)=\frac{Z}{N_s}\sum_{s=1}^{N_s}{\rm sgn}\,\Pi_{11}\bigl(x_s(0)\bigr)\,
+\bigl(\hat a^\dagger_k\hat a_{k'}\bigr)_W\bigl(x_s(t)\bigr).
+\label{eq:estimator}
+\end{equation}
+The weights are not renormalized by their sample sum, which would introduce a
+finite-sample bias.  The control variate
+$\hat\rho(t)-\hat\rho(0)+\rho(0)$, with $\rho(0)$ the exact initial density
+matrix, is also unbiased and has a smaller variance.
+
+\emph{Statistics.}  The samples are divided into blocks of $\pbBlockSize$;
+the quoted standard error is that of the mean over the $\pbNBlocks$ blocks
+($\pbNBlocksMin$ at $P_0=20$).  The blocks are generated in \numword{\pbNSeeds}
+(\numword{\pbNSeedsMin}) independently seeded groups, and the standard error computed
+from the scatter between the groups is between $\semRatioMin$ and
+$\semRatioMax$ times the block value, as expected of an estimate with so few
+groups.  Computed from nested subsets of four or more blocks, the block
+standard error decreases with the number of samples $N$ with log--log slopes
+between $\pbSlopeMin$ and $\pbSlopeMax$ [Fig.~\ref{fig:convergence}(c)].  At
+$P_0=40$, with $\pbDtSamples$ trajectories run from the same initial
+ensemble at the time steps $0.5$, $0.25$ and $0.125$, the observed order of
+convergence in the time step is $\pbDtOrder$ and halving the production time step changes $\rho^{22}(T)$ by
+$\pbDtChange$, a fraction $\pbDtOverSem$ of the standard error of the
+production estimate.
+
+\emph{Time step at every incident momentum.}  The test was repeated at each
+momentum with the production ensembles, rerun from the same initial
+conditions with half the time step.  We compare the upper 95\% bound of the
+change, $|d|+1.96\,s_d$, where $s_d$ is the standard error of the paired
+difference, with the standard error $s$ of the production estimate, and
+require a ratio below $0.1$.  At $t=T$ the ratio is $\revPbDtTwentyRatio$,
+$\revPbDtThirtyRatio$, $\revPbDtFortyRatio$, $\revPbDtSeventyRatio$ and
+$\revPbDtOneHundredRatio$ at $P_0=20$, $30$, $40$, $70$ and $100$.  At
+$P_0=10$, where the packet stays longest in the interaction region, the time step
+$0.5$ of the original calculation gives $|d|=\revPbTenConeD$ with
+$s_d=\revPbTenConeSe$, a ratio of $\revPbTenConeRatio$ against
+$s=\revPbTenConeSEprod$; the criterion holds at $\revPbTenConeFrac\%$ of the
+recorded instants.  The change is smaller than its own statistical
+uncertainty, but the criterion is not met, and the paper therefore uses the
+time step $0.125$ at $P_0=10$.  The Richardson estimate of the remaining time-step error,
+from the runs at $0.25$ and $0.125$, is at most $\revPbTenCtwoB$ over all
+recorded instants, or $\revPbTenCtwoRatio$ of the standard error.  The final
+values of Table~\Mref{tab:results} at $P_0=10$ are the same, at the precision
+shown, for the time steps $0.5$ and $0.125$.
+
+\emph{Focused sampling.}  Each mapping oscillator starts on the circle
+$r_\lambda^2+p_\lambda^2=\hbar(2\delta_{\lambda1}+1)$ with an independent
+uniform phase, the bath variables are drawn from Eq.~\eqref{eq:rho0}, and the
+density matrix is read out with the symbols $(\hat a^\dagger_k\hat a_{k'})_W$;
+the population symbols equal $\delta_{k1}$ on the initial
+circles.\cite{bonella2003}  The same trajectory integrator is used.  The
+adiabatic populations and the coherence of this ensemble were obtained by
+propagating it a second time from the same seed, which reproduces its
+diabatic populations to within $\focReproMax$.
+
+\subsection{Summary of numerical uncertainties}
+\label{sec:S6-summary}
+
+Table~\ref{tab:convergence} collects the refinement tests, and
+Fig.~\ref{fig:convergence}(b) shows them graphically.  The first two columns
+give the difference in $\rho^{22}$ between the Hermite-coefficient propagation and the
+four-field (RK4) solution on a common grid, at $t=T$ and as the largest
+difference over the instants recorded by both.  The next two give the change
+of the RK4 value at $T$ when its time step is halved and when its grid is coarsened
+by two in each direction, and the two after them the largest difference over
+time between the Strang and RK4 solutions at the time steps $0.5$ and $0.25$.  The
+last two are the adopted uncertainties, $u_{\rm QCLE}$ of the QCLE value and
+$u_{\rm quantum}$ of the quantum reference.  Changes near $10^{-16}$ are at the
+level of round-off.
+
+For $P_0\ge20$ we take as $u_{\rm QCLE}$ the largest of three numbers: the
+difference at $T$ between the Hermite-coefficient propagation and the four-field
+solver on their common grid, and the changes of the four-field value under
+halving of its time step, at most $\gridDtHalfMax$, and of its grid resolution, at
+most $\gridSpatialMax$.  Because the grid is common to both solvers, the last
+test also resolves the grid of the Hermite-coefficient propagation.  The resulting
+$u_{\rm QCLE}$ is at most $\numUncHigh$, and the quantum reference is uncertain
+by at most $\qUncMax$; both lie far below the physical differences
+$E_{\rm QCLE}$ and $E_{\rm PBME}$.
+
+At $P_0=10$ the slow packet spends a long time in the interaction region, the
+state-$2$ component develops fine structure in momentum, and the calculation
+is correspondingly demanding.  On the $\ghGridPTen$ grid of the coefficient
+propagation, a fraction of at most $\pTenBoundary$ of the density comes within
+one cell of the edge of the box, against $\pTenBoundaryCoarse$ on a grid
+coarser by two in each direction; the change of $\rho^{22}$ between the two
+grids, computed with the Strang solver, is at most $\numUncPTen$ over the
+whole propagation.  We take this as $u_{\rm QCLE}$ at $P_0=10$; $E_{\rm QCLE}$
+exceeds it by a factor $\qcleOverNumPTen$.
+The four-field solver was run at $P_0=10$ only on the coarser grid, where it
+differs from the Strang solution by $\strangLinfPTen$, and on a grid coarser
+still by two its result changes by $\gridCoarsePTen$.  Its differences from
+the Hermite-coefficient propagation in Table~\ref{tab:convergence} compare solutions
+on different grids; they are not a test of the solvers and are not shown in
+Fig.~\Mref{fig:numerics}(b).
+
+\emph{A bound that does not use the four-field solver.}  The
+Hermite-coefficient propagation and the Strang solver share the phase-space
+grid but neither the representation of the density nor the propagator.  We
+therefore also use the bound $u_{\rm ref}$, defined as the largest difference
+between the two solutions in $\rho^{22}$ and in the upper adiabatic
+population at their common instants, plus the edge masses of the Strang
+solution in $R$ and in $P$.  It is $\revUrefTen$, $\revUrefTwenty$,
+$\revUrefThirty$, $\revUrefForty$, $\revUrefSeventy$ and $\revUrefOneHundred$
+at $P_0=10$, $20$, $30$, $40$, $70$ and $100$; at $P_0=70$ the two solutions
+share only two recorded instants.  The bound is larger than $u_{\rm QCLE}$
+but remains far below every difference discussed in the paper, and the
+Hermite-coefficient propagation passes all of its own checks at every
+momentum.  Section~\ref{sec:S11} shows that none of the accuracy categories
+of the closure-corrected trajectories changes when $u_{\rm ref}$ is used as
+the uncertainty of the reference.
+
+\begin{table*}
+\footnotesize
+\caption{\label{tab:convergence}Numerical accuracy of the final population
+$\rho^{22}(T)$: differences between the solvers of the subsystem QCLE, changes
+under refinement, and the adopted uncertainties (Sec.~\ref{sec:S6-summary}).
+Dashes: test not performed.}
+\begin{ruledtabular}
+\begin{tabular}{rllllllll}
+ & \multicolumn{2}{c}{coefficients $-$ RK4} & \multicolumn{2}{c}{RK4 refinement}
+ & \multicolumn{2}{c}{Strang $-$ RK4} & & \\
+\cline{2-3}\cline{4-5}\cline{6-7}
+$P_0$ & $t=T$ & all $t$ & $\Delta t/2$ & grid$/2$ & $\Delta t=0.5$ &
+$\Delta t=0.25$ & $u_{\rm QCLE}$ & $u_{\rm quantum}$\\
+\colrule
+10  & ${\eGridPTen}^{a}$ & ${\eGridMaxPTen}^{a}$ & -- & ${\gridCoarsePTen}^{a}$ & ${\strangLinfPTen}^{a}$ & ${\strangLinfHalfPTen}^{a}$ & ${\numUncPTen}^{b}$ & $\qUncPTen$\\
+20  & $\eGridPTwenty$ & $\eGridMaxPTwenty$ & $\gridDtHalfPTwenty$ & $\gridSpatialPTwenty$ & $\strangLinfPTwenty$ & $\strangLinfHalfPTwenty$ & $\numUncPTwenty$ & $\qUncPTwenty$\\
+30  & $\eGridPThirty$ & $\eGridMaxPThirty$ & $\gridDtHalfPThirty$ & $\gridSpatialPThirty$ & $\strangLinfPThirty$ & $\strangLinfHalfPThirty$ & $\numUncPThirty$ & $\qUncPThirty$\\
+40  & $\eGridPForty$ & $\eGridMaxPForty$ & $\gridDtHalfPForty$ & $\gridSpatialPForty$ & $\strangLinfPForty$ & $\strangLinfHalfPForty$ & $\numUncPForty$ & $\qUncPForty$\\
+70  & $\eGridPSeventy$ & $\eGridMaxPSeventy$ & $\gridDtHalfPSeventy$ & $\gridSpatialPSeventy$ & $\strangLinfPSeventy$ & $\strangLinfHalfPSeventy$ & $\numUncPSeventy$ & $\qUncPSeventy$\\
+100 & $\eGridPOneHundred$ & $\eGridMaxPOneHundred$ & $\gridDtHalfPOneHundred$ & $\gridSpatialPOneHundred$ & $\strangLinfPOneHundred$ & $\strangLinfHalfPOneHundred$ & $\numUncPOneHundred$ & $\qUncPOneHundred$\\
+\end{tabular}
+\end{ruledtabular}
+\raggedright
+$^{a}$Four-field solver on a grid coarser by two in each direction than that
+of Table~\ref{tab:params}.  The coefficients $-$ RK4 entries compare
+solutions on different grids and are not shown in Fig.~\Mref{fig:numerics}(b);
+the Strang $-$ RK4 entries are computed on the coarser grid; the grid$/2$ test
+coarsens it by two again.\\
+$^{b}$Change of the Strang solution between the grid of
+Table~\ref{tab:params} and one coarser by two in each direction, largest over
+time.
+\par\smallskip{\footnotesize Alt text: a table of solver differences, refinement changes and adopted
+uncertainties for six initial momenta.}
+\end{table*}
+
+\begin{figure*}
+\centering
+\includegraphics[width=\textwidth]{figures/paper_figS_convergence.pdf}
+\caption{\label{fig:convergence}Convergence of the reference calculations and of the
+estimators.  (a) Largest difference over time between the Strang and RK4
+solutions at two time steps.  (b) Changes of $\rho^{22}(T)$ in the tests of
+Table~\ref{tab:convergence}.  (c) Standard error of the projected-density
+PBME estimate of $\rho^{22}(T)$ against the number of trajectories.  (d)
+Relative error of a kernel estimate of $\partial_P\rho_W$ from $N$ samples;
+lines: $N^{-1/4}$ and $N^{-1/2}$.}
+\par\smallskip{\footnotesize Alt text: four log--log panels showing a factor-four drop of the Strang error on
+halving the time step, refinement changes far below the physical errors,
+statistical errors falling as the inverse square root of the sample size, and
+a slowly decreasing error of the kernel gradient estimate.}
+\end{figure*}
+
+% =====================================================================
+\section{Additional results}
+\label{sec:S7}
+% =====================================================================
+
+\subsection{Closure in enlarged bases}
+
+The closure test of Sec.~\Mref{sec:closure-results} propagates the
+Hermite-coefficient equations at $P_0=\clPZero$ on a $\clGrid$ grid in the basis of
+all even orders up to four ($\clModes$ modes) from the physical initial data
+of Eq.~\eqref{eq:rho0}.  Figure~\ref{fig:closure} shows the content of each
+order, $E_k=\sum_{|\n|=k}\int dR\,dP\,|c_{\n}|^2$.  The order-four content is
+zero to the last bit at every recorded time while the order-zero content
+changes as the packet splits at the crossing.  In the control run every
+order-four coefficient starts as the Gaussian packet of
+Eq.~\eqref{eq:rho0} centred in the interaction region at $R=0$,
+multiplied by an independent random amplitude;
+this gives $E_4=\clCtlEFour$ and $E_2=0$ at $t=0$, and $E_2=\clCtlETwo$ at
+$t=\clCtlT$.  The parity test uses the basis of all orders up to three
+($\parModes$ modes, $\parModesOdd$ of odd order) in the same way: the odd
+content stays exactly zero for physical data, and in the control run odd data
+with $E_{\rm odd}=\parCtlEOdd$ evolve to $E_{\rm odd}=\parCtlEOddFinal$ at
+$t=\clCtlT$ without any even content having appeared.
+
+\begin{figure}
+\centering
+\includegraphics[width=0.55\textwidth]{figures/paper_figS_closure.pdf}
+\caption{\label{fig:closure}Content of each Hermite order in the propagation of
+physical initial data at $P_0=\clPZero$: even orders up to four, and odd
+orders in the basis of all orders up to three.}
+\par\smallskip{\footnotesize Alt text: a line plot against time in which the order-zero and order-two contents
+are positive and the order-four and odd contents are zero throughout.}
+\end{figure}
+
+\subsection{Phase-space densities}
+\label{sec:S7-phase}
+
+We compare the densities through the negative volume
+$N_a=\int dR\,dP\,\max(-\rho_W^{aa},0)$ of each diagonal density and the
+distance $D_a=\int dP\,|n_a(P)-n_a^{\rm quantum}(P)|/\rho^{aa}_{\rm quantum}(T)$
+between the momentum distributions $n_a(P)=\int dR\,\rho_W^{aa}$; the fields
+and the measures are described in detail below.
+
+The populations are integrals over phase space, and their agreement does not
+imply that the densities agree.  Figure~\ref{fig:S-phasespace} compares the
+diagonal densities at $t=T$ for $P_0=20$ and $30$; the other regimes are
+shown in Fig.~\ref{fig:phase-high}, and $P_0=10$ is omitted because its terminal fields are not
+resolved on the grid.  The colour scale of each column is set by the larger of
+the quantum and QCLE maxima, and the PBME momentum distributions are shown
+with two standard errors.  In the exact result each diagonal density is a single
+packet, sheared by free flight.  On state $2$, whose asymptotic energy is
+higher by $E_0$, a component of incident momentum $p$ leaves with the momentum
+$(p^2-2ME_0)^{1/2}$; at the incident momentum $P_0$ the loss is
+$\Delta P=P_0-(P_0^2-2ME_0)^{1/2}$, and in units of the momentum width
+$\Delta P/\sigma_P$ is $\psShiftPTwenty$, $\psShiftPThirty$, $\psShiftPSeventy$
+and $\psShiftPOneHundred$ at $P_0=20$, $30$, $70$ and $100$.  The momentum
+dependence of the transition probability also reshapes both distributions, so
+their centres need not lie at the asymptotic momenta marked in the lower
+panels.  The exact diagonal densities are non-negative to within a negative
+volume of $\psNegQMax$.
+
+The second row of Fig.~\ref{fig:S-phasespace} shows the QCLE density from the
+Hermite-coefficient propagation.  The four-field Runge--Kutta solution cannot
+be told apart from it: in these two regimes the two differ by at most
+$\psGridPeakLowMax$ of the peak density, and in all four regimes their negative
+volumes and momentum distances, discussed next, agree to within
+$\psGridSameMeasures$ (Table~\ref{tab:phase-solvers} and the measures below).  The features described below
+are therefore properties of the QCLE, not of the method used to solve it.
+
+The QCLE places the two packets correctly, but its densities change sign in
+bands alongside them, and the bands cancel in the populations.  At $P_0=20$
+the bands of state $2$ fill the range between the momenta of the two surfaces: this density has a negative volume
+$N_2=\psNegQcleTwoPTwenty$, against a population of $\ghPopPTwenty$, and its
+momentum distribution changes sign and falls to $\psMomMinQcleTwoPTwenty$,
+whereas the exact distribution is positive everywhere, with a peak of
+$\psMomPeakQTwoPTwenty$ [Fig.~\ref{fig:S-phasespace}(f)].  A momentum distribution
+is a marginal of the density and must be non-negative; that the QCLE does not
+preserve the positivity of marginal distributions was shown earlier by Gu and
+Schofield.\cite{gu2026}  The coherence, which
+the QCLE carries along the mean of the two diabatic forces, extends over the
+whole range of momenta between the two packets, whereas the exact coherence
+is an interference pattern confined midway between them
+(Fig.~\ref{fig:phase-coherence}).  The
+momentum distributions approach the exact ones as $\Delta P/\sigma_P$
+decreases: the distance $D_2$ of the QCLE distribution
+from the exact one falls from $\psMomQcleTwoPTwenty$ at $P_0=20$ to
+$\psMomQcleTwoPThirty$ at $P_0=30$ and $\psMomQcleTwoPOneHundred$ at
+$P_0=100$, and $D_1$ stays below $\psMomQcleOneMax$ (Table~\ref{tab:phase-mom}).  The negative
+regions of the densities persist, with volumes $N_1$ between
+$\psNegQcleOneMin$ and $\psNegQcleOneMax$ in all four regimes (Table~\ref{tab:phase-neg}),
+but they cancel almost entirely in the momentum distributions.
+
+The PBME densities are distorted differently [bottom row of
+Fig.~\ref{fig:S-phasespace}].  At $P_0=30$ the momentum distributions of both
+states are broader than the exact ones, by factors of
+$\psWidthPbmeOnePThirty$ and $\psWidthPbmeTwoPThirty$ in their standard
+deviations [Fig.~\ref{fig:S-phasespace}(g),(h)].  From $P_0=30$ upward the PBME
+also separates the two states in momentum by more than the exact dynamics:
+the mean momenta of states $1$ and $2$ differ by $\psSplitPbmePThirty$,
+$\psSplitPbmePSeventy$ and $\psSplitPbmePOneHundred$ at $P_0=30$, $70$ and
+$100$, against $\psSplitQPThirty$, $\psSplitQPSeventy$ and
+$\psSplitQPOneHundred$ exactly and $\psSplitQclePThirty$, $\psSplitQclePSeventy$
+and $\psSplitQclePOneHundred$ in the QCLE.  At $P_0=20$ the PBME density of
+state $2$ is negative near the momentum of state $1$ and positive over a broad
+range below it [Fig.~\ref{fig:S-phasespace}(f)].  In every regime the PBME
+momentum distributions lie further from the exact ones than those of the QCLE,
+with $D_a$ larger by factors between $\psMomRatioMin$ and $\psMomRatioMax$ and
+each at least $\psMomOverFloorMin$ times its statistical floor (Table~\ref{tab:phase-mom}).
+These distortions are consistent with the structure of the PBME force, which
+combines the two diabatic forces in proportions set by the mapping variables
+of each trajectory; over the physical initial density these proportions are
+not confined between zero and one.
+
+Over the whole density the comparison is less one-sided.  The relative $L_2$
+distance of the cell-averaged QCLE density from the exact one exceeds that of
+the PBME for $\rho_W^{22}$ at $P_0=\psLtwoQcleWorseTwoList$ and for the
+coherence at $P_0=\psLtwoQcleWorseCohList$ (Table~\ref{tab:phase-l2}), because the bands of the QCLE, which cancel in the momentum
+distributions, enter this distance in full.  The ordering of the
+two errors found in the populations therefore holds for the momentum
+distributions but not point by point, and at $P_0=20$, where $\Delta P$ is
+several times $\sigma_P$, neither description reproduces the momentum
+distribution of the transferred population, although the QCLE gives its
+weight with an error of $\eQclePTwenty$, $\ratioPTwenty$ times smaller than
+the change produced by the Poisson bracket approximation.
+
+Figure~\ref{fig:S-phasespace-rk4} repeats Fig.~\ref{fig:S-phasespace} with the
+density of the four-field Runge--Kutta solver added.  How well the QCLE
+represents momentum-resolved observables thus depends on $\Delta P/\sigma_P$.
+Where the change is below half of the width, the momentum distributions of the
+QCLE differ from the exact ones by at most $\psMomQcleHighMax$, at
+$P_0=\psShiftHighList$ (Table~\ref{tab:phase-mom}).  The PBME distorts the
+momentum distributions of both states in every regime, including those in
+which its population error is small, so comparisons of mapping methods on
+populations alone can conceal errors of either kind.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/paper_fig_phasespace_rev.pdf}
+\caption{\label{fig:S-phasespace}Diagonal densities at $t=T$ for $P_0=20$ and $30$.
+(a)--(d) Rows from the top: full quantum dynamics, QCLE from the
+Hermite-coefficient propagation, and PBME on phase-space cells.  (e)--(h)
+Momentum distributions of the column above; dotted lines mark the asymptotic
+momenta of the two surfaces.  The density of the four-field Runge--Kutta
+solver is shown in Fig.~\ref{fig:S-phasespace-rk4}.}
+\par\smallskip{\footnotesize Alt text: two blocks of colour maps of the
+diagonal densities in the position--momentum plane for incident momenta
+twenty and thirty, from exact quantum dynamics, the QCLE and the PBME, with
+the momentum distributions below; the QCLE maps resemble the exact ones, and
+the PBME momentum distributions are displaced and broadened.}
+\end{figure*}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.9\textwidth]{figures/si_rk4/paper_fig_phasespace.pdf}
+\caption{\label{fig:S-phasespace-rk4}Diagonal densities at $t=T$ for $P_0=20$
+and $30$, as in Fig.~\ref{fig:S-phasespace} with the four-field Runge--Kutta
+solution added.  (a)--(d) Rows from the top: full quantum dynamics, QCLE from
+the Hermite-coefficient propagation, QCLE from the four-field Runge--Kutta
+solver, and PBME on phase-space cells.  (e)--(h) Momentum distributions of the
+column above; dotted lines mark the asymptotic momenta of the two surfaces.}
+\par\smallskip{\footnotesize Alt text: colour maps of the diagonal densities at the final time for two initial
+momenta from quantum dynamics, two QCLE solvers and the PBME, with momentum
+distributions below; the two QCLE solutions agree closely, and the PBME
+momentum peaks are lower and broader than the quantum ones.}
+\end{figure*}
+
+\emph{Fields.}  The quantum field is the partial Wigner transform of the
+converged wave function at $t=T$,
+\begin{equation}
+\rho_W^{\lambda\lambda'}(R,P)=\frac{1}{2\pi\hbar}\int dy\,e^{-iPy/\hbar}\,
+\psi_\lambda(R+y/2)\,\psi^*_{\lambda'}(R-y/2),
+\label{eq:partial-wigner}
+\end{equation}
+evaluated on the nodes of the Hermite-coefficient propagation; its trace differs from
+one by at most $\psTraceErr$.  The QCLE field is read out of the coefficient
+propagation on the same nodes.  Two independent solutions of the subsystem
+QCLE are compared with it: the Strang solution at the time step $\psStrangStep$, on
+the same nodes, and the four-field Runge--Kutta solution at its production
+time step, whose nodes lie at cell centres and which is moved onto the nodes of
+the Hermite-coefficient propagation by an exact Fourier translation by half a cell in
+each direction.  The square root of the fraction of spectral power beyond
+three quarters of the Nyquist wavenumber is at most $\psTailMax$ for the
+quantum and QCLE fields, so the grids resolve them.  At $P_0=10$ they do not:
+for the QCLE densities at $t=T$ this quantity is at least $\psTailPTen$,
+although the populations are converged (Sec.~\ref{sec:S6}), and that regime
+is not compared.
+
+\emph{Solutions of the subsystem QCLE.}  The Strang solution differs from the
+Hermite-coefficient propagation by at most $\psStrangPeakMax$ of the peak density in
+all four regimes, the four-field solution by at most $\psGridPeakPOneHundred$,
+at $P_0=100$; the values for each regime are collected at the end of this
+section.  The difference of the four-field solution can be predicted.  Where the forces and the
+coupling vanish, each Fourier component $\hat\rho_W^{\lambda\lambda'}(k,P)$ of
+the density in $R$ is multiplied over a time step $\Delta t$ by $e^{\zeta}$, with
+$\zeta=-ikP\Delta t/M$ for the diagonal densities and
+$\zeta=(-ikP/M+iE_0/\hbar)\Delta t$ for $\rho_W^{12}$, $E_0$ being the asymptotic
+gap $V_{22}-V_{11}$; the Runge--Kutta scheme replaces $e^{\zeta}$ by
+$G(\zeta)=\sum_{n=0}^{4}\zeta^n/n!$.  After $N=T/\Delta t$ time steps the four-field
+density therefore differs from the exact one by the field with Fourier
+components $\{[G(\zeta)e^{-\zeta}]^{N}-1\}\,\hat\rho_W^{\lambda\lambda'}$.  Evaluated
+with the coefficient-propagation density, this prediction neglects the forces
+and the coupling near the crossing.  At $P_0=\psRkList$ it reproduces the
+difference of every component to within a relative $L_2$ residual of
+$\psRkResidMax$, and the remainder is at most $\psRkAfterMax$ of the peak.  At
+$P_0=20$ the predicted error, $\psRkPredPTwenty$ of the peak, is smaller than
+the measured difference, $\psGridPeakPTwenty$, which is of the size of the
+difference between the Strang solution and the Hermite-coefficient propagation,
+$\psStrangPeakPTwenty$.  Since $G(0)=1$, the free-flight error leaves the
+integral over $R$ of each diagonal density unchanged, and with it the
+populations and the momentum distributions.
+
+\emph{PBME cells.}  The estimator of \eqref{eq:estimator} is resolved in phase
+space by summing the weighted readouts of the trajectories found in each cell
+at $t=T$ and dividing by the cell area.  The trajectories are those of the
+population estimates of the main text: propagated again with the same seeds,
+sampler and integrator, they reproduce the archived totals of each group of
+samples to $\psReproMax$.  The cells are blocks of grid cells with edges on
+grid nodes, of $\psCellRPTwenty\times\psCellPPTwenty$, $\psCellRPThirty\times
+\psCellPPThirty$, $\psCellRPSeventy\times\psCellPPSeventy$ and
+$\psCellRPOneHundred\times\psCellPPOneHundred$ in $R$ and $P$ at $P_0=20$, $30$,
+$70$ and $100$; at $P_0=20$ and $30$ they are enlarged to hold the parts of
+the QCLE and PBME densities that lie away from the packets.  They
+contain all but a fraction $\psTrajOutsideMax$ of the trajectories, which
+could change a distance $D_a$ by at most $\psOutsidePbmeMax$, and all but a
+fraction $\psOutsideMax$ of $|\rho_W|$ of every grid field.  The standard
+error of a cell follows from independent blocks of trajectories.  A grid
+field is reduced to a cell by its exact average over the cell, obtained by
+applying the Fourier multiplier $e^{ikh/2}\sin(kh/2)/(kh/2)$, with $h$ the
+cell width, along each axis; this reproduces the cell averages of a resolved
+Gaussian to round-off.
+
+\emph{Measures.}  The negative volume $N_a$ is
+evaluated on the grid for the quantum and QCLE densities; the momentum
+distance $D_a$ is evaluated on the cells for all three.  We also give the
+relative $L_2$ distance $\|X-Y\|/\|Y\|$ between cell averages.  For
+the PBME, statistical noise adds to every distance; its contribution is
+estimated from the blocks as $(2/\pi)^{1/2}\sum_l s_l\,\Delta P_c/\rho^{aa}$
+for $D_a$, with $s_l$ the standard error of the momentum distribution in
+cell column $l$ of width $\Delta P_c$, and as $(\sum s^2)^{1/2}/\|Y\|$ for the
+$L_2$ distances.  Every PBME value of $D_a$ exceeds this floor by a factor of
+at least $\psMomOverFloorMin$, and every PBME $L_2$ distance by a factor of at
+least $\psLtwoOverFloorMin$.
+
+Tables~\ref{tab:phase-neg}, \ref{tab:phase-mom} and \ref{tab:phase-l2} collect the measures for the
+four regimes, Table~\ref{tab:phase-solvers} the differences between the three
+solutions of the subsystem QCLE, and Figs.~\ref{fig:phase-coherence} and
+\ref{fig:phase-high} show the coherence at $P_0=20$ and $30$ and the diagonal
+densities at $P_0=70$ and $100$.
+
+\begin{table}
+\caption{\label{tab:phase-neg}Negative volumes $N_a$ of the diagonal densities at
+$t=T$, and the asymptotic momentum difference $\Delta P$ of the two surfaces in
+units of $\sigma_P$.}
+\begin{ruledtabular}
+\begin{tabular}{rrllll}
+ & & \multicolumn{2}{c}{$N_1$} & \multicolumn{2}{c}{$N_2$}\\
+\cline{3-4}\cline{5-6}
+$P_0$ & $\Delta P/\sigma_P$ & quantum & QCLE & quantum & QCLE\\
+\colrule
+20  & $\psShiftPTwenty$ & $\psNegQOnePTwenty$ & $\psNegQcleOnePTwenty$ & $\psNegQTwoPTwenty$ & $\psNegQcleTwoPTwenty$\\
+30  & $\psShiftPThirty$ & $\psNegQOnePThirty$ & $\psNegQcleOnePThirty$ & $\psNegQTwoPThirty$ & $\psNegQcleTwoPThirty$\\
+70  & $\psShiftPSeventy$ & $\psNegQOnePSeventy$ & $\psNegQcleOnePSeventy$ & $\psNegQTwoPSeventy$ & $\psNegQcleTwoPSeventy$\\
+100 & $\psShiftPOneHundred$ & $\psNegQOnePOneHundred$ & $\psNegQcleOnePOneHundred$ & $\psNegQTwoPOneHundred$ & $\psNegQcleTwoPOneHundred$\\
+\end{tabular}
+\end{ruledtabular}
+\par\smallskip{\footnotesize Alt text: a table of negative volumes of the quantum and QCLE densities of both
+states for four initial momenta.}
+\end{table}
+
+\begin{table}
+\caption{\label{tab:phase-mom}Distance $D_a$ of the momentum distribution of state
+$a$ from the exact one, in units of the exact population.}
+\begin{ruledtabular}
+\begin{tabular}{rllll}
+ & \multicolumn{2}{c}{$D_1$} & \multicolumn{2}{c}{$D_2$}\\
+\cline{2-3}\cline{4-5}
+$P_0$ & QCLE & PBME & QCLE & PBME\\
+\colrule
+20  & $\psMomQcleOnePTwenty$ & $\psMomPbmeOnePTwenty$ & $\psMomQcleTwoPTwenty$ & $\psMomPbmeTwoPTwenty$\\
+30  & $\psMomQcleOnePThirty$ & $\psMomPbmeOnePThirty$ & $\psMomQcleTwoPThirty$ & $\psMomPbmeTwoPThirty$\\
+70  & $\psMomQcleOnePSeventy$ & $\psMomPbmeOnePSeventy$ & $\psMomQcleTwoPSeventy$ & $\psMomPbmeTwoPSeventy$\\
+100 & $\psMomQcleOnePOneHundred$ & $\psMomPbmeOnePOneHundred$ & $\psMomQcleTwoPOneHundred$ & $\psMomPbmeTwoPOneHundred$\\
+\end{tabular}
+\end{ruledtabular}
+\par\smallskip{\footnotesize Alt text: a table of momentum-distribution distances of the QCLE and the PBME for
+both states and four initial momenta.}
+\end{table}
+
+\begin{table}
+\caption{\label{tab:phase-l2}Relative $L_2$ distance $\|X-Y\|/\|Y\|$ of the cell
+averages of $\rho_W^{11}$, $\rho_W^{22}$ and ${\rm Re}\,\rho_W^{12}$ from the
+exact densities.}
+\begin{ruledtabular}
+\begin{tabular}{rllllll}
+ & \multicolumn{2}{c}{$\rho_W^{11}$} & \multicolumn{2}{c}{$\rho_W^{22}$} &
+\multicolumn{2}{c}{${\rm Re}\,\rho_W^{12}$}\\
+\cline{2-3}\cline{4-5}\cline{6-7}
+$P_0$ & QCLE & PBME & QCLE & PBME & QCLE & PBME\\
+\colrule
+20  & $\psLtwoQcleOnePTwenty$ & $\psLtwoPbmeOnePTwenty$ & $\psLtwoQcleTwoPTwenty$ & $\psLtwoPbmeTwoPTwenty$ & $\psLtwoQcleRePTwenty$ & $\psLtwoPbmeRePTwenty$\\
+30  & $\psLtwoQcleOnePThirty$ & $\psLtwoPbmeOnePThirty$ & $\psLtwoQcleTwoPThirty$ & $\psLtwoPbmeTwoPThirty$ & $\psLtwoQcleRePThirty$ & $\psLtwoPbmeRePThirty$\\
+70  & $\psLtwoQcleOnePSeventy$ & $\psLtwoPbmeOnePSeventy$ & $\psLtwoQcleTwoPSeventy$ & $\psLtwoPbmeTwoPSeventy$ & $\psLtwoQcleRePSeventy$ & $\psLtwoPbmeRePSeventy$\\
+100 & $\psLtwoQcleOnePOneHundred$ & $\psLtwoPbmeOnePOneHundred$ & $\psLtwoQcleTwoPOneHundred$ & $\psLtwoPbmeTwoPOneHundred$ & $\psLtwoQcleRePOneHundred$ & $\psLtwoPbmeRePOneHundred$\\
+\end{tabular}
+\end{ruledtabular}
+\par\smallskip{\footnotesize Alt text: a table of relative distances of the QCLE and PBME densities from the
+exact ones for three components and four initial momenta.}
+\end{table}
+
+\begin{table}
+\caption{\label{tab:phase-solvers}Differences of the RK4 and Strang solutions of the
+subsystem QCLE from the Hermite-coefficient propagation at $t=T$: largest relative
+$L_2$ distance over the four components and largest pointwise difference over
+the peak density.  The ``after subtraction'' column gives the RK4 difference
+after subtracting its predicted free-flight error.}
+\begin{ruledtabular}
+\begin{tabular}{rlllll}
+ & \multicolumn{3}{c}{four-field} & \multicolumn{2}{c}{Strang}\\
+\cline{2-4}\cline{5-6}
+$P_0$ & $L_2$ & max/peak & \shortstack{after\\subtraction} & $L_2$ & max/peak\\
+\colrule
+20  & $\psGridLtwoPTwenty$ & $\psGridPeakPTwenty$ & $\psGridCorrPTwenty$ & $\psStrangLtwoPTwenty$ & $\psStrangPeakPTwenty$\\
+30  & $\psGridLtwoPThirty$ & $\psGridPeakPThirty$ & $\psGridCorrPThirty$ & $\psStrangLtwoPThirty$ & $\psStrangPeakPThirty$\\
+70  & $\psGridLtwoPSeventy$ & $\psGridPeakPSeventy$ & $\psGridCorrPSeventy$ & $\psStrangLtwoPSeventy$ & $\psStrangPeakPSeventy$\\
+100 & $\psGridLtwoPOneHundred$ & $\psGridPeakPOneHundred$ & $\psGridCorrPOneHundred$ & $\psStrangLtwoPOneHundred$ & $\psStrangPeakPOneHundred$\\
+\end{tabular}
+\end{ruledtabular}
+\par\smallskip{\footnotesize Alt text: a table of relative distances and pointwise differences of two grid
+solutions from the Hermite-coefficient propagation for four initial momenta.}
+\end{table}
+
+\begin{figure*}
+\centering
+\includegraphics[width=\textwidth]{figures/paper_figS_phasespace_coherence.pdf}
+\caption{\label{fig:phase-coherence}Real and imaginary parts of $\rho_W^{12}$ at
+$t=T$ for $P_0=20$ and $30$, arranged as in Fig.~\ref{fig:S-phasespace}.}
+\par\smallskip{\footnotesize Alt text: sixteen colour maps of the coherence in the position--momentum plane
+from four calculations; the exact coherence is a compact fringe pattern
+between the two packets, the QCLE coherence a longer band, and the PBME one a
+noisier pattern.}
+\end{figure*}
+
+\begin{figure*}
+\centering
+\includegraphics[width=\textwidth]{figures/paper_figS_phasespace_high.pdf}
+\caption{\label{fig:phase-high}Diagonal densities and momentum distributions at
+$t=T$ for $P_0=70$ and $100$, arranged as in Fig.~\ref{fig:S-phasespace}.}
+\par\smallskip{\footnotesize Alt text: sixteen colour maps of the two diagonal densities from four calculations
+and four panels of momentum distributions; the QCLE follows the exact densities
+closely, and the PBME momentum distribution of state one is displaced to
+higher momentum.}
+\end{figure*}
+
+% =====================================================================
+\section{The fourth-order defect rate}
+\label{sec:S8}
+% =====================================================================
+
+\subsection{Defect rate and the error of the PBME}
+\label{sec:S8-error}
+
+The rate of \Meq{eq:D4} requires only a solution of the QCLE and its momentum
+gradient, which a grid calculation supplies.  We evaluate it on Strang
+solutions with the time step $\dhDt$ ($\dhDtPSeventy$ at $P_0=70$) on the grids
+of Table~\ref{tab:params}; by the second-order scaling of the splitting error
+(Sec.~\ref{sec:S6}), their populations differ from the converged ones by less
+than $\dhSplitErr$, which is immaterial here.  Figure~\ref{fig:S-defect}(a)
+repeats the rate against time from Fig.~\Mref{fig:leakage}(a).
+
+Whether the rate indicates the size of the PBME error can be tested along two
+directions in parameter space [Fig.~\ref{fig:S-defect}(b),(c)].  Along the
+momentum series with $P_0\ge20$ its peak changes by a factor $\dhRangeMom$
+while $E_{\rm PBME}$ changes by a factor $\ePbmeRangeMom$; only the slowest
+regime, where both are largest, stands apart.  Along a series of diabatic
+couplings $C=\scanCList$ at $P_0=40$ the peak changes by a factor
+$\scanPeakRange$, while the PBME error is not even monotonic: it reaches
+$\scanRespMax$ near the model's own coupling and falls below $\scanBound$ at
+$C=\scanBoundC$, where it is no longer resolved.  For the coupling series the
+QCLE reference is the Strang solution, whose splitting error at this momentum,
+$\strangScanErr$, lies far below the resolved responses.  The fourth-order
+rate is thus not a quantitative indicator of the PBME error on this model.  The
+reason is visible in \Meq{eq:quartic}: the rate is bilinear in $\partial_R\bh$
+and $\partial_P\rho_W$, and for this model $\partial_R\bh$ is dominated by the
+diagonal, state-splitting term, so that its size changes by only a factor
+$\scanGradSpan$ across the coupling series, whereas the coupling controls the
+energy gap and with it the nonadiabatic dynamics that determine the error.  The
+rate also omits the part of the error generated within the physical sector,
+\Meq{eq:inframe}.  Finally, it requires $\partial_P\rho_W$, which a trajectory
+calculation does not supply (Sec.~\ref{sec:S8-traj}).
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/paper_fig4_defect.pdf}
+\caption{\label{fig:S-defect}(a) Fourth-order defect rate, \Meq{eq:D4}, as in
+Fig.~\Mref{fig:leakage}(a).  (b),
+(c) Peak of $\mathcal D_4$ and $E_{\rm PBME}$ relative to their values at
+$P_0=40$, $C=0.015$, along the momentum series and along a series of
+diabatic couplings at $P_0=40$; the triangle is an upper bound on an
+unresolved $E_{\rm PBME}$.}
+\par\smallskip{\footnotesize Alt text: a line plot of the defect rate against
+scaled time for six incident momenta, and two log--log panels in which the
+peak defect rate and the PBME error, both relative to a reference case, do not
+vary together along the momentum and coupling series.}
+\end{figure*}
+
+\subsection{Estimating the defect rate from trajectories}
+\label{sec:S8-traj}
+
+The rate $\mathcal D_4$ of \Meq{eq:D4} needs the momentum gradient
+$\partial_P\rho_W$.  On a grid it is available spectrally; a trajectory
+calculation has to estimate it from samples.  We tested this estimate on the
+initial distribution in Eq.~\eqref{eq:rho0}, whose momentum gradient is known
+analytically.  We used a product Gaussian kernel with bandwidth
+$1.06\,\hat\sigma N^{-1/5}$ in each variable, following Silverman's
+normal-reference rule with a robust estimate of the spread.\cite{silverman1986}
+For each variable, $\hat\sigma=\min\{s,\mathrm{IQR}/1.349\}$, where $s$ is the
+sample standard deviation and $\mathrm{IQR}$ is the interquartile range;
+$N$ is the number of trajectories.  If the interquartile range is zero, we use
+$s$ for the spread.  We set a minimum bandwidth of two grid cells and differentiated
+the kernel analytically.  The bandwidths were chosen for the marginal
+densities; we tested the resulting gradient estimate against its exact value.
+We used focused initial ensembles with uniform weights.  For each ensemble,
+we computed the RMS error of $\partial_P\rho_W^{11}$ at grid nodes where
+$\rho_W^{11}(R,P,0)$ exceeds $10^{-4}$ of its peak, and divided it by the RMS
+of the exact derivative over the same nodes.
+Averaged over \numword{\kdeSeeds} independent ensembles, this relative error is
+$\kdeRelFirstMin$ to $\kdeRelFirstMax$ at $N=\kdeNMin$ and $\kdeRelLastMin$ to
+$\kdeRelLastMax$ at $N=\kdeNMax$, depending on the regime, and decreases as
+$N^{\alpha}$ with $\alpha$ between $\kdeExpMin$ and $\kdeExpMax$
+[Fig.~\ref{fig:convergence}(d)].  For a sufficiently smooth density in two dimensions and a
+second-order kernel such as the Gaussian, with independent samples, the optimal asymptotic mean
+integrated squared error of a first-derivative estimate scales as $N^{-1/2}$.
+Its square root therefore scales as $N^{-1/4}$,\cite{chacon2011} while the
+sampling error of the populations falls as $N^{-1/2}$.  The derivative rate
+applies to independent samples from an ordinary density.  For the estimator
+and bandwidths used here, we measure convergence directly in Fig.~\ref{fig:convergence}(d).
+The slow decrease observed there means that estimating $\mathcal D_4$ from
+trajectories requires far larger ensembles than estimating the populations.
+
+% =====================================================================
+\section{Changes of mapping coordinates}
+\label{sec:S9}
+% =====================================================================
+
+\subsection{Maps that preserve the Hermite-order decomposition are orthogonal and linear}
+\label{sec:S9-grading}
+
+Let $E$ be a diffeomorphism of the standardized mapping space, acting on
+densities at fixed bath variables by
+$(\cU_Ef)(z)=j(z)\,f(D(z))$ with $D=E^{-1}$ and $j=|\det\partial D/\partial z|$,
+so that normalization is preserved.  Suppose that $\cU_E$ maps $\cV_0$ onto
+$\cV_0$ and $\cV_1$ onto $\cV_1$.  The first condition reads
+$j(z)\,\varphi(D(z))=\kappa\,\varphi(z)$ with a constant $\kappa$; the second
+requires $j(z)\,\varphi(D(z))\,D_a(z)$ to be $\varphi(z)$ times a polynomial of
+first degree, for each component $a$.  Dividing the second by the first,
+every $D_a(z)$ is a polynomial of first degree, so $D(z)=\mathsf Az+\bm b$ is
+affine and $j=|\det\mathsf A|$ is constant.  The first condition then requires
+$|\mathsf Az+\bm b|^2=|z|^2+{\rm const}$ for all $z$, whence
+$\mathsf A^{\mathsf T}\mathsf A=\one$ and $\mathsf A^{\mathsf T}\bm b=0$,
+so $\bm b=0$.  A map that preserves the two lowest Hermite spaces is therefore
+an orthogonal linear map, and it preserves volume and every $\cV_K$.
+Conversely, a nonlinear map cannot preserve both of the two lowest Hermite
+spaces, and with them it loses the Hermite orders on which the closure of
+Sec.~\Mref{sec:raising} rests.
+
+\subsection{Unitary changes of the subsystem basis}
+
+If the map must also preserve the Poisson bracket, so that the equations of
+motion keep their form, $\mathsf A$ lies in
+$O(2N)\cap Sp(2N,\mathbb R)$, which is the group $U(N)$ acting on the
+amplitudes of Eq.~\eqref{eq:w} as $w\mapsto Uw$.  By Eq.~\eqref{eq:Pi-w},
+$\sum_{\lambda\lambda'}h_{\lambda\lambda'}w_\lambda^*w_{\lambda'}$ and
+$\sum_{\lambda\lambda'}\Pi_{\lambda\lambda'}\rho_W^{\lambda'\lambda}
+=2\,w^\dagger\rho_W w-\Tr\rho_W$ keep their form with
+$h\to UhU^\dagger$ and $\rho_W\to U\rho_WU^\dagger$: the map is a change of the
+subsystem basis.  The operators $i\cL_m$ and $i\cL_m^{\PB}$ are both
+covariant under it, and since the Gaussian inner product is invariant
+under orthogonal maps, so is the norm of \Meq{eq:eps}, and with it the defect
+rate $\mathcal D_4$.  No choice of
+subsystem basis, and no linear change of mapping coordinates that keeps the
+Hermite-order decomposition and the Poisson bracket, reduces the fourth-order defect.
+
+This covariance was checked numerically with the production operator code for
+\numword{\covNRot} changes of basis, \numword{\covNComplex} of them complex.  For
+$\covNRand$ random Hermitian Hamiltonians the transformed rotation and force
+matrices equal the conjugated originals to $\covOperator$; the induced map on
+coefficients mixes no Hermite orders, to $\covOrderMix$, obeys the group
+property to $\covGroup$ and maps the physical sector onto itself to
+$\covFrame$.  A packet started at the avoided crossing was propagated for
+$\covSteps$ time steps to $t=\covT$ on a $\covGrid$ grid in the original and in
+each transformed basis; the two calculations, which differ by
+$\covSep$ in relative norm before the inverse transformation, agree after it
+to $\covProp$.
+
+\subsection{A nonlinear map that preserves the physical sector}
+
+The Hermite-order decomposition, not the physical sector, is what the argument of Sec.~\ref{sec:S9-grading}
+constrains.  The common-phase map $w\mapsto e^{i\alpha w^\dagger w}w$ is
+nonlinear for $\alpha\ne0$, symplectic, and preserves $w^\dagger w$ and every
+$w_\lambda w^*_{\lambda'}$; it therefore leaves $\varphi$, every
+$\Pi_{\lambda\lambda'}$ and $H_m$ unchanged and maps the physical sector onto
+itself.  It does not preserve $\cV_1$, so it does not retain the Hermite-order decomposition
+used in the general closure argument.  Maps of this kind change
+nothing physical; they show that the rigidity concerns the representation
+used to close the dynamics, not the physical content.
+
+\input{sections/si_s10_s12}
+
+\bibliography{references}
+
+\end{document}

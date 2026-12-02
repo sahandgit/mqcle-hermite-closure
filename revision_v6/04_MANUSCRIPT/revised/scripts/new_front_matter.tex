@@ -1,0 +1,120 @@
+%%TITLE
+\title{Exact Gaussian--Hermite closure of the mapping quantum--classical
+Liouville equation}
+%%ABSTRACT
+\begin{abstract}
+In the Meyer–Miller–Stock–Thoss mapping representation, the quantum–classical Liouville equation (QCLE) contains a Poisson bracket and an excess coupling term; neglecting the latter gives the Poisson bracket mapping equation (PBME), solved with independent trajectories. We ask what this term does and whether its effect can be restored along PBME trajectories without a phase-space grid. In a Hermite expansion about the Gaussian common to all physical mapping densities, the excess coupling acts purely as a raising operator and exactly cancels the raising part of the back-reaction force. The exact dynamics thus closes on finite sets of Hermite-coefficient equations that reduce to the subsystem QCLE in the physical sector; the PBME keeps the uncancelled term, which alters the back reaction and leaks density out of that sector. We introduce closure-corrected trajectories (CCT), which add to the PBME the first-order effect of the excess coupling, evaluated along the same trajectories. The closure fixes the initial mapping distribution, removes mapping-phase noise, and yields a leakage bound computed from trajectories alone. For Tully’s dual avoided crossing, CCT lowers the mean absolute error of the state-2 population relative to the QCLE from \revTullyMaePBME{} (PBME) to \revTullyMaeCCT{} over \revTullyCells{} time–momentum points and is significantly worse at none. For a two-dimensional model with a conical intersection at the top of an anharmonic double-well barrier, CCT agrees with the QCLE for about six barrier instability times, after which unstable barrier-top motion makes the first-order correction fail. The QCLE itself deviates from exact quantum dynamics by up to \revCIqcleQmMax{} for this model.
+% "about six" = \revHorizonValid, i.e. lambda_b t at t = \revCIwindowT a.u.
+\end{abstract}
+%%INTRO
+The PBME is attractive because it needs only independent classical
+trajectories, and its entire error relative to the QCLE comes from the
+neglected excess-coupling term.  This paper asks two questions about that
+term.  What does it do to the mapping density?  And can its effect be
+restored along PBME trajectories, without solving the QCLE on a grid in the
+bath phase space $(R,P)$?
+
+To answer the first question, we study the excess-coupling term as an
+operator on the full mapping density, including densities outside the
+physical sector.  Every physical mapping density is a common Gaussian
+multiplied by a polynomial of degree at most two in the mapping
+variables,\cite{kelly2012} so a Hermite expansion about that Gaussian is a
+natural description.  Hermite moment hierarchies of this kind are familiar
+from kinetic theory,\cite{grad1949,li2021} where they generally do not close
+and finite truncations are approximations.  Here the hierarchy closes
+exactly.  In a Gaussian-weighted Hermite basis, the excess-coupling term
+raises each Hermite component by two orders, and the mapping-dependent part
+of the back-reaction force contains the same raising contribution with the
+opposite sign.  The mapping flow preserves Hermite order and bath advection
+does not act on the mapping variables, so the two raising contributions
+cancel for every Hermite function, not only for physical densities, and every
+finite Hermite space is invariant under the full mapping dynamics.  In the
+physical sector this recovers results of Nassimi \emph{et al.} and Kelly
+\emph{et al.};\cite{nassimi2010,kelly2012} more generally it yields a finite,
+sparse set of equations for the Hermite coefficient fields of any initial
+density with finite Hermite support.  We call them the Hermite-coefficient
+equations.  The PBME differs from the full mapping QCLE by the uncancelled
+raising part of the force.  Acting on a physical density, this term raises
+the order-zero component into the physical sector, thereby changing the back
+reaction there, and raises the order-two components to order four, outside
+the physical sector; repeated action populates higher orders.  The
+Hermite-coefficient equations are a tool for analysis rather than a cheaper
+solver: they are propagated on the same bath phase-space grid as the
+subsystem QCLE and cost more.
+
+The closure also points to an answer to the second question.  Because the
+exact mapping Liouville operator is the PBME operator plus the
+excess-coupling term, the exact dynamics can be expanded about the PBME in
+powers of the excess coupling.  The first term of this expansion is the PBME
+itself.  The second describes a single action of the excess coupling between
+two stretches of PBME evolution, and it can be evaluated with the same
+independent trajectories: along each trajectory, the excess coupling acts on
+the observable carried forward to the final time.  This requires the
+sensitivity of each trajectory to small changes of its phase-space point, up
+to third order, but no grid.  We call the resulting method closure-corrected
+trajectories (CCT).  The Hermite structure fixes three of its ingredients.
+It determines the initial mapping distribution, a ring of fixed mapping
+actions on which the physical observables are represented exactly.  It shows
+that, on this ring, the exactly propagated observables depend on the relative
+mapping phase only through its lowest harmonics, so that averaging each
+trajectory over four phases a quarter turn apart suppresses the noise from
+the mapping phase.  And the next harmonic, which vanishes under the exact
+dynamics but not under the PBME, gives a lower bound on the error of the
+trajectory estimates that requires no reference calculation; it detects
+leakage from the physical sector without a grid.  CCT is first order in the
+excess coupling, and at best it reproduces the QCLE, not exact quantum
+dynamics.
+
+We test these ideas on two models.  The first is Tully's dual avoided
+crossing\cite{tully1990} at the incident momenta studied
+previously.\cite{nikzat2021}  It is a standard benchmark for nonadiabatic
+methods.  The wave packet passes two avoided crossings, and interference
+between the two passages makes the final populations sensitive to the
+electronic coherence and to the back reaction on the nuclear motion.  At
+these momenta the QCLE is close to exact quantum dynamics, so the error of the
+PBME relative to the QCLE can be separated from the error of the
+quantum--classical description itself, and with a single nuclear coordinate
+both can be computed to high accuracy on grids.  A one-dimensional two-state
+model cannot, however, test the features that make nonadiabatic dynamics
+difficult for QCLE-based methods.  The second model therefore has two
+nuclear coordinates: a symmetric double well along one, a harmonic mode along
+the other, an energy gap linear in the first and a diabatic coupling linear
+in the second.  The two diabatic states intersect conically at the top of the
+barrier, the two nuclear forces do not commute, and the anharmonic potential
+makes the QCLE inexact.  Exact quantum dynamics, the QCLE on a
+four-dimensional phase-space grid, and the Hermite-coefficient equations
+provide three independent references.
+
+The results support four conclusions.  First, the closure holds in
+computation: propagation of the Hermite-coefficient equations reproduces
+independent solutions of the subsystem QCLE for both models.  Second, for the
+dual avoided crossing the error of the PBME is larger than the
+quantum--classical error itself in the populations, coherences, and momentum
+distributions, and CCT removes most of it: over \revTullyCells{} combinations
+of time and incident momentum, the mean absolute error of the state-2
+population relative to the QCLE falls from \revTullyMaePBME{} to
+\revTullyMaeCCT{}.  The remaining failures occur at the three lowest momenta.
+In phase space, both the QCLE and the PBME show discrepancies from exact
+quantum dynamics that are hidden when the densities are integrated to give
+populations.  Third, for the conical-intersection model, CCT agrees with the
+QCLE within statistical uncertainty up to $t=\revCIwindowT$~a.u.  Over the
+same interval the PBME deviates from the QCLE by more than \revEps{}, beyond
+statistical uncertainty, at \revCIPBMECatB{} of \revCIcells{} comparison
+points.  Later the first-order correction breaks down.  The cause is the
+unstable motion at the top of the barrier, which makes trajectories that
+linger there extremely sensitive to their starting points, and not the
+conical intersection; the breakdown sets in after about six instability
+times of the barrier.  Fourth, the QCLE is itself an approximation for this
+model.  It differs from exact quantum dynamics by up to \revCIqcleQmMax{} in
+the population of the right well, and its state-resolved nuclear
+distributions become negative in places, as Gu and Schofield found for other
+models.\cite{gu2026}  A trajectory correction of the PBME can be no more
+accurate than the QCLE on which it rests; Sec.~\ref{sec:discussion} discusses
+what this implies for the QCLE as a starting point for trajectory methods.
+
+Section~\ref{sec:theory} develops the theory and Sec.~\ref{sec:cct} turns it
+into the CCT method.  Section~\ref{sec:methods} describes the models and the
+calculations, Sec.~\ref{sec:results} presents the results, and
+Sec.~\ref{sec:discussion} discusses them.  Derivations, convergence tests,
+and additional results are collected in the supplementary material.
+%%END

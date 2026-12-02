@@ -1,0 +1,412 @@
+
+\section{Results}
+\label{sec:results}
+
+\subsection{The closure holds in computation}
+\label{sec:closure-results}
+
+The cancellation of Sec.~\ref{sec:raising} can be watched directly.  In the
+basis of all even orders up to four, the calculation at $P_0=\clPZero$ was
+started from physical data and carried to $T=\clT$, through the interaction
+region.  The fourth-order content $E_4=\sum_{|\n|=4}\int dR\,dP\,|c_{\n}|^2$
+stayed exactly zero at every recorded time, as it must when no element of the
+operator feeds that sector.  The sector is not dynamically isolated, however:
+started instead from fourth-order data with $E_4=\clCtlEFour$, the same
+calculation builds up second-order content $E_2=\clCtlETwo$ from zero within
+$t=\clCtlT$.  The fourth-order components can flow down, but nothing flows up.
+In the basis containing both parities the odd content likewise stayed exactly
+zero, while odd initial data with $E_{\rm odd}=\parCtlEOdd$ evolved to
+$\parCtlEOddFinal$ without generating even content (Sec.~S7).  Throughout the
+fourth-order calculation the residual of Eq.~\eqref{eq:eps} stayed below
+$\clFrame$, so the physical sector is invariant inside a space larger than
+$\cV_2$, as the projector result requires.
+
+In the production calculations the residual stays below $\ghFrameMax$ in all
+six regimes [Fig.~\ref{fig:numerics}(a)].  It rises as the packet enters the
+interaction region and then remains at the level of the residual tolerance
+requested for each substep of the exponential propagator; the trace is
+conserved to $\ghTraceMax$, and the odd content and the Hermiticity error of
+the read-out density matrix are exactly zero.  The closure holds equally for
+the conical-intersection model, with two nuclear coordinates and forces that
+do not commute: up to $t=\revCIghQcleT$ the Hermite-coefficient propagation
+agrees with the time-converged Strang solution on the same grid to within
+$\revCIghQcleMax$ in every observable (Sec.~S12).
+
+The Strang solution of the subsystem QCLE differs from the
+Hermite-coefficient propagation by between $\eStrangPTen$ at $P_0=10$ and
+$\eStrangPOneHundred$ at $P_0=100$ [Fig.~\ref{fig:numerics}(b)].  This is the
+splitting error of the scheme: halving the time step reduces it by factors
+between $\strangHalveMin$ and $\strangHalveMax$, as for a second-order method
+(Sec.~S6).  At $P_0=100$ it is $\strangOverQclePOneHundred$ times the error of the
+QCLE itself, so a Strang calculation at this time step could not measure that
+error; time-converged solutions are needed there.  The Hermite-coefficient
+propagation carries eleven fields instead of four, seven of which vanish for
+physical data, and it took between $\ghOverGridMin$ and $\ghOverGridMax$ times the
+wall time of a four-field solver on the same grid.  We therefore do not offer
+the Hermite-coefficient equations as a faster route to the subsystem QCLE;
+their use lies in the analysis below and in the construction of
+Sec.~\ref{sec:cct}.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/paper_fig2_numerics_s3.pdf}
+\caption{\label{fig:numerics}(a) Physical-sector residual of the Hermite-coefficient propagation,
+Eq.~\eqref{eq:eps}, for the six incident momenta; dashed line, the tolerance per
+time substep.  (b) Differences of the final population of diabatic state $2$
+between pairs of calculations against the incident momentum; bars, two
+standard errors.}
+\end{figure*}
+
+\subsection{Dual avoided crossing: the QCLE is accurate, the PBME is not}
+\label{sec:errors}
+
+Table~\ref{tab:results} and Fig.~\ref{fig:numerics}(b) separate the two
+sources of error.  The figure compares the final populations of pairs of
+calculations: the QCLE against full quantum dynamics, together with the
+uncertainty of the quantum reference; the Strang solution at the time step
+$0.5$ against the QCLE; and the PBME, PF-PBME and PF-CCT against the QCLE,
+where a PF-CCT difference that is not resolved is shown by its upper bound,
+the difference plus two standard errors.  Here and below the QCLE values are
+those of the Hermite-coefficient propagation.  The final population of the QCLE differs from the quantum
+result by $\eQclePTwenty$ at $P_0=20$, where the difference is largest, and by
+$\eQclePOneHundred$ at $P_0=100$; above $P_0=20$ the difference decreases
+steadily with the momentum, as the nuclei become more classical over the
+time the packet spends in the coupling region.  The numerical uncertainty of
+the QCLE values is at most $\numUncHigh$ for $P_0\ge20$ and $\numUncPTen$ at
+$P_0=10$ (Sec.~S6), and the quantum reference is uncertain by at most
+$\qUncMax$; $E_{\rm QCLE}$ exceeds these by factors of at least
+$\qcleOverNumMin$ and $\qcleOverQMin$, so it is a property of the equation and
+not of its numerical solution.  The final population varies non-monotonically
+with $P_0$, reflecting the St\"uckelberg interference between the two
+crossings, and the QCLE follows this variation in every regime.
+
+\input{tables/table_dac_final}
+
+The PBME error is larger in every regime, by a factor of at least
+$\ratioMin$: it falls from $\ePbmePTen$ at $P_0=10$ to $\ePbmePOneHundred$ at
+$P_0=100$ and is resolved above its statistical uncertainty everywhere.  On
+this model it is the approximation to the mapping dynamics, not the
+quantum--classical description, that limits a PBME calculation.  The error is
+largest at the lowest momentum, where state $2$ is closed asymptotically: its
+population rises while the packet is in the interaction region and should
+fall back afterwards, but the PBME carries it below zero, to
+$\rho^{22}(T)=\pbPopPTen\pm\pbSemPTen$, and the population of the upper
+adiabatic state with it, to $\pbAdPopPTen\pm\pbAdSemPTen$
+[Fig.~\ref{fig:populations}(a)].  Figure~\ref{fig:populations} shows the
+populations of all methods against time; PF-PBME and PF-CCT, introduced
+below, are evaluated at the times $kT/10$.  Its lower panels give the error of
+$\rho^{22}$ relative to the QCLE on a scale that is linear within $\pm\revEps$
+and logarithmic outside, with the difference between full quantum dynamics
+and the QCLE as a black line.  The PBME is recorded at different instants from
+the Hermite-coefficient propagation, so its error is taken relative to the
+Strang solution of the QCLE at their shared instants, every $10$ time units;
+the Strang solution agrees with the Hermite-coefficient propagation far within
+the tolerance [Fig.~\ref{fig:numerics}(b)]. the focused PBME, the Strang solution and the
+four-field solver are compared in Fig.~\ref{S-fig:S-populations-rk4} of the
+supplementary material.  The QCLE gives $\ghPopPTen$ and
+$\ghAdPopPTen$, against quantum values $\qPopPTen$ and $\qAdPopPTen$.  Because
+the projected estimator is unbiased for the PBME dynamics, the negative values
+belong to the dynamics and not to the sampling.  The coherences rank the two
+approximations in the same way (Fig.~\ref{S-fig:S-coherence} of the
+supplementary material).  Focused sampling changes the PBME result by up to
+$\focDiffMax$ and brings it closer to the quantum result in \focCloserCount{} of
+the six regimes, so its sampling and readout approximations can partly
+compensate the error of the Poisson-bracket dynamics (Sec.~S6); agreement of
+such a calculation with quantum results does not by itself show that the
+underlying equation is accurate.
+
+\subsection{Correcting the trajectories}
+\label{sec:cct-tully}
+
+Can the PBME error be removed without a grid?  The answer comes in two steps,
+which Table~\ref{tab:summary} and Figs.~\ref{fig:method} and
+\ref{fig:populations} separate.
+
+The first step changes only how the trajectories are started and read.
+PF-PBME uses the same PBME flow, but with the ring and the projected
+observables of Sec.~\ref{sec:cct-pf}, which make the initial distribution and
+the readout exact.  Over the $\revTullyCells$ registered combinations of
+incident momentum and time, the mean absolute error of $\rho^{22}$ relative to
+the QCLE falls from $\revSumDacMaePBME\times10^{-3}$ for the projected-density
+PBME to $\revSumDacMaePFPBME\times10^{-3}$, and the number of accurate estimates
+rises from $\revSumDacAPBME$ to $\revSumDacAPFPBME$ (Table~\ref{tab:summary}).  With the
+same flow, the error thus depends strongly on how the trajectories are started
+and read.  What remains is the effect of the leakage of the trajectories
+during the propagation, and it has a definite sign and history
+[Fig.~\ref{fig:populations}, lower panels]: it appears as the packet crosses
+the interaction region and changes little afterwards.
+
+The second step adds the first-order correction.  Figure~\ref{fig:method}(c)
+shows the result most directly: at the ten recorded times of each incident
+momentum and for four observables, $\rho^{22}$, the upper adiabatic
+population and both parts of $\rho^{12}$, the correction applied by PF-CCT is
+plotted against the correction needed to bring PF-PBME to the QCLE.  The points lie along the
+diagonal over the whole range, from corrections smaller than the tolerance to
+corrections of $\revMethodMaxNeed$, almost ten times the tolerance; of the $\revMethodNeed$ cases in which the
+needed correction exceeds twice the tolerance, the corrected estimate is
+closer to the QCLE in all $\revMethodToward$.  The first-order response to the
+excess coupling thus captures the physics that the PBME misses.  Over the
+registered combinations the mean absolute error falls further, to
+$\revSumDacMaeCCT\times10^{-3}$, with a largest error of
+$\revSumDacMaxCCT\times10^{-3}$; $\revTullyCatA$ estimates are accurate,
+$\revTullyCatB$ are in error and $\revTullyCatU$ are unresolved
+(Table~\ref{tab:summary}).  Compared with PF-PBME on the same trajectories, the
+correction reduces the error significantly at $\revTullyLblI$ combinations,
+leaves it unchanged within the statistical uncertainty at $\revTullyLblE$, and
+increases it at one, \revTullyWcell, from $\revTullyWpf$ to $\revTullyWcct$.
+
+The failures are confined to the three lowest momenta: the estimates at
+\revTullyFailCells{} are in error, and those at \revTullyUnresCells{} are
+unresolved.  There the packet crosses the interaction region slowly, the
+excess coupling acts for the longest time, and the terms of second order in
+it, which CCT neglects, are no longer small.  At $P_0=10$ the correction
+reverses the negative population of the PBME, but its statistical uncertainty
+is large after the passage [Fig.~\ref{fig:populations}(a)], because the slow
+trajectories that linger in the interaction region are also the most
+sensitive to their starting points.  For the population of the upper adiabatic
+state the mean absolute error falls from $\revTullyMaeUpPBME$ to
+$\revTullyMaeUpCCT$, and the coherences, whose PBME errors are smaller to
+begin with, improve as well; no coherence estimate of PF-CCT is in error
+(Sec.~S11).  Once corrected, the result also depends less on the
+representation: at $P_0\ge30$, where both PBME and CCT can also be evaluated
+with the physical density, the mean difference between the two
+representations falls from $\revTullySpreadPBME$ for the PBME to
+$\revTullySpreadCCT$ for CCT, as expected if both approach the same QCLE limit.
+
+\input{tables/table_summary}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/paper_fig3_populations_s3.pdf}
+\caption{\label{fig:populations}Dual avoided crossing: diabatic (upper panels) and adiabatic
+(middle panels) populations against time for the six incident momenta, and the
+error of $\rho^{22}$ relative to the QCLE (lower panels).  Bands and bars, two
+standard errors; grey band, the tolerance.}
+\end{figure*}
+
+\subsection{Leakage seen by the grid and by the trajectories}
+\label{sec:leakage}
+\label{sec:defect-results}
+
+The trajectory picture of the leakage can be compared with the grid picture
+of Sec.~\ref{sec:pbme}.  The defect rate of Eq.~\eqref{eq:D4}, evaluated on
+QCLE solutions, rises by several orders of magnitude as the packet enters the
+interaction region, peaks when the packet centre crosses it, and decays
+afterwards [Fig.~\ref{fig:leakage}(a)]; for $P_0\ge20$ the curves nearly
+coincide when time is measured in units of $T$, with peak values between
+$\dhPeakRangeLo$ and $\dhPeakRangeHi$.  At $P_0=10$, where the passage is
+slowest, it keeps growing through the second half of the propagation, to
+$\dhPeakPTen$ at $t=T$.  The closure bound measures the same leakage from the
+trajectories alone [Fig.~\ref{fig:leakage}(b),(c)].  For PF-PBME it is
+negligible while the packet is far from the coupling, grows by many orders of
+magnitude during the passage, when the defect rate peaks, and then stays at
+its final level, as an accumulated error should.  For PF-CCT it is smaller by
+several orders of magnitude while the packet approaches the interaction
+region, as the higher short-time order of the corrected leakage
+(Sec.~\ref{sec:cct-bound}) implies.  Later it remains below the PF-PBME value
+at every momentum except $P_0=10$, where the ratio of the two rises above one
+during the passage [Fig.~\ref{fig:leakage}(d), which shows the ratio wherever
+both bounds are certified and not negligible].  Over all $\revTullyAllCells$
+output times, ten per momentum, the bound flags $\revTullyFlagged$ at which the
+correction significantly increases the leakage, all at $P_0=10$ and $20$ (at
+$P_0=20$ the increase is in the coherences); none of these estimates is
+accurate.  It does not flag $\revTullyUnflaggedBU$
+estimates that are in error or unresolved, all at
+$P_0=\revTullyUnflaggedPzero$.  The bound therefore recognizes failures of the
+correction without a reference, but its silence does not certify accuracy.
+
+The defect rate does not predict the size of the PBME error quantitatively.  Along the
+momentum series and along a series of diabatic couplings the peak defect rate
+and the PBME error do not vary together (Sec.~S8): the rate is bilinear in
+$\partial_R\bh$ and $\partial_P\rho_W$, and for this model $\partial_R\bh$ is
+dominated by the diagonal term that splits the two states, whereas the
+coupling controls the energy gap and with it the nonadiabatic dynamics that
+determine the error.  The rate also omits the part of the error generated
+within the physical sector, Eq.~\eqref{eq:inframe}.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/paper_fig_leakage_s3.pdf}
+\caption{\label{fig:leakage}Leakage out of the physical sector for the dual avoided crossing.
+(a) Defect rate of the PBME, Eq.~\eqref{eq:D4}.  (b), (c) Closure bound $\beta$
+for $\rho^{22}$, Eq.~\eqref{eq:beta}, from PF-PBME and from PF-CCT.  (d) Ratio
+$\Lambda=\beta^2_{\rm PF\text{-}CCT}/\beta^2_{\rm PF\text{-}PBME}$; above the dashed
+line the correction increases the leakage.  Bars in (b)--(d), $95\%$ bootstrap
+intervals (in (b) and (c) mostly smaller than the symbols).}
+\end{figure*}
+
+\subsection{A conical intersection at the top of a barrier}
+\label{sec:ci-model-results}
+
+Figure~\ref{fig:ci-model} shows what happens in the second model.  Panel (a)
+shows the lower adiabatic surface $V_-$, with the intersection at the barrier
+top and the initial packet drawn by its contours at one and two standard
+deviations; panel (b) shows the diabatic surfaces at $R_y=0$ and the
+adiabatic surfaces at the initial $R_y=R_{y0}$, together with the initial
+density along $R_x$ and the mean energy $E$; and panels (d)--(k) show the
+quantum nuclear densities of the two diabatic states at $t=121$, $242$, $330$
+and $440$.  The packet
+starts in the left well with an energy well above the barrier, crosses the
+barrier top, where the two adiabatic surfaces touch, and is in the right well
+almost entirely by $t\approx\revCIrightMaxT$ (population $\revCIrightMax$).  On
+the way the electronic state changes: diabatic state $2$, which is the lower
+state in the right well, is populated during the first passage and reaches a
+population of $\revCIpTwoMax$ at $t=\revCIpTwoMaxT$.  The packet is reflected by
+the outer wall of the right well, recrosses the barrier top and is back in the
+left well by $t\approx\revCIrightMinT$, where only $\revCIrightMin$ of it remains
+on the right.  The densities of the two states develop nodal structure along
+$R_y$ after the passage, shaped by the coupling $\lambda R_y$, which vanishes on
+the line $R_y=0$ and changes sign across it [Fig.~\ref{fig:ci-model}(h)--(k)],
+and interference fringes along $R_x$ appear when the reflected and incoming
+parts of the packet overlap [Fig.~\ref{fig:ci-model}(g)].
+
+The QCLE describes this motion well but not exactly.  (Its values in
+Fig.~\ref{fig:ci-model} come from the solution on the grid with $320$ points
+along $R_x$, for which the densities were stored.)  Up to $t=500$ its
+populations and coherences follow the quantum ones closely
+[Fig.~\ref{fig:ci-model}(c), Fig.~\ref{fig:ci}]; its largest deviations over the
+whole window of the reference are $\revCIqqMaxRe$ in ${\rm Re}\,\rho^{12}$,
+$\revCIqqMaxIm$ in ${\rm Im}\,\rho^{12}$, $\revCIqqMaxPtwo$ in $\rho^{22}$ and
+$\revCIqqMaxUp$ in the upper adiabatic population, and the population of the
+right well differs by up to $\revCIqcleQmMax$ at $t=\revCIqcleQmT$, after the
+window shown.  The differences are resolved above the uncertainties from
+$t=\revCIqqFirstBIm$ for the imaginary part of the coherence and from
+$t=\revCIqqFirstBRe$ for the real part.  They come from the anharmonic term
+that the QCLE omits (Sec.~\ref{sec:model-ci}): the QCLE moves the nuclear
+Wigner function classically, and its marginals therefore lack the
+interference fringes of the quantum ones [Fig.~\ref{fig:ci-model}(l)] and
+develop sharper features at the turning points.  The QCLE also loses
+positivity where exact quantum dynamics cannot.  The marginal distribution of
+diabatic state $1$ in $R_x$ acquires a negative part, resolved above its
+uncertainty from $t=\revCInegOneXFirst$ and of weight $\revCInegOneXFourForty$
+at $t=440$, and the other marginals follow [Fig.~\ref{fig:ci-model}(m)].  This
+extends the observation of Gu and Schofield\cite{gu2026} to a model with two
+nuclear coordinates and a conical intersection.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig_ci_model.pdf}
+\caption{\label{fig:ci-model}Conical intersection at the top of a double-well barrier.
+(a) Lower adiabatic surface, intersection (star) and initial packet.
+(b) Diabatic and adiabatic cuts along $R_x$, with the initial density.
+(c) Populations of the right well and of diabatic state $2$.  (d)--(k) Quantum
+nuclear densities of diabatic states $1$ and $2$.  (l) Marginal of state $1$
+along $R_x$ at $t=440$; the inset shows the negative region of the QCLE
+marginal.  (m) Negative weights of the QCLE marginals.}
+\end{figure*}
+
+\subsection{Trajectory methods on the conical-intersection model}
+\label{sec:ci-results}
+
+Figure~\ref{fig:ci} compares the trajectory methods with exact quantum
+dynamics and with the QCLE reference, whose uncertainty is shown as a band.
+The PBME and PF-PBME are shown every $11$ time units; PF-CCT is shown by its
+orbit estimates (open squares) while they are certified and by the
+conditional estimator (filled squares) where it was evaluated, and the dotted
+line marks $t=\revCIwindowT$, the end of the interval assessed in
+Table~\ref{tab:summary}.  Against this reference the PBME departs early.  Its errors
+grow during the first passage through the intersection and reach
+$\revSumCiMaxPBME\times10^{-3}$, more than six times the tolerance; up to
+$t=\revCIwindowT$ it is accurate at only $\revCIPBMECatA$ of the
+$\revCIcells$ combinations of time and observable and in error at
+$\revCIPBMECatB$ (Table~\ref{tab:summary}).  PF-PBME roughly halves the mean error but
+is still in error at $\revCIPFPBMECatB$ combinations; during the first passage
+its errors have the opposite sign to those of the PBME, so that here too the
+way the trajectories are started and read decides much of the result.  PF-CCT is accurate at
+$\revCICCTCatA$ combinations and in error at none, with $\revCICCTCatU$
+unresolved and $\revCICCTCatX$ not assessed; its mean error over the
+combinations at which it is assessed is $\revSumCiMaeCCT\times10^{-3}$, against
+$\revSumCiMaePFPBME\times10^{-3}$ for PF-PBME and $\revSumCiMaePBME\times10^{-3}$ for
+the PBME.  As for the dual avoided crossing, the applied correction tracks the
+needed one up to $t=\revCIwindowT$ [Fig.~\ref{fig:method}(d), with open
+symbols for orbit estimates and filled symbols for conditional estimates].  The closure bound agrees: for
+$\rho^{22}$ the correction reduces the leakage at $\revCIboundPtwoReduced$ of
+the $\revCIboundN$ certified times and increases it at none.
+
+With output every $11$ time units, the orbit estimates remain certified up to
+$t=\revCIorbitCertLast$ for the coherences and $t=\revCIorbitCertLastMax$ for
+$\rho^{22}$.  The $\revDenseCctCert$ certified estimates after $t=330$, which
+are not counted in Table~\ref{tab:summary}, are all unresolved: their
+standard errors grow quickly as the tail of the corrections develops
+(Sec.~\ref{sec:horizon}).  Beyond these times the conditional estimator takes
+over.  At $t=\revCIwindowT$  it reproduces the needed correction within $\revCIaSixMaxZ$ standard errors for all three observables, with errors
+of at most $\revCIaSixMaxE$ relative to the QCLE.  At $t=550$ it fails: the
+error of ${\rm Re}\,\rho^{12}$ is $\revCIaSixReE\pm\revCIaSixReS$, outside the
+tolerance, and that of $\rho^{22}$ is $\revCIaSixPtwoE\pm\revCIaSixPtwoS$.  At the
+additional times $t=418$, $462$ and $484$, evaluated with half of the lines,
+the conditional estimates are all unresolved: their errors relative to the QCLE grow
+to $\revCondEmax\times10^{-3}$, comparable with the tolerance, with standard
+errors of up to $\revCondSeMax\times10^{-3}$ [Fig.~\ref{fig:ci}(d)--(f)].  The
+first-order correction thus works for this model up to a time between
+$440$ and $550$, and we show the comparison only up to $t=500$.  Its cost is
+moderate: the orbits took $\revCostPQh$ hours, against $\revCostQXh$ hours for
+the QCLE on the finest grid (Table~\ref{tab:summary} and
+Table~\ref{S-tab:cost} of the supplementary material).
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig_ci.pdf}
+\caption{\label{fig:ci}Trajectory methods for the conical-intersection model up to $t=500$.
+(a)--(c) Population of diabatic state $2$ and both parts of $\rho^{12}$; (d)--(f)
+errors relative to the QCLE.  Bars and bands, two standard errors; grey band,
+the tolerance; dotted line, $t=\revCIwindowT$.}
+\end{figure*}
+
+\subsection{Why the first-order correction fails at the barrier top}
+\label{sec:horizon}
+
+<<FIG:fig:horizon>>
+
+Why does a correction that works for the dual avoided crossing stop working
+for the conical-intersection model after $t\approx\revCIwindowT$?
+Figure~\ref{fig:horizon} traces the failure to the unstable motion at the top
+of the barrier, not to the intersection.  The correction of
+Eq.~\eqref{eq:cct} contains third derivatives of the trajectory with respect
+to its starting point.  A trajectory that lingers near the barrier top
+separates from its neighbours as $e^{\lambda_bt}$, and its derivatives grow
+accordingly.  The mean of the cube of the norm of the sensitivity matrix $J$ of the
+PF-PBME flow, $\langle\|J\|^3\rangle$, therefore grows as $e^{2\lambda_bt}$
+[Fig.~\ref{fig:horizon}(a), curve DW]: between $t=220$ and $660$ its growth
+rate is $\revSensDWRate$, against $2\lambda_b=\revTwoLambdaB$.  Switching off
+the electronic coupling leaves this growth almost unchanged
+($\revSensZeroRate$, curve DW0), and so does starting from the PBME initial
+distribution instead of the ring ($\revSensPBRate$, curve PBME); moving the
+seam of the intersection away from the barrier top leaves the stretching at
+the barrier ($\revSensShiftRate$, curve DWshift), whereas a model with the
+same intersection and a harmonic potential along $R_x$ shows almost none
+($\revSensHoxRate$, curve HOX).  The intersection matters here only because the model
+places it on the barrier top, which is also the dividing surface between the
+wells.
+
+Large derivatives make the correction heavy-tailed.  Trajectories that start
+close to the stable direction of the barrier top dwell there for a long time,
+and their corrections are larger the closer they start, so that the
+distribution of corrections develops a power-law tail whose index falls with
+time [Fig.~\ref{fig:horizon}(b), where the index is the Hill
+estimate\cite{hill1975} from the largest thirty of the one thousand orbit
+corrections].  Once the index falls below two, the variance
+of the correction is no longer finite and its sample mean converges slowly
+and erratically; orbit sampling stops certifying the mean after
+$t=\revCIorbitCertLast$ for the coherences and after
+$t=\revCIorbitCertLastMax$ for $\rho^{22}$.  The PBME and PF-PBME trajectories are stretched in the same way, but
+their estimates do not differentiate the flow and remain bounded, so their
+statistical errors do not grow.
+
+Sampling is not the only problem; the first-order expansion itself fails.
+This can be tested exactly in a reduced model that keeps only the double-well
+coordinate, in which the third-order Moyal term that separates classical from
+quantum dynamics plays the role of the excess coupling; it has the same
+structure, a third derivative in the momentum.  Evaluated by deterministic
+quadrature, without sampling, the first-order term accounts for
+$\revLeanRatioA$, $\revLeanRatioB$, $\revLeanRatioC$ and $\revLeanRatioD$ of the
+exact quantum correction at $t=330$, $440$, $550$ and $660$
+[Fig.~\ref{fig:horizon}(c)]: it is accurate to $t\approx440$, falls short at $550$
+and has the wrong sign at $660$.  The mean absolute value of the integrand grows
+at the rate $\revLeanRate$, again close to $2\lambda_b$, while the correction
+itself stays of order one, so that ever finer cancellation between
+trajectories is required.  The same onset, between $\lambda_bt=\revHorizonValid$
+and $\revHorizonFail$, is seen in the full model.  We therefore take a few
+instability times of the barrier as the horizon of first-order CCT for motion
+over a barrier.  The growth rate explains the mechanism; the onset itself is
+an observation, not a prediction.
+

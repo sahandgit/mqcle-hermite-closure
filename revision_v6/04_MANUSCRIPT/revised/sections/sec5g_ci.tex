@@ -1,0 +1,159 @@
+\subsection{A conical intersection at the top of a double-well barrier}
+\label{sec:ci-results}
+
+How do the QCLE and its trajectory approximations behave when the nuclear
+motion is two-dimensional, the forces do not commute, and the QCLE itself is
+inexact?  Figure~\ref{fig:ci} compares the calculations for the model of
+Sec.~\ref{sec:model-ci}.
+
+The QCLE follows exact quantum dynamics during the first passage through the
+barrier region and departs from it later.  Its error is resolved above the
+combined uncertainty of the two references from $t=\revCIqqFirstBIm$ in the
+imaginary part of the coherence, from $t=\revCIqqFirstBRe$ in the real part,
+and from $t=\revCIqqFirstBPtwo$ in $\rho^{22}$.  Up to $t=\revCIqcleWindow$,
+where the QCLE reference is converged, the largest deviations are
+$\revCIqqMaxRe$ and $\revCIqqMaxIm$ in the real and imaginary parts of
+$\rho^{12}$, $\revCIqqMaxPtwo$ in $\rho^{22}$ and $\revCIqqMaxUp$ in the upper
+adiabatic population, and the population of the right well differs by up to
+$\revCIqcleQmMax$, at $t=\revCIqcleQmT$.  These deviations come from the
+anharmonic term that the QCLE omits (Sec.~\ref{sec:model-ci}).  The QCLE also
+loses positivity where exact quantum dynamics cannot.  The marginal
+distribution of diabatic state $1$ in $R_x$ acquires a negative part, resolved
+above its uncertainty from $t=\revCInegOneXFirst$ and of total weight
+$\revCInegOneX$ at $t=\revCInegOneXT$, and the momentum distribution of state
+$2$ along $P_x$ a negative part of weight $\revCInegTwoPx$ at
+$t=\revCInegTwoPxT$.  The corresponding quantum marginals are non-negative by
+construction.  This extends the observation of Gu and Schofield\cite{gu2026}
+to a model with two nuclear coordinates and a conical intersection.
+
+The PBME, by contrast, departs from the QCLE early [Fig.~\ref{fig:ci}(b)--(d)].
+At the $\revCIcells$ comparison points up to $t=\revCIwindowT$, twenty output
+times and three observables, its error relative to the QCLE exceeds the
+tolerance at $\revCIPBMECatB$ points, and that of PF-PBME at
+$\revCIPFPBMECatB$.  PF-CCT is in error at none: $\revCICCTCatA$ estimates are
+accurate and $\revCICCTCatU$ unresolved.  At $t=\revCIwindowT$ orbit sampling
+can no longer certify the correction, but the conditional estimator of
+Sec.~\ref{sec:methods-traj} confirms it, with errors of at most
+$\revCIaSixMaxE$, within $\revCIaSixMaxZ$ standard errors.  The closure bound
+agrees: at the $\revCIboundN$ times at which the correction is certified, it
+reduces the leakage of $\rho^{22}$ significantly at $\revCIboundPtwoReduced$
+and increases it at none.  By $t=\revCIlineLast$ the correction has failed.
+The conditional estimator then gives an error of
+$\revCIaSixReE\pm\revCIaSixReS$ in ${\rm Re}\,\rho^{12}$, beyond the tolerance,
+and overshoots in $\rho^{22}$, $\revCIaSixPtwoE\pm\revCIaSixPtwoS$;
+Sec.~\ref{sec:horizon} shows why.
+
+The cost of the calculations (Table~\ref{tab:cost}) follows the dimension in
+which each works.  Exact quantum dynamics needs a grid in the two nuclear
+coordinates only and takes minutes.  The QCLE must resolve the
+four-dimensional phase space, and on the finest grid it takes about a day and
+several gigabytes of memory; the Hermite-coefficient equations, on a coarser
+grid and over a shorter time, take about as long.  The trajectory calculations
+need no grid.  For this model exact quantum dynamics is therefore the
+cheapest calculation, and the model serves to provide exact references; the
+cost of the trajectory methods becomes decisive only for systems with more
+nuclear coordinates, where grids cannot be used.
+
+\begin{table}[t]
+\caption{\label{tab:cost}Wall time and peak memory of the calculations for the
+conical-intersection model on one workstation with two physical cores.  The
+Hermite-coefficient propagation ran on two grids to $t=\revCIghT$; all other
+calculations to $t=\revCIT$, the conditional estimator to $t=\revCIlineLast$.}
+\begin{ruledtabular}
+\begin{tabular}{lrr}
+Calculation & Wall time (h) & Memory (GB)\\
+\colrule
+Exact quantum dynamics, four grids & $\revCostQMh$ & $\revCostQMGB$\\
+QCLE, finest grid & $\revCostQXh$ & $\revCostQXGB$\\
+Hermite-coefficient propagation & $\revCostGHh$ & $\revCostGHGB$\\
+PBME & $\revCostPBh$ & $\revCostPBGB$\\
+PF-PBME & $\revCostPFh$ & $\revCostPFGB$\\
+PF-CCT correction, orbits & $\revCostPQh$ & $\revCostPQGB$\\
+PF-CCT correction, conditional & $\revCostASixh$ & $\revCostASixGB$\\
+\end{tabular}
+\end{ruledtabular}
+\end{table}
+
+\subsection{Why the first-order correction fails at the barrier top}
+\label{sec:horizon}
+
+Why does the correction that works for the dual avoided crossing fail for the
+conical-intersection model after $t\approx\revCIwindowT$?
+Figure~\ref{fig:horizon} traces the failure to the unstable motion at the top
+of the double-well barrier.
+
+The correction of Eq.~\eqref{eq:cct} contains third derivatives of the
+trajectory with respect to its phase-space point.  A trajectory that lingers
+near the barrier top separates from its neighbours as $e^{\lambda_bt}$, and its
+derivatives grow accordingly.  The mean of the cube of the sensitivity matrix
+norm, $\langle\|J\|^3\rangle$, therefore grows as $e^{2\lambda_bt}$
+[Fig.~\ref{fig:horizon}(a)]: between $t=220$ and $660$ its growth rate is
+$\revSensDWRate$, against $2\lambda_b=\revTwoLambdaB$.  Switching off the
+electronic coupling leaves this growth almost unchanged ($\revSensZeroRate$), and
+moving the seam of the intersection away from the barrier top leaves the
+stretching at the barrier ($\revSensShiftRate$), whereas a model with the same
+intersection and a harmonic potential along $R_x$ shows almost none
+($\revSensHoxRate$).  The instability belongs to the barrier, not to the
+intersection; the intersection matters here only because the model places it
+on the barrier top, which is also the dividing surface between the wells.
+
+Large derivatives make the correction heavy-tailed.  Trajectories that start
+close to the stable direction of the barrier top dwell there long, and their
+corrections are larger the closer they start, so that the distribution of
+corrections develops a power-law tail whose index falls with time
+[Fig.~\ref{fig:horizon}(b)].  Once the index falls below two, the variance of
+the correction is no longer finite and orbit sampling cannot certify the mean,
+which happens at $t=\revCIwindowT$.  The PBME and PF-PBME trajectories are
+stretched in the same way, but their estimates do not differentiate the flow
+and remain bounded, so their statistical errors do not grow.
+
+Sampling is not the only problem: the first-order expansion itself fails.
+This can be tested exactly in a reduced model that keeps only the double-well
+coordinate, in which the third-order Moyal term that separates classical from
+quantum dynamics plays the role of the excess coupling; it has the same
+structure, a third derivative in the momentum.  Evaluated by deterministic
+quadrature, without sampling, the first-order term accounts for
+$\revLeanRatioA$, $\revLeanRatioB$, $\revLeanRatioC$ and $\revLeanRatioD$ of the
+exact quantum correction at $t=330$, $440$, $550$ and $660$
+[Fig.~\ref{fig:horizon}(c)]: it is accurate to $t\approx440$, falls short at
+$550$, and has the wrong sign at $660$.  The mean absolute value of the
+integrand grows at the rate $\revLeanRate$, again close to $2\lambda_b$, while
+the correction itself stays of order one, so that ever more precise
+cancellation between trajectories is required.  The same onset, between
+$\lambda_bt=\revHorizonValid$ and $\revHorizonFail$, is seen in the full model.
+We therefore take a few instability times of the barrier as the horizon of
+first-order CCT for motion over a barrier; the growth rate explains the
+mechanism, but the onset itself is an observation, not a prediction.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig_ci.pdf}
+\caption{\label{fig:ci}Conical intersection at the top of a double-well
+barrier.  (a) Diabatic potentials along $R_x$ at $R_y=0$ and adiabatic
+potentials along $R_x$ at $R_y=R_{y0}$, with the initial probability density of
+the packet along $R_x$.  (b)--(d) Population of diabatic state $2$, and real and
+imaginary parts of $\rho^{12}$, against time: exact quantum dynamics (black
+line), QCLE reference (blue line, with its uncertainty as a band), PBME (orange
+line), PF-PBME (purple line), and PF-CCT (squares with bars of two standard
+errors: orbit sampling up to $t=\revCIwindowT$, open squares; conditional
+estimator, filled squares).  The vertical dotted line marks $t=\revCIwindowT$.
+(e)--(g) Errors of the same quantities relative to the QCLE reference; the
+grey band marks the tolerance $\pm\revEps$.}
+\end{figure*}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig_horizon.pdf}
+\caption{\label{fig:horizon}Origin of the time horizon of first-order CCT.
+(a) Mean cube of the norm of the sensitivity matrix of the PF-PBME flow against
+time for the conical-intersection model (DW), the same model with the
+electronic coupling switched off (DW0), with the seam moved away from the
+barrier top (DWshift), with the PBME initial distribution (PBME), and with a
+harmonic potential along $R_x$ (HOX); the dashed line has the slope
+$2\lambda_b$.  (b) Tail index of the distribution of sensitivity norms
+(Hill estimate from the largest hundred values) against time; a tail index
+below two means that the variance of the corresponding correction diverges.
+(c) Ratio of the first-order term to the exact quantum correction in the
+reduced double-well model, against $\lambda_bt$, with its quadrature
+uncertainty.}
+\end{figure*}

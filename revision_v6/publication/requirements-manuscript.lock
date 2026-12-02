@@ -1,0 +1,3 @@
+# Numerical/figure dependencies, plus the PDF reader used by build.sh.
+-r requirements.lock
+pypdf==6.21.4

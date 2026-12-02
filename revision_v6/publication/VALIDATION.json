@@ -1,5 +1,5 @@
 {
-  "publication": "revised-publication-2026-12-02",
+  "publication": "revised-publication-2026-12-02-with-manuscript",
   "validation_date": "2026-12-02",
   "scope": "Reproducibility and software validation of the archived numerical code and evidence. No new production simulation.",
   "environment": {
@@ -71,11 +71,17 @@
     "status": "PASS",
     "algorithm": "SHA-256",
     "manifest": "revision_v6/publication/MANIFEST.json",
-    "files": 5067
+    "files": 5255
   },
   "preservation": {
     "scientific_sources_and_saved_results": "Original bytes retained",
     "unrelated_user_manifest": "Retained locally; not committed",
-    "manuscript_prose": "Excluded from code/data publication"
+    "manuscript_prose": "Latest revised authoring workspace and final submission published at the author's explicit request; original document bytes retained."
+  },
+  "manuscript_validation": {
+    "status": "PASS",
+    "record": "revision_v6/publication/MANUSCRIPT_VALIDATION.json",
+    "manifest": "revision_v6/publication/MANUSCRIPT_MANIFEST.json",
+    "software_tests": "Earlier 342-test results retained; numerical sources are byte-identical and have not been rerun for this document-only update."
   }
 }

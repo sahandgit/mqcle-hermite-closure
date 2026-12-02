@@ -1,0 +1,16 @@
+\begin{table*}[t]
+\caption{\label{tab:summary}Accuracy and cost of the trajectory methods relative to the QCLE: mean and largest absolute
+errors in units of $10^{-3}$, numbers of estimates that are accurate (A), in error (B), unresolved (U) and not assessed (X),
+and wall time in hours.}
+\begin{ruledtabular}
+\begin{tabular}{lcccccccc}
+ & \multicolumn{4}{c}{Dual avoided crossing} & \multicolumn{4}{c}{Conical intersection} \\
+\cline{2-5}\cline{6-9}
+Method & mean & largest & A/B/U & cost & mean & largest & A/B/U/X & cost\\
+\colrule
+PBME & $\revSumDacMaePBME$ & $\revSumDacMaxPBME$ & \revSumDacCatPBME & 0.6--13 & $\revSumCiMaePBME$ & $\revSumCiMaxPBME$ & \revSumCiCatPBME & $1.5$\\
+PF-PBME & $\revSumDacMaePFPBME$ & $\revSumDacMaxPFPBME$ & \revSumDacCatPFPBME & 0.3--3.5 & $\revSumCiMaePFPBME$ & $\revSumCiMaxPFPBME$ & \revSumCiCatPFPBME & $0.26$\\
+PF-CCT & $\revSumDacMaeCCT$ & $\revSumDacMaxCCT$ & \revSumDacCatCCT & 1.6--19 & $\revSumCiMaeCCT$ & $\revSumCiMaxCCT$ & \revSumCiCatCCT & $3.3$\\
+\end{tabular}
+\end{ruledtabular}
+\end{table*}
