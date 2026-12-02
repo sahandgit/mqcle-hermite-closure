@@ -2,6 +2,8 @@
 __pycache__/
 *.py[cod]
 .pytest_cache/
+.venv/
+venv/
 
 # Manuscript sources, PDFs and LaTeX build products stay out of the public
 # repository until publication.  The generated macro file is tracked.

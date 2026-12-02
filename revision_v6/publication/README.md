@@ -81,6 +81,13 @@ unpacked production evidence is included. No scientific failure is relabeled.
 
 ## Tests and new calculations
 
+The publication checks are recorded in `VALIDATION.json`. The saved-evidence
+replay reproduced all 365 revised numerical macros exactly and generated all
+eight figure pairs (PDF and PNG). The independent Tully reproduction check
+had a maximum discrepancy of 1.47e-14. These are software and reproducibility
+checks; they do not change the archived scientific conclusions or establish
+new evidence of CCT accuracy.
+
 The original tests are available with `python -m pytest tests -q`.
 Revision tests are in `revision_v6/08_CODE/reviewer_pipeline/tests`; set
 `PYTHONPATH=revision_v6/08_CODE` to import that package. Recorded code

@@ -4,7 +4,7 @@
   "scope": "Revised numerical code, dependencies, unpacked production evidence and original field archives. Manuscript prose and duplicate packaged archives excluded.",
   "files": {
     ".gitattributes": "9481d1f1ddc12e4b5158e17995285465bf029202893c15ee12aba9ae2aa7ce57",
-    ".gitignore": "fecc16f6759e8a4433a3e1380262cd5996f92d8d0e328f98e3904f3b218e0e04",
+    ".gitignore": "3479f063ee0360b531d3e6f6444017dc895529af9378f3d77e4642b794e08d58",
     "LICENSE": "dcfc23a2e2229117304ee40126d84bafb60e9ce6379cbab3bb9925a2f837e675",
     "README.md": "74728a8173cf519e35b8fa7489c9784b38af669c1f0f9de3ba6b2a2fd542fbcf",
     "configs/base.yaml": "b609512a7c091057fe7b0db95ebb4f4a57d4b0d6b8930df6939ffc46effc8734",
@@ -4960,7 +4960,8 @@
     "revision_v6/package_rev1.cmd": "2538d990552934db144c0ccfd19cee8a52094d4277b0f6870c44ac82f7a0bfaa",
     "revision_v6/package_rev2.cmd": "75c8d47bf423c2f74e0ca1d8a644ba0c05126d5f9df6b49ad20e5488c4361fb7",
     "revision_v6/package_rev3.cmd": "d7b7102b8cadcaf2f224314703e1e76c5e929d155cda1de3524cbb6304bf76fa",
-    "revision_v6/publication/README.md": "18cc9beb2ebaf88daf1611f8dd83dfc8ede092f5e07f40e8b24f8175ca16df34",
+    "revision_v6/publication/README.md": "8db1d71e7f3d95998a9846147acd98710401955f43c3d1f34644ca81f3a86a69",
+    "revision_v6/publication/VALIDATION.json": "ea6164fd8a1cf58ef4746a8735cc34422ccbdb11c441389a3ab334aa227474b5",
     "revision_v6/publication/inputs/paper_values.tex": "d2655a72d8eb43773ca0bb58e973b0f313d1b59e652a7bb6c985fbf59381957c",
     "revision_v6/publication/reproduce.py": "5ae0ac8c29caeadf01c508aa1c9ce3bd1676ead7308224b9beecd76e41d319d0",
     "revision_v6/publication/requirements.lock": "15b49830e069ad5e2cee5034c85d01bd2ef27984cc0e54d18a943e920d9efa25",
