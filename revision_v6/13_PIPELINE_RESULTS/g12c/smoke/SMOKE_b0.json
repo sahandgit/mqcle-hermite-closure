@@ -1,0 +1,15 @@
+{
+ "uid": "SMOKE_b0",
+ "batch": 0,
+ "observables": [
+  "p2",
+  "re_c12",
+  "im_c12",
+  "trace",
+  "meanP"
+ ],
+ "seconds": 2.6,
+ "platform": "linux",
+ "npz_sha256": "8d8b6709780d185ab427a752a78af980466dace023c72d54023784c01e79f183",
+ "completed_utc": "2026-11-16T16:21:06Z"
+}

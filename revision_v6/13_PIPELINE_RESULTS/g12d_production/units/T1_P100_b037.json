@@ -1,0 +1,52 @@
+{
+ "uid": "T1_P100_b037",
+ "kind": "main",
+ "P0": 100,
+ "times": [
+  240.0,
+  300.0,
+  360.0,
+  600.0
+ ],
+ "h": 1.0,
+ "B": 120,
+ "batch": 37,
+ "master_seed": 20261116,
+ "spawn_key": [
+  1,
+  5,
+  0,
+  37,
+  0
+ ],
+ "observables": [
+  "p2",
+  "re_c12",
+  "im_c12",
+  "trace",
+  "meanP"
+ ],
+ "sampler": "signopt",
+ "rng": {
+  "master_seed": 20261116,
+  "spawn_key": [
+   1,
+   5,
+   0,
+   37,
+   0
+  ],
+  "bit_generator": "PCG64DXSM",
+  "construction": "np.random.Generator(np.random.PCG64DXSM(np.random.SeedSequence(master_seed, spawn_key=spawn_key)))"
+ },
+ "finite": true,
+ "code_fingerprint": "f421fc5e1a15be38",
+ "integrator": "RK4 (two half steps per interval) + adjoint RK4; composite Simpson",
+ "platform": "win32",
+ "python": "3.13.14",
+ "numpy": "2.4.0",
+ "seconds": 69.4,
+ "peak_rss_mb": 72.92578125,
+ "npz_sha256": "15a0bfc45c36d1319e87b8921eb5a316212c16b8397ed233778651aee7c3dc0e",
+ "completed_utc": "2026-11-17T11:55:18Z"
+}

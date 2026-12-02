@@ -1,0 +1,14 @@
+{
+ "utc": "2026-11-24T16:04:44Z",
+ "note": "G13-2D-CI Amendment A5 code manifest (S20261124-03)",
+ "files": {
+  "08_CODE/reviewer_pipeline/g13x.py": "72353598262f1213408ef5e36beb558c0af8d0251cf586a0f2ae76d01a81fdd1",
+  "08_CODE/reviewer_pipeline/g13x_cli.py": "dece39e57e2adac722e7b345d0adcaa223914d43f0cf977d3db81f496954cc20",
+  "08_CODE/reviewer_pipeline/tests/test_g13x.py": "1684068dbd571e85a14f4b6dc03ced2c322cda940a81d524a8a8f5aa42cf6944",
+  "configs/g13x_v1.yaml": "cf7f54d4573c0439aefcf82310f6773ec61aee06e9af35477f31c42894fe67f1",
+  "configs/g13x_v1_vmtest.yaml": "9690525852c16187be24922eac55deab3102f50f1283a08109ef22749be7462d",
+  "run_g13x.cmd": "5cde223139fddc28f92d0f277126e8aa2e451ccf923224b69b22d36b1c70f4a2",
+  "package_g13x.cmd": "c5dc7aa236b7e237c3cfd6f0faa56eb29a93b50c2ee126915da83a7a04b6d5ac",
+  "README_G13X_WINDOWS.md": "92ed34a55b695d730723a567e223d7dcac309be0b828cdeffc85a02a55a4795d"
+ }
+}

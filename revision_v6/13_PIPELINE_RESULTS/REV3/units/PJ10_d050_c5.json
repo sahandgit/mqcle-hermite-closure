@@ -1,0 +1,37 @@
+{
+ "seed": 20265824,
+ "seed_group": 5,
+ "chunk": 200000,
+ "n_chunks": 6,
+ "dt": 0.5,
+ "T": 6000.0,
+ "n_steps": 12000,
+ "diag": {
+  "trace_t0": 1.0003491372612183,
+  "trace_drift": 1.2989609388114332e-13,
+  "energy_drift": 2.5165674769067614e-07,
+  "radius_drift": 6.746603276042151e-12,
+  "fraction_negative_weight": 0.148955,
+  "per_sample_sd_rho00_t0": 0.7978953362620366
+ },
+ "P0": 10.0,
+ "R0": -15.0,
+ "sigma_R": 1.0,
+ "base_seed": 20260819,
+ "uid": "PJ10_d050_c5",
+ "unit": {
+  "uid": "PJ10_d050_c5",
+  "kind": "PJ10",
+  "dt": 0.5,
+  "ci": 5
+ },
+ "code_key": "db587e02e6e60c06",
+ "wall_s": 4526.612183332443,
+ "peak_rss_mb": 374.31640625,
+ "platform": "win32",
+ "platform_long": "Windows-11-10.0.26200-SP0",
+ "numpy": "2.4.0",
+ "nonfinite_arrays": [],
+ "npz_sha256": "669ad1453c59a88acd7bf8619eff3f191bc0572ea47089c8bacaddad0373f211",
+ "completed_utc": "2026-12-01T17:01:13Z"
+}

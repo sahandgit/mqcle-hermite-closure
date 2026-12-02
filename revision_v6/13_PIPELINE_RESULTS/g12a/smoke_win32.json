@@ -1,0 +1,28 @@
+{
+ "status": "PASS",
+ "max_abs_dev_vs_reference": {
+  "w": 0.0,
+  "O": 0.0,
+  "dO": 2.7755575615628914e-17,
+  "fj_dO": 0.0,
+  "adjGL_dO": 1.3877787807814457e-17
+ },
+ "c1_max_rel": {
+  "f": 0.0,
+  "Df": 6.230194075435013e-17,
+  "D2f": 1.168750303341464e-16,
+  "D3f": 2.1398510592833378e-16
+ },
+ "fj_minus_adjGL": 9.768321991565632e-09,
+ "environment": {
+  "platform": "win32",
+  "python": "3.13.14",
+  "numpy": "2.4.0"
+ },
+ "reference_environment": {
+  "platform": "linux",
+  "python": "3.10.12",
+  "numpy": "2.2.6"
+ },
+ "seconds": 30.39
+}

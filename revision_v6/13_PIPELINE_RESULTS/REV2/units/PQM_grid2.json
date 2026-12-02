@@ -1,0 +1,32 @@
+{
+ "nx": 512,
+ "ny": 256,
+ "dt": 0.25,
+ "box": [
+  1.8974,
+  1.5811
+ ],
+ "saves": 100,
+ "diag_s": 28.775665044784546,
+ "reproduction_max_abs_diff": 0.0,
+ "reproduction_reference": "QM_grid2",
+ "uid": "PQM_grid2",
+ "unit": {
+  "uid": "PQM_grid2",
+  "kind": "PQM",
+  "variant": "grid2",
+  "ref": "QM_grid2"
+ },
+ "code_key": "25cb61e6101d8e6b",
+ "wall_s": 139.49705410003662,
+ "peak_rss_mb": 112.73828125,
+ "platform": "win32",
+ "platform_long": "Windows-11-10.0.26200-SP0",
+ "numpy": "2.4.0",
+ "nonfinite_arrays": [
+  "rmin2_xPx",
+  "rmin2_yPy"
+ ],
+ "npz_sha256": "473125e519de018afdfd63b6c45fc031632edb2aa0e42580b803d8659f0a9aad",
+ "completed_utc": "2026-11-30T03:07:04Z"
+}

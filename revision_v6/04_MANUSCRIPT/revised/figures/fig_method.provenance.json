@@ -1,0 +1,56 @@
+{
+ "inputs_sha256": {
+  "27_TULLY_DAC_ALL_METHODS/P010/pf_cct.csv": "d860da7296067962f2c982e1be7563cc159f6a2f378952978f3e8f864e09153a",
+  "27_TULLY_DAC_ALL_METHODS/P020/pf_cct.csv": "d7473bc09cb51913342ce05107bb55931b777ea7da5da4e54d73ac922742f673",
+  "27_TULLY_DAC_ALL_METHODS/P030/pf_cct.csv": "8caf5cbd222d0c1b991d5b3a0e0c0bc8c48c974dff6399dd272e87653c9bf499",
+  "27_TULLY_DAC_ALL_METHODS/P040/pf_cct.csv": "f3542c3384cfc29ff1442e9f9749add192f85a15548e4edca66d0073b3a3c36c",
+  "27_TULLY_DAC_ALL_METHODS/P070/pf_cct.csv": "d7c7156eb80c1cc9047437ff97868f46a9d9036d6f0270489eec7090218c5472",
+  "27_TULLY_DAC_ALL_METHODS/P100/pf_cct.csv": "25ef19ff7e7050f432783d540be3810c53b1e7632dfd0e68cf98022e0e7a13af",
+  "G13_2DCI_A5_1/table_methods_vs_qcle_a51.csv": "8caeb43c9dc0d67728b111c9821819bd2e1867571bb41a5edb9d438f5305c7aa",
+  "REV1/A4/table_g13ci_A4.csv": "3705cda1dee9a23c95eada3962ac141b8a8757e86e0ecb29c1371189d6988931"
+ },
+ "stats": {
+  "dac": {
+   "maxneed_10_rho22": 0.0484232585113211,
+   "maxneed_10_adiab_upper": 0.0487803154749636,
+   "maxneed_10_re_rho12": 0.0237205317168781,
+   "maxneed_10_im_rho12": 0.001642495890801,
+   "maxneed_20_rho22": 0.029780604131648097,
+   "maxneed_20_adiab_upper": 0.029768746040818195,
+   "maxneed_20_re_rho12": 0.017491071875615216,
+   "maxneed_20_im_rho12": 0.005986233388248496,
+   "maxneed_30_rho22": 0.010863452935736428,
+   "maxneed_30_adiab_upper": 0.011885243318630723,
+   "maxneed_30_re_rho12": 0.006906867125894001,
+   "maxneed_30_im_rho12": 0.006625725129514101,
+   "maxneed_40_rho22": 0.007550938951209063,
+   "maxneed_40_adiab_upper": 0.0027813569121833415,
+   "maxneed_40_re_rho12": 0.0028524650315326014,
+   "maxneed_40_im_rho12": 0.0064384948447930995,
+   "maxneed_70_rho22": 0.005688067915974482,
+   "maxneed_70_adiab_upper": 0.005764793682866698,
+   "maxneed_70_re_rho12": 0.004568502558315285,
+   "maxneed_70_im_rho12": 0.005372139108410501,
+   "maxneed_100_rho22": 0.0016495003913575834,
+   "maxneed_100_adiab_upper": 0.0015103123037966126,
+   "maxneed_100_re_rho12": 0.001500240687465515,
+   "maxneed_100_im_rho12": 0.0021513557277874004,
+   "cells_needed_gt_2eps": 33,
+   "moved_toward_qcle": 33
+  },
+  "ci": {
+   "p2_PF-CCT": 30,
+   "p2_PF-CCT_maxneed": 0.0165890634138065,
+   "p2_PF-CCT (A6)": 6,
+   "p2_PF-CCT (A6)_maxneed": 0.021934432336293,
+   "re_PF-CCT": 30,
+   "re_PF-CCT_maxneed": 0.0152582779486587,
+   "re_PF-CCT (A6)": 6,
+   "re_PF-CCT (A6)_maxneed": 0.0192850055851942,
+   "im_PF-CCT": 30,
+   "im_PF-CCT_maxneed": 0.0084319112148934,
+   "im_PF-CCT (A6)": 6,
+   "im_PF-CCT (A6)_maxneed": 0.009391244760262
+  }
+ }
+}

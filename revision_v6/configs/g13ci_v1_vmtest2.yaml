@@ -1,0 +1,37 @@
+# G13-2D-CI v1 SMOKE configuration: tiny grids, T = 40; non-inferential (tests the pipeline, resume and memory gate only).
+benchmark: G13-2D-CI
+version: v1-vmtest2
+out_dir: 13_PIPELINE_RESULTS_G13_2DCI_v1_VMTEST2
+master_seed: 20261122
+registration: 02_ALGORITHMS/G13CI_REGISTRATION.md
+registration_sha256: 6ccb09b630abe313181e80d0d3a5368b1191af6ab29653389747a96e9d9af602
+code_manifest: configs/g13ci_v1_code_manifest.json
+src_sha: eac21733bcfc0c8f
+model: {M: 2000.0, wx: 0.02, bw: 2.0, tau: 0.5, ry: 0.5, eps: 1.5, ny0: 2.0}
+T: 110.0
+n_out: 10
+box: {x: 1.5874, y: 1.1068, Px: 43.844, Py: 22.136}
+qm:
+  box_x: 1.8974
+  box_y: 1.5811
+  variants:
+    base: {nx: 64, ny: 32, dt: 0.5}
+    grid2: {nx: 128, ny: 64, dt: 0.5}
+    dt2: {nx: 64, ny: 32, dt: 0.25}
+qs:
+  variants:
+    base: {grid: [16, 8, 16, 8], dt: 1.0, stage: 1}
+    dt2: {grid: [16, 8, 16, 8], dt: 0.5, stage: 1}
+    gc: {grid: [12, 8, 12, 8], dt: 1.0, stage: 2}
+    rx: {grid: [20, 8, 20, 8], dt: 1.0, stage: 2}
+gh:
+  safety: 0.8
+  variants:
+    base: {grid: [16, 8, 16, 8], rho_bar: 2.3467, T: 22.0, n_out: 2}
+    gc: {grid: [12, 8, 12, 8], rho_bar: 1.7732, T: 22.0, n_out: 2}
+pb: {N: 2000, n_blocks: 2, batches: 2, dt: 0.5}
+pf: {N: 500, batches: 2}
+pq: {B: 4, batches: 2, h: 1.0, refine: 2, window: [11.0, 2]}
+estimates: {qm_s_per_pt_step: 2.0e-7, qs_s_per_pt_step: 2.0e-7, qs_bytes_per_pt: 330, gh_s_per_pt_rhs: 5.0e-7, gh_bytes_per_pt: 400,
+            pb_s_per_traj_step: 1.5e-6, pf_s_per_traj_au: 1.5e-6, pq_s_per_traj_au: 6.0e-4, pq_gb_per_traj: 2.0e-4}
+resources: {max_ram_gb: 8.0, headroom_gb: 2.0, fft_workers: 2, checkpoint_minutes: 0.0, wait_s: 60, keep_checkpoints: false, speed_factor: 1.0}

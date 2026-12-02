@@ -1,0 +1,32 @@
+{
+ "utc": "2026-11-27T22:58:27Z",
+ "platform": "Windows-11-10.0.26200-SP0",
+ "native_windows": true,
+ "environment": {
+  "python": "3.13.14",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "machine": "AMD64",
+  "cpu_count": 4,
+  "ram_gb": 15.74899673461914,
+  "packages": {
+   "numpy": "2.4.0",
+   "scipy": "1.16.3",
+   "sympy": "1.14.0",
+   "matplotlib": "3.10.8",
+   "yaml": "6.0.3",
+   "h5py": "3.16.0"
+  },
+  "threads_env": {
+   "OMP_NUM_THREADS": "1",
+   "OPENBLAS_NUM_THREADS": "1",
+   "MKL_NUM_THREADS": "1"
+  }
+ },
+ "available_gb": 4.882328033447266,
+ "ram_source": "psutil",
+ "total_gb": 15.74899673461914,
+ "code_key": "84bc6e43dae34fa9",
+ "allow_unfrozen": false,
+ "bad": [],
+ "status": "PASS"
+}

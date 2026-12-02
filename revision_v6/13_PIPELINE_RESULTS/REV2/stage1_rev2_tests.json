@@ -1,0 +1,189 @@
+{
+ "utc": "2026-11-30T03:01:57Z",
+ "code_key": "25cb61e6101d8e6b",
+ "platform": "Windows-11-10.0.26200-SP0",
+ "status": "PASS",
+ "tests": {
+  "test_rev2.test_constants_and_registry": {
+   "status": "PASS",
+   "result": {
+    "max_rel_diff": 1.734723475976807e-16,
+    "lambda_b": 0.01414213562373095,
+    "n_units": 19
+   },
+   "s": 0.020181894302368164
+  },
+  "test_rev2.test_lean_ports_golden": {
+   "status": "PASS",
+   "result": {
+    "max_rel_diff": 2.0761690524169433e-16,
+    "at": "golden.lex.Ef1"
+   },
+   "s": 11.011964797973633
+  },
+  "test_rev2.test_lean_qm_and_adjoint": {
+   "status": "PASS",
+   "result": {
+    "norm_drift": 3.965716643961059e-12,
+    "k1": 3.1137853547393944e-08,
+    "k3": 0.006616257412582903
+   },
+   "s": 34.10609674453735
+  },
+  "test_rev2.test_pqx_reproduces_run_qx_and_resumes": {
+   "status": "PASS",
+   "result": {
+    "max_diff_vs_run_qx": 0.0,
+    "pop_from_marginals": 4.440892098500626e-16,
+    "right_from_marginals": 3.3306690738754696e-16,
+    "resume_max_diff": 0.0
+   },
+   "s": 4.268205404281616
+  },
+  "test_rev2.test_pqm_reproduces_run_qm_and_wigner": {
+   "status": "PASS",
+   "result": {
+    "max_diff_vs_run_qm": 0.0,
+    "wigner_norm": 4.440892098500626e-16,
+    "interp_at_own_nodes": 3.1086244689504383e-15,
+    "N1_xPx_gaussian": 6.246793569803573e-16,
+    "n_Px_norm": 1.1226990115353885e-07
+   },
+   "s": 5.46344518661499
+  },
+  "test_rev2.test_closure_rule_and_cicb": {
+   "status": "PASS",
+   "result": {
+    "b2_harmonic_le1": 9.992007221626409e-16,
+    "b2_m2_recovered": 2.6645352591003757e-15,
+    "synthetic_class": "reduced",
+    "cicb_classes_t11": [
+     "reduced",
+     "negligible",
+     "reduced"
+    ]
+   },
+   "s": 0.2974436283111572
+  },
+  "test_rev2.test_symbolic_ci_harmonic_selection": {
+   "status": "PASS",
+   "result": {
+    "K": 3,
+    "exact_selection_and_coefficients": {
+     "p2|k=0": true,
+     "p2|k=1": true,
+     "p2|k=2": true,
+     "p2|k=3": true,
+     "re_c12|k=0": true,
+     "re_c12|k=1": true,
+     "re_c12|k=2": true,
+     "re_c12|k=3": true,
+     "im_c12|k=0": true,
+     "im_c12|k=1": true,
+     "im_c12|k=2": true,
+     "im_c12|k=3": true
+    },
+    "pbme_p2_m2_nonzero_by_k": {
+     "0": false,
+     "1": false,
+     "2": false,
+     "3": true
+    }
+   },
+   "s": 1.7054109573364258
+  },
+  "test_rev2.test_cidg_reproduces_development": {
+   "status": "PASS",
+   "result": {
+    "max_rel_diff": 0.0,
+    "corr_440": -0.48785142637531703,
+    "Ex_over_Vb_top8_440": [
+     1.2810533713386112,
+     1.3604286963460304,
+     1.3700406109429948
+    ]
+   },
+   "s": 2.15289568901062
+  },
+  "test_rev2.test_analysis_synthetic": {
+   "status": "PASS",
+   "result": {
+    "ratio": 0.49999999999999956,
+    "u_quad": 0.003000000000000001,
+    "N2_Px": {
+     "max": 0.002,
+     "t_max": 33.0,
+     "u_at_max": 0.00019999999999999987,
+     "resolved_at_max": true,
+     "first_resolved_t": 22.0,
+     "n_resolved_saves": 2,
+     "min_rel_at_max": -1.0
+    },
+    "D1_x": 0.03333333333333337
+   },
+   "s": 0.002980470657348633
+  },
+  "test_g13x.test_expi_pair_equals_expi": {
+   "status": "PASS",
+   "result": {
+    "(17, 9, 13, 7)": {
+     "max_abs_diff": 0.0,
+     "bitwise": true
+    },
+    "(16, 8, 12, 8)": {
+     "max_abs_diff": 0.0,
+     "bitwise": true
+    }
+   },
+   "s": 0.018389225006103516
+  },
+  "test_g13x.test_slab_equals_strang4d_small_grids": {
+   "status": "PASS",
+   "result": {
+    "max_field_diff": 0.0,
+    "max_obs_diff": 2.220446049250313e-16,
+    "cases": 12
+   },
+   "s": 7.685352325439453
+  },
+  "test_g13x.test_checkpoint_roundtrip_and_rejection": {
+   "status": "PASS",
+   "result": {
+    "ok": true
+   },
+   "s": 0.16639280319213867
+  },
+  "test_g13x.test_analysis_rules": {
+   "status": "PASS",
+   "result": {
+    "ok": true
+   },
+   "s": 0.00092315673828125
+  },
+  "test_g13x.test_pf_seeds_and_dense_grid": {
+   "status": "PASS",
+   "result": {
+    "seeds_match": 10,
+    "h": 1.0,
+    "grid_points": 1101
+   },
+   "s": 0.012947559356689453
+  },
+  "test_g13x.test_pf_dense_reproduces_registered_outputs_small_N": {
+   "status": "PASS",
+   "result": {
+    "max_abs_diff": 0.0
+   },
+   "s": 1.194559097290039
+  },
+  "test_g13x.test_slab_reproduces_qs_base_on_gf": {
+   "status": "PASS",
+   "result": {
+    "t=0": 1.1102230246251565e-16,
+    "t=11": 3.3306690738754696e-16,
+    "t=22": 5.551115123125783e-17
+   },
+   "s": 103.75462365150452
+  }
+ }
+}

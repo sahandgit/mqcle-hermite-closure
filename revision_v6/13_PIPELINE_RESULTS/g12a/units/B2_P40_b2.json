@@ -1,0 +1,23 @@
+{
+ "uid": "B2_P40_b2",
+ "kind": "pbme",
+ "group": "B2",
+ "P0": 40,
+ "batch": 2,
+ "B": 12500,
+ "h": 1.0,
+ "est": 32.0,
+ "observables": [
+  "p2",
+  "re_c12",
+  "im_c12",
+  "trace"
+ ],
+ "rng": "numpy PCG64 default_rng",
+ "integrator": "RK4 (two half steps per interval) + adjoint RK4",
+ "lean_rhs_max_rel_diff": 6.825312325448101e-17,
+ "seconds": 19.52,
+ "peak_rss_mb": 43.43359375,
+ "npz_sha256": "6f98e8524dc12997cb06ae6c6ab216011fd1f101a4a226953cdf535948514e7c",
+ "completed_utc": "2026-11-16T14:59:29Z"
+}

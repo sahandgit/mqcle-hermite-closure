@@ -1,0 +1,68 @@
+paths:
+  code_manifest: configs/code_manifest.json
+  raw_references: ../results/raw
+  reference_manifest: configs/reference_manifest.json
+  reference_manifest_g12d: configs/reference_manifest_g12d.json
+  results: 13_PIPELINE_RESULTS_VMTEST313_INT2
+resources:
+  checkpoint_every_batches: 1
+  low_priority: false
+  max_ram_gb: 1.5
+  max_ram_gb_legacy: 1.5
+  max_threads: 2
+  max_workers: 1
+  reserve_ram_gb: 0.2
+  resume: true
+  trajectory_batch_size: 120
+  workers: 2
+stages:
+  anharmonic_ci:
+    authorized: false
+  c6_diagnostic:
+    authorized: true
+    batch: 2
+    master_seed: 3
+    n_batches: 2
+    n_ref: 2
+    times_override:
+    - 600.0
+    - 700.0
+    - 800.0
+  g12a_diagnostic:
+    authorized: true
+    runbook: 06_LOCAL_EXECUTION/session_records/S20261116-03_RUNBOOK.md
+  tully_pilot:
+    P0:
+    - 30
+    - 40
+    batch: 120
+    hmax: 1.0
+    n_batches: 5
+    n_refine: 40
+    sampler: signopt
+  tully_production:
+    P0:
+    - 10
+    - 30
+    - 40
+    - 70
+    - 100
+    batch: 120
+    hmax: 1.0
+    n_batches: 25
+    n_refine: 40
+    sampler: signopt
+  tully_production_g12d:
+    P0:
+    - 100
+    authorization: G12-D researcher decision 2026-11-16; 02_ALGORITHMS/G12D_PRODUCTION_REGISTRATION.md
+    authorized: true
+    batch: 6
+    hmax: 1.0
+    master_seed: 3
+    mode: vmtest
+    n_batches: 12
+    n_ref: 3
+    nboot: 20000
+    override_pilot_gate: true
+version: 2

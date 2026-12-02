@@ -1,0 +1,29 @@
+{
+ "resumed_from_save": 0,
+ "n_points": 6291456,
+ "steps": 1100,
+ "dt": 1.0,
+ "chunk_bytes": 16777216,
+ "n_adv_blocks": 32,
+ "n_el_blocks": 96,
+ "s_per_pt_step_this_process": 6.261002060496552e-07,
+ "uid": "QX_y32",
+ "unit": {
+  "uid": "QX_y32",
+  "kind": "QX",
+  "grid": [
+   96,
+   32,
+   64,
+   32
+  ],
+  "dt": 1.0
+ },
+ "code_key": "b2b38c9d10f09b02",
+ "wall_s": 4399.7465736866,
+ "peak_rss_mb": 587.93359375,
+ "platform": "win32",
+ "platform_long": "Windows-11-10.0.26200-SP0",
+ "npz_sha256": "dc248b132a7d1d1cc8638152a8d5b6dead537003ead139bc4968aa8f30fed4f8",
+ "completed_utc": "2026-11-24T21:44:19Z"
+}

@@ -1,0 +1,26 @@
+# G13-2D-CI Amendment A6 PRODUCTION configuration (02_ALGORITHMS/G13CI_AMENDMENT_A6.md with A6.1 and A6.2).  Native Windows.
+# Output 13_PIPELINE_RESULTS/G13_2DCI_A6.  Conditional-line PF-CCT: frozen PF-CCT on graded P_x lines, 4 quarter-turn phases per draw.
+benchmark: G13-2D-CI
+amendment: A6
+out_dir: 13_PIPELINE_RESULTS/G13_2DCI_A6
+registration: 02_ALGORITHMS/G13CI_AMENDMENT_A6.md
+registration_sha256: ea9069742c0dda9e7f1d363858e07212aecc58e2faca3145d0f6791d6937587e
+g13:
+  config: configs/g13ci_v1.yaml
+  config_sha256: 65b9c1ca93fc4d8aa26354bdffb150ac17c1653deed0ce618951fbab9ab6b0f6
+  code_manifest: configs/g13ci_v1_code_manifest.json
+  code_manifest_sha256: a1c586e96d6a07e22e6c9d863305ed146d17a857b0a78c9c4957ba1b08722fbe
+  results_dir: 13_PIPELINE_RESULTS/G13_2DCI_v1
+  results_json_sha256: 792d80a5adfd7cc5ae6457fe64688f86eea491169bfb381dceb65d32626ef3e0
+rev1:
+  code_manifest: configs/rev1_code_manifest.json
+  code_manifest_sha256: 3a14edc6c4bd655d8a4cb42f772a345f53b5e6600c9995b3cc5bca3af2193793
+a5:
+  code_manifest: configs/g13x_code_manifest.json
+  code_manifest_sha256: 51b69238cea78d5fa301e7cdefda44221e8cffa7ffed1d9ca9aeaaeff7ff8116
+  out_dir: 13_PIPELINE_RESULTS/G13_2DCI_A5
+submitted: {src_hash: eac21733bcfc0c8f}
+times: [242, 264, 286, 308, 330, 440, 550]
+conv: {kind_id: 8, n_draws: 4, tol: 0.002}
+units: {kind_id: 7, draws_per_unit: 4, n_units_nv60: 12, n_units_else: 8}
+resources: {parallel: 2, unit_gb: 0.6, headroom_gb: 2.0}

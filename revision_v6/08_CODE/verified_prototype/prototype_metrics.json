@@ -1,0 +1,26 @@
+{
+  "N": 128,
+  "dx": 0.0625,
+  "tau": 0.08,
+  "kappa": 1.0,
+  "lambda": 0.8,
+  "Chebyshev_degree": 15,
+  "Chebyshev_Bessel_tail_bound": 9.123423892388852e-13,
+  "patch_shape": [
+    47,
+    47
+  ],
+  "patch_grid_points": 2209,
+  "full_grid_points": 16384,
+  "active_fraction": 0.13482666015625,
+  "patch_vs_global_polynomial_relative_L2": 0.0,
+  "polynomial_vs_exact_semidiscrete_relative_L2": 5.922220201158184e-13,
+  "semidiscrete_vs_exact_continuum_relative_L2": 0.029919883130130588,
+  "patch_vs_exact_continuum_relative_L2": 0.029919883130061047,
+  "trace_integral_initial": 0.9999999999999999,
+  "trace_integral_after_polynomial": 0.9999999999991456,
+  "L2_norm_ratio": 1.0000000000002236,
+  "runtime_patch_seconds": 0.0019032279997190926,
+  "runtime_global_polynomial_seconds": 0.011028144999727374,
+  "note": "Local patch Chebyshev is only a uniform-stencil proof of concept; adaptive multiwavelet/DG not implemented."
+}

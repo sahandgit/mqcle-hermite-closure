@@ -1,0 +1,25 @@
+{
+ "note": "paths relative to <project>/results; recorded 2026-11-16 on the VM from the read-only originals",
+ "files": {
+  "raw/07_coefficient_propagation_P10.h5": "86ca9781a92bfcfc055fc9c352a537300e955d1e888713bd09423291c4af91ee",
+  "raw/07_coefficient_propagation_P10.json": "640988e525342a6068d6832001ad526a260038cdcf1f7e03fab4512ccaf44ebb",
+  "raw/07_coefficient_propagation_P30.h5": "73e0ce26962d5b1e00e783afbe06e042d707c7cd9304253a586f8630de68614d",
+  "raw/07_coefficient_propagation_P30.json": "e0ee69a7326fc66c81ad798e5e179e6e872ffa272c8d44c7ff6a114d0e7dfe84",
+  "raw/07_coefficient_propagation_P40.h5": "2d6fd3d7f393c68cbdd4f6ac1a54845f7b7e205f3a3aa703682cb7ab49db8151",
+  "raw/07_coefficient_propagation_P40.json": "545ebd2f480d80e3d5da136f8b488834ecbc187777e1b9dc4fd9fd82a070ddcb",
+  "raw/07_coefficient_propagation_P70.h5": "5c646a920a4d26212b549b1f28a029169580ebdaa06dd28b84968f1f5f5307d0",
+  "raw/07_coefficient_propagation_P70.json": "84492ed18fe3895c34239b74af8a5c3eea5da90959e09853eca2b3b3a458fe38",
+  "raw/07_coefficient_propagation_P100.h5": "9d5649b380de569119dfd35b0c13224e57a2abebdca801d0d1b3af78f7659257",
+  "raw/07_coefficient_propagation_P100.json": "7658d03ef301d43e707a142dd85ec8e5089b052db621772823f16eac8ff288fd",
+  "raw/11_pbme_projected_P10.json": "936da78160b0316a9d89a67d153899dfdd34a2c683b7ab20f0f163e057bb051a",
+  "raw/11_pbme_projected_P20.json": "30f48b3fea081e8f80084ac3d017cea2ffeea13778e9b3f8f3bef628d8ff1436",
+  "raw/11_pbme_projected_P30.json": "2b3fa7e678dc9309e6c5bb8bcaad116bce56f2c87b181d05911ab33f1b412539",
+  "raw/11_pbme_projected_P40.json": "0a452c2a8fbdf10c860b2e2850ee684e796e9f695f005006182e02a6b609b68f",
+  "raw/11_pbme_projected_P70.json": "387e6f24ae3206b2b56d6759fa6d2d01ae0f63976e35479d5742d5f747f85342",
+  "raw/11_pbme_projected_P100.json": "1f917735d1b23bc2a0b14537c03048b453fb04c33e5cc253cabfc88b3e763f38",
+  "raw/07g_gh_coefficient_propagation_P20.json": "2b21ee92e6b4f386f65ad2d12ac08e57096306021af3384164e2577ca4ac76e4",
+  "../manuscript/mqcle_hermite_closure.tex": "81a500013e6e78fb1a30e6374b33308ee922087a4478aaa0d8e94db3a7579492",
+  "../manuscript/supplementary_material.tex": "e66c0f8f70eb4e01e4401cccbf576e03e14efc3420f7a9267719048f77123354",
+  "../manuscript/paper_values.tex": "d2655a72d8eb43773ca0bb58e973b0f313d1b59e652a7bb6c985fbf59381957c"
+ }
+}

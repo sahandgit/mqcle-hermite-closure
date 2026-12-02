@@ -1,0 +1,25 @@
+{
+ "uid": "D_P30_t2000_b11",
+ "kind": "cct_pt",
+ "group": "D2",
+ "stream": "new",
+ "P0": 30,
+ "t": 2000.0,
+ "batch": 11,
+ "B": 120,
+ "h": 1.0,
+ "est": 95.0,
+ "observables": [
+  "p2",
+  "re_c12",
+  "im_c12",
+  "trace",
+  "meanP"
+ ],
+ "rng": "numpy PCG64 default_rng",
+ "integrator": "RK4 (two half steps per interval) + adjoint RK4",
+ "seconds": 87.87,
+ "peak_rss_mb": 88.12890625,
+ "npz_sha256": "13973b079b25bdb1f3d020580f6900909d7105bbd3e8e85feae6830309d2a58f",
+ "completed_utc": "2026-11-16T14:37:24Z"
+}

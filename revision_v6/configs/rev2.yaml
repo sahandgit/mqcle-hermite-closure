@@ -1,0 +1,54 @@
+# REV2 PRODUCTION configuration (02_ALGORITHMS/REV2_REGISTRATION.md).  Native Windows.  Output 13_PIPELINE_RESULTS/REV2.
+benchmark: REV2
+out_dir: 13_PIPELINE_RESULTS/REV2
+registration: 02_ALGORITHMS/REV2_REGISTRATION.md
+registration_sha256: f44bbb38257f6e742c5c1a501ef552adac4ce77d621a6cd39d3d5c18092114f7
+g13:
+  config: configs/g13ci_v1.yaml
+  config_sha256: 65b9c1ca93fc4d8aa26354bdffb150ac17c1653deed0ce618951fbab9ab6b0f6
+  registration: 02_ALGORITHMS/G13CI_REGISTRATION.md
+  registration_sha256: 6ccb09b630abe313181e80d0d3a5368b1191af6ab29653389747a96e9d9af602
+  results_dir: 13_PIPELINE_RESULTS/G13_2DCI_v1
+  code_key: 1de1a6c6ffa90d78
+a5:
+  units_dir: 13_PIPELINE_RESULTS/G13_2DCI_A5/units
+  units: [QX_256, QX_320]
+  code_key: b2b38c9d10f09b02
+deps:
+  g13: {code_manifest: configs/g13ci_v1_code_manifest.json, code_manifest_sha256: a1c586e96d6a07e22e6c9d863305ed146d17a857b0a78c9c4957ba1b08722fbe}
+  a5: {code_manifest: configs/g13x_code_manifest.json, code_manifest_sha256: 51b69238cea78d5fa301e7cdefda44221e8cffa7ffed1d9ca9aeaaeff7ff8116}
+  a51: {code_manifest: configs/g13x1_code_manifest.json, code_manifest_sha256: 435cfe52ebd80c520a0b891dfd9a2b47e73a29559f32a2540504f18c3788c2f3}
+  rev1: {code_manifest: configs/rev1_code_manifest.json, code_manifest_sha256: 3a14edc6c4bd655d8a4cb42f772a345f53b5e6600c9995b3cc5bca3af2193793}
+  g12g: {code_manifest: configs/g12g_code_manifest.json, code_manifest_sha256: c316d07e9e031a1e3430a7895765fd7784836c2a24fabfbdd4869ac999a47dab}
+submitted: {src_hash: eac21733bcfc0c8f}
+# registered units (section 2); stage 0 compares this list with rev2.REGISTERED_UNITS
+units:
+  - {uid: PQX_256, kind: PQX, grid: [256, 32, 192, 32], dt: 1.0, t_end: 880.0, ref: QX_256}
+  - {uid: PQX_320, kind: PQX, grid: [320, 32, 240, 32], dt: 1.0, t_end: 880.0, ref: QX_320}
+  - {uid: CICB, kind: CICB}
+  - {uid: CIDG, kind: CIDG}
+  - {uid: HSENS, kind: HSENS, m_sobol: 16}
+  - {uid: LADJ, kind: LADJ}
+  - {uid: LQM, kind: LQM}
+  - {uid: PQM_base, kind: PQM, variant: base, ref: QM_base}
+  - {uid: PQM_grid2, kind: PQM, variant: grid2, ref: QM_grid2}
+  - {uid: LFE, kind: LFE, N: 200000}
+  - {uid: LMC, kind: LMC, N: 20000}
+  - {uid: LEX_a, kind: LEX, res: [48, 120, 48, 0.5]}
+  - {uid: LEX_b, kind: LEX, res: [64, 200, 64, 0.5]}
+  - {uid: LEX_bh, kind: LEX, res: [64, 200, 64, 0.25]}
+  - {uid: LEX_c, kind: LEX, res: [96, 320, 96, 0.5]}
+  - {uid: LEX_d, kind: LEX, res: [96, 640, 96, 0.5]}
+  - {uid: LEX_e, kind: LEX, res: [128, 960, 128, 0.5]}
+  - {uid: LLC, kind: LLC}
+  - {uid: LLV, kind: LLV, R: 3, NL: 40}
+qx: {chunk_bytes: 16777216}
+# A5 native-Windows wall times scaled to t_end (QX_256 4.55e-7, QX_320 6.84e-7 s/pt-step) plus 5 % for the diagnostics; light units: cloud x 1.6
+estimates:
+  pqx_s_per_pt_step: {"256": 4.8e-7, "320": 7.2e-7, default: 1.1e-6}
+  qx_fixed_gb: 0.8
+  qx_bytes_per_pt: 64
+  light: {default: [0.2, 1.0], CICB: [0.02, 0.5], CIDG: [0.1, 1.0], HSENS: [0.05, 0.5], LADJ: [0.01, 0.3], LQM: [0.01, 0.2], PQM_base: [0.05, 0.6],
+          PQM_grid2: [0.2, 1.2], LFE: [0.3, 0.5], LMC: [0.06, 0.5], LEX_a: [0.04, 0.8], LEX_b: [0.07, 0.8], LEX_bh: [0.15, 1.6], LEX_c: [0.3, 0.8],
+          LEX_d: [0.5, 0.8], LEX_e: [1.0, 0.8], LLC: [0.05, 0.5], LLV: [0.8, 0.8]}
+resources: {max_ram_gb: 8.0, headroom_gb: 2.0, fft_workers: 2, checkpoint_minutes: 20, wait_s: 600, keep_checkpoints: false}

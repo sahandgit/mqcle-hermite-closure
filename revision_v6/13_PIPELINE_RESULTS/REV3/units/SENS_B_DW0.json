@@ -1,0 +1,29 @@
+{
+ "case": "DW0",
+ "N": 100000,
+ "xs": 0.0,
+ "kind": "DW",
+ "kappa": 0.0,
+ "lam": 0.0,
+ "x0": -0.6324555320336759,
+ "Px0": 18.961309290236265,
+ "Vb": 0.04,
+ "lambda_b": 0.01414213562373095,
+ "E_over_Vb": 2.5,
+ "uid": "SENS_B_DW0",
+ "unit": {
+  "uid": "SENS_B_DW0",
+  "kind": "SENSB",
+  "case": "DW0",
+  "N": 100000
+ },
+ "code_key": "db587e02e6e60c06",
+ "wall_s": 1702.6558854579926,
+ "peak_rss_mb": 580.7890625,
+ "platform": "win32",
+ "platform_long": "Windows-11-10.0.26200-SP0",
+ "numpy": "2.4.0",
+ "nonfinite_arrays": [],
+ "npz_sha256": "e2d958d914667416dd3bb1271a1e69ba1f0813839a3d0079e39d3988454b64b0",
+ "completed_utc": "2026-12-01T18:56:25Z"
+}

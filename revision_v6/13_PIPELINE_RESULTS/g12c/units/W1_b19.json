@@ -1,0 +1,15 @@
+{
+ "uid": "W1_b19",
+ "batch": 19,
+ "observables": [
+  "p2",
+  "re_c12",
+  "im_c12",
+  "trace",
+  "meanP"
+ ],
+ "seconds": 270.4,
+ "platform": "win32",
+ "npz_sha256": "4735eda23e6e441a81b112bee642dcb88d04d27b5c0c3293cf08f258d85668d0",
+ "completed_utc": "2026-11-16T19:16:12Z"
+}

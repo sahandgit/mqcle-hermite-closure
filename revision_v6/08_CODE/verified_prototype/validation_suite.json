@@ -1,0 +1,8 @@
+{
+  "skew_inner_product_relative_defect": 6.514584707853549e-17,
+  "sparse_matrix_vs_stencil_relative_defect": 4.371783851952902e-16,
+  "chebyshev_vs_sparse_expm_relative_L2": 5.023326807930252e-15,
+  "chebyshev_degree": 15,
+  "bessel_tail_bound": 6.046615885750245e-15,
+  "exact_discrete_L2_norm_ratio": 1.0
+}

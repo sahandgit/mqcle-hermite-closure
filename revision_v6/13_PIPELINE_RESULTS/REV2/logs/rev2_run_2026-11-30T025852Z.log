@@ -1,0 +1,80 @@
+[21:58:52] REV2: config configs/rev2.yaml, output 13_PIPELINE_RESULTS/REV2
+[21:59:05] stage 0 PASS: Windows-11-10.0.26200-SP0, RAM available 10.52 GB (psutil), disk free 340 GB, code key 25cb61e6101d8e6b
+[21:59:05]   test_rev2.test_constants_and_registry: PASS (0.0 s) {"max_rel_diff": 1.734723475976807e-16, "lambda_b": 0.01414213562373095, "n_units": 19}
+[21:59:16]   test_rev2.test_lean_ports_golden: PASS (11.0 s) {"max_rel_diff": 2.0761690524169433e-16, "at": "golden.lex.Ef1"}
+[21:59:50]   test_rev2.test_lean_qm_and_adjoint: PASS (34.1 s) {"norm_drift": 3.965716643961059e-12, "k1": 3.1137853547393944e-08, "k3": 0.006616257412582903}
+[21:59:55]   test_rev2.test_pqx_reproduces_run_qx_and_resumes: PASS (4.3 s) {"max_diff_vs_run_qx": 0.0, "pop_from_marginals": 4.440892098500626e-16, "right_from_marginals": 3.3306690738754696e-16, "resume_max_diff": 0.0}
+[22:00:00]   test_rev2.test_pqm_reproduces_run_qm_and_wigner: PASS (5.5 s) {"max_diff_vs_run_qm": 0.0, "wigner_norm": 4.440892098500626e-16, "interp_at_own_nodes": 3.1086244689504383e-15, "N1_xPx_gaussian": 6.246793569803573e-16, "n_Px_norm": 1.1226990115353885e-07}
+[22:00:00]   test_rev2.test_closure_rule_and_cicb: PASS (0.3 s) {"b2_harmonic_le1": 9.992007221626409e-16, "b2_m2_recovered": 2.6645352591003757e-15, "synthetic_class": "reduced", "cicb_classes_t11": ["reduced", "negligible", "reduced"]}
+[22:00:02]   test_rev2.test_symbolic_ci_harmonic_selection: PASS (1.7 s) {"K": 3, "exact_selection_and_coefficients": {"p2|k=0": true, "p2|k=1": true, "p2|k=2": true, "p2|k=3": true, "re_c12|k=0": true, "re_c12|k=1": true, "re_c12|k=2": true, "re_c12|k=3": true, "im_c12|k=0": true, "im_c12|k=1": true, "im_c12|k=2": true, "im_c12|k=3": true}, "pbme_p2_m2_nonzero_by_k": {"
+[22:00:04]   test_rev2.test_cidg_reproduces_development: PASS (2.2 s) {"max_rel_diff": 0.0, "corr_440": -0.48785142637531703, "Ex_over_Vb_top8_440": [1.2810533713386112, 1.3604286963460304, 1.3700406109429948]}
+[22:00:04]   test_rev2.test_analysis_synthetic: PASS (0.0 s) {"ratio": 0.49999999999999956, "u_quad": 0.003000000000000001, "N2_Px": {"max": 0.002, "t_max": 33.0, "u_at_max": 0.00019999999999999987, "resolved_at_max": true, "first_resolved_t": 22.0, "n_resolved_saves": 2, "min_rel_at_max": -1.0}, "D1_x": 0.03333333333333337}
+[22:00:04]   test_g13x.test_expi_pair_equals_expi: PASS (0.0 s) {"(17, 9, 13, 7)": {"max_abs_diff": 0.0, "bitwise": true}, "(16, 8, 12, 8)": {"max_abs_diff": 0.0, "bitwise": true}}
+[22:00:12]   test_g13x.test_slab_equals_strang4d_small_grids: PASS (7.7 s) {"max_field_diff": 0.0, "max_obs_diff": 2.220446049250313e-16, "cases": 12}
+[22:00:12]   test_g13x.test_checkpoint_roundtrip_and_rejection: PASS (0.2 s) {"ok": true}
+[22:00:12]   test_g13x.test_analysis_rules: PASS (0.0 s) {"ok": true}
+[22:00:12]   test_g13x.test_pf_seeds_and_dense_grid: PASS (0.0 s) {"seeds_match": 10, "h": 1.0, "grid_points": 1101}
+[22:00:13]   test_g13x.test_pf_dense_reproduces_registered_outputs_small_N: PASS (1.2 s) {"max_abs_diff": 0.0}
+[22:01:57]   test_g13x.test_slab_reproduces_qs_base_on_gf: PASS (103.8 s) {"t=0": 1.1102230246251565e-16, "t=11": 3.3306690738754696e-16, "t=22": 5.551115123125783e-17}
+[22:01:57] stage 1 PASS: 16/16 self-tests
+[22:01:57]   PQX_256    PQX   est   5.91 h, peak 3.80 GB
+[22:01:57]   PQX_320    PQX   est  13.84 h, peak 5.49 GB
+[22:01:57]   CICB       CICB  est   0.02 h, peak 0.50 GB
+[22:01:57]   CIDG       CIDG  est   0.10 h, peak 1.00 GB
+[22:01:57]   HSENS      HSENS est   0.05 h, peak 0.50 GB
+[22:01:57]   LADJ       LADJ  est   0.01 h, peak 0.30 GB
+[22:01:57]   LQM        LQM   est   0.01 h, peak 0.20 GB
+[22:01:57]   PQM_base   PQM   est   0.05 h, peak 0.60 GB
+[22:01:57]   PQM_grid2  PQM   est   0.20 h, peak 1.20 GB
+[22:01:57]   LFE        LFE   est   0.30 h, peak 0.50 GB
+[22:01:57]   LMC        LMC   est   0.06 h, peak 0.50 GB
+[22:01:57]   LEX_a      LEX   est   0.04 h, peak 0.80 GB
+[22:01:57]   LEX_b      LEX   est   0.07 h, peak 0.80 GB
+[22:01:57]   LEX_bh     LEX   est   0.15 h, peak 1.60 GB
+[22:01:57]   LEX_c      LEX   est   0.30 h, peak 0.80 GB
+[22:01:57]   LEX_d      LEX   est   0.50 h, peak 0.80 GB
+[22:01:57]   LEX_e      LEX   est   1.00 h, peak 0.80 GB
+[22:01:57]   LLC        LLC   est   0.05 h, peak 0.50 GB
+[22:01:57]   LLV        LLV   est   0.80 h, peak 0.80 GB
+[22:01:57]   heavy chain 19.7 h, light chain 3.7 h, in parallel: about 19.7 h
+[22:01:57] [heavy] start PQX_256: est 5.91 h, peak 3.80 GB; available 10.44 GB (psutil), in flight 0.0 GB
+[22:01:57] [light] start CICB: est 0.02 h, peak 0.50 GB; available 10.44 GB (psutil), in flight 3.8 GB
+[22:02:07] [light] done CICB: 10 s, peak 109 MB (est 512 MB)
+[22:02:13] [light] start CIDG: est 0.10 h, peak 1.00 GB; available 7.37 GB (psutil), in flight 3.8 GB
+[22:02:18] [light] done CIDG: 5 s, peak 400 MB (est 1024 MB)
+[22:02:23] [light] start HSENS: est 0.05 h, peak 0.50 GB; available 7.35 GB (psutil), in flight 3.8 GB
+[22:03:03] [light] done HSENS: 40 s, peak 125 MB (est 512 MB)
+[22:03:08] [light] start LADJ: est 0.01 h, peak 0.30 GB; available 7.36 GB (psutil), in flight 3.8 GB
+[22:03:48] [light] done LADJ: 40 s, peak 63 MB (est 307 MB)
+[22:03:53] [light] start LQM: est 0.01 h, peak 0.20 GB; available 7.36 GB (psutil), in flight 3.8 GB
+[22:03:58] [light] done LQM: 5 s, peak 63 MB (est 205 MB)
+[22:04:03] [light] start PQM_base: est 0.05 h, peak 0.60 GB; available 7.36 GB (psutil), in flight 3.8 GB
+[22:04:38] [light] done PQM_base: 35 s, peak 94 MB (est 614 MB), reproduction max |diff| 0.00e+00
+[22:04:43] [light] start PQM_grid2: est 0.20 h, peak 1.20 GB; available 7.36 GB (psutil), in flight 3.8 GB
+[22:07:08] [light] done PQM_grid2: 145 s, peak 113 MB (est 1229 MB), reproduction max |diff| 0.00e+00
+[22:07:13] [light] start LFE: est 0.30 h, peak 0.50 GB; available 7.33 GB (psutil), in flight 3.8 GB
+[22:18:38] [light] done LFE: 685 s, peak 132 MB (est 512 MB)
+[22:18:43] [light] start LMC: est 0.06 h, peak 0.50 GB; available 7.57 GB (psutil), in flight 3.8 GB
+[22:23:13] [light] done LMC: 270 s, peak 412 MB (est 512 MB)
+[22:23:18] [light] start LEX_a: est 0.04 h, peak 0.80 GB; available 7.57 GB (psutil), in flight 3.8 GB
+[22:25:53] [light] done LEX_a: 155 s, peak 688 MB (est 819 MB)
+[22:25:58] [light] start LEX_b: est 0.07 h, peak 0.80 GB; available 7.58 GB (psutil), in flight 3.8 GB
+[22:31:23] [light] done LEX_b: 325 s, peak 891 MB (est 819 MB)
+[22:31:28] [light] start LEX_bh: est 0.15 h, peak 1.60 GB; available 8.02 GB (psutil), in flight 3.8 GB
+[22:41:59] [light] done LEX_bh: 630 s, peak 1697 MB (est 1638 MB)
+[22:42:04] [light] start LEX_c: est 0.30 h, peak 0.80 GB; available 8.14 GB (psutil), in flight 3.8 GB
+[22:54:19] [light] done LEX_c: 735 s, peak 892 MB (est 819 MB)
+[22:54:24] [light] start LEX_d: est 0.50 h, peak 0.80 GB; available 8.18 GB (psutil), in flight 3.8 GB
+[23:15:19] [light] done LEX_d: 1255 s, peak 893 MB (est 819 MB)
+[23:15:24] [light] start LEX_e: est 1.00 h, peak 0.80 GB; available 8.18 GB (psutil), in flight 3.8 GB
+[23:56:15] [light] done LEX_e: 2450 s, peak 896 MB (est 819 MB)
+[23:56:20] [light] start LLC: est 0.05 h, peak 0.50 GB; available 8.19 GB (psutil), in flight 3.8 GB
+[23:57:20] [light] done LLC: 60 s, peak 122 MB (est 512 MB)
+[23:57:25] [light] start LLV: est 0.80 h, peak 0.80 GB; available 8.21 GB (psutil), in flight 3.8 GB
+[00:38:15] [light] done LLV: 2450 s, peak 197 MB (est 819 MB)
+[05:35:23] [heavy] done PQX_256: 27205 s, peak 3281 MB (est 3891 MB), reproduction max |diff| 0.00e+00
+[05:35:28] [heavy] start PQX_320: est 13.84 h, peak 5.49 GB; available 11.17 GB (psutil), in flight 0.0 GB
+[19:25:47] [heavy] done PQX_320: 49819 s, peak 5004 MB (est 5619 MB), reproduction max |diff| 0.00e+00
+[19:25:47] stage U complete
+[19:25:49] stage A: 19/19 units; missing []; analysis errors []
+[19:25:49] REV2 complete

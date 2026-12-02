@@ -1,0 +1,22 @@
+[09:42:03] REV1: config configs/rev1.yaml, output 13_PIPELINE_RESULTS/REV1
+[09:42:06] stage 0 PASS: platform Windows-11-10.0.26200-SP0, RAM available 4.97 GB (psutil)
+[09:42:14] stage 1 PASS: 6/6 self-tests
+[09:42:14] A4: start
+[09:42:17] A4: t_c 121.0; PF-CCT vs QM {'A': 55, 'B': 9, 'U': 26, 'X': 21}, vs QCLE {'A': 33, 'B': 0, 'U': 0, 'X': 0}; as run reproduced {'QM': True, 'QCLE': True}; consistency max|z| 2.53
+[09:42:17]     A4 done in 3 s
+[09:42:17] FOC: start
+[09:42:17] FOC: 24 cells; focused categories {'rho22': {'A': 3, 'B': 8, 'U': 13}, 'adiab_upper': {'A': 6, 'B': 9, 'U': 9}, 're_rho12': {'A': 4, 'B': 2, 'U': 18}, 'im_rho12': {'A': 6, 'B': 0, 'U': 18}}; max distance to the save grid 2.00 (interpolated); paper-PBME check 7.6e-04
+[09:42:17]     FOC done in 0 s
+[09:42:17] COST: start
+[09:42:17] COST: 93 raw run records, 25 unit groups
+[09:42:17]     COST done in 0 s
+[09:42:17] DT_CI: start
+[10:02:03] DT_CI: max (|d| + 1.96 se_d)/SE_prod 0.0421 (pass True); energy drift {'0.5': 1.608051048124226e-05, '0.25': 4.019743338912196e-06}
+[10:02:03]     DT_CI done in 1186 s
+[10:02:03] DT_P10: start
+[10:14:35] DT_P10: |d rho(T)| [0.0002335130419849757, 0.00023351304249632858] (sem [0.0003203371511010173, 0.00032033715110171916]); ratio to production SE 2.53 (pass False)
+[10:14:35]     DT_P10 done in 751 s
+[10:14:35] DT_P20: start
+[10:20:57] DT_P20: |d rho(T)| [7.522026713099872e-07, 7.522025744459624e-07] (sem [6.516531818176474e-08, 6.516531842849767e-08]); ratio to production SE 0.00191 (pass True)
+[10:20:57]     DT_P20 done in 382 s
+[10:20:57] REV1 complete: SUMMARY_REV1.md written

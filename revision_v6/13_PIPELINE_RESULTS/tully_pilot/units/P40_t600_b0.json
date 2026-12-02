@@ -1,0 +1,23 @@
+{
+ "uid": "P40_t600_b0",
+ "P0": 40,
+ "t": 600.0,
+ "batch": 0,
+ "h": 1.0,
+ "seed": 40000,
+ "B": 120,
+ "observables": [
+  "p2",
+  "re_c12",
+  "im_c12",
+  "trace",
+  "meanP"
+ ],
+ "sampler": "signopt",
+ "seconds": 24.16,
+ "peak_rss_mb": 67.99609375,
+ "integrator": "RK4 (two half steps per interval) + adjoint RK4; composite Simpson",
+ "rng": "numpy PCG64 default_rng",
+ "npz_sha256": "7b28d8d78389a7996b6b235f306bd29d1f54f4d3750e629b26b3e6f4a95bcdee",
+ "completed_utc": "2026-11-16T05:44:09Z"
+}

@@ -1,0 +1,15 @@
+{
+ "seed": 3780026442,
+ "uid": "PQref_b00",
+ "unit": {
+  "uid": "PQref_b00",
+  "kind": "PQref",
+  "batch": 0
+ },
+ "code_key": "1de1a6c6ffa90d78",
+ "wall_s": 871.7799928188324,
+ "peak_rss_mb": 123.8046875,
+ "platform": "win32",
+ "npz_sha256": "9f9ee640da3355f307521587636f612af6608e974e8122227457b60edcad8250",
+ "completed_utc": "2026-11-24T13:52:27Z"
+}

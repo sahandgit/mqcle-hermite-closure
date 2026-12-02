@@ -1,0 +1,15 @@
+{
+ "seed": 1089581034,
+ "uid": "PQ_b20",
+ "unit": {
+  "uid": "PQ_b20",
+  "kind": "PQ",
+  "batch": 20
+ },
+ "code_key": "1de1a6c6ffa90d78",
+ "wall_s": 295.74567461013794,
+ "peak_rss_mb": 118.76171875,
+ "platform": "win32",
+ "npz_sha256": "4a4cecb35e230a532df7fdfaeea18b452a701ef0bba0850682f4a5057a3fc743",
+ "completed_utc": "2026-11-24T12:02:28Z"
+}

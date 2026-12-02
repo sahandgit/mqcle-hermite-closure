@@ -1,0 +1,42 @@
+{
+ "inputs_sha256": {
+  "G13_2DCI_A5_1/table_qcle_vs_qm_saved_grid.csv": "89df586509b374514789869cb222d5007403123e2597653d4f3a299500d4164b",
+  "G13_2DCI_A5_1/table_methods_vs_qcle_a51.csv": "8caeb43c9dc0d67728b111c9821819bd2e1867571bb41a5edb9d438f5305c7aa",
+  "REV1/A4/table_g13ci_A4.csv": "3705cda1dee9a23c95eada3962ac141b8a8757e86e0ecb29c1371189d6988931",
+  "configs/g13ci_v1.yaml": "65b9c1ca93fc4d8aa26354bdffb150ac17c1653deed0ce618951fbab9ab6b0f6",
+  "REV3/table_sens_a.csv": "20f5d9aa1991ec9d4c6fe1258726fe3df8b270febe46d6b1240948131957941e",
+  "REV3/table_sens_b_DW.csv": "68ca95393e34270a0a92d9f49594ad2301e95cc5215800d8358c1b04fd83d7c4",
+  "REV3/table_sens_b_DW0.csv": "64446e54e557f407b37c472346c1bba4a673df3ef9068ea1cdaf6f6f57465eaf",
+  "REV3/table_sens_b_DWshift.csv": "dc06a58a17de651f8381096be4daaa5f0c1207ca980e095aa84a6a46964acd7a",
+  "REV3/table_sens_b_DW_PBME.csv": "4301fea1f3ba6f151ec833e831c668b72697ddab0db4712b748f7cd9b660d47c",
+  "REV3/table_sens_b_HOX.csv": "e1d35f3f358bdfe6d8fafd9ab7139973a344c397c7a65fbbf82453b8c10dd49d",
+  "REV2/table_h_lean.csv": "c913d0d61eab69bf97eedf7253f607f7431e2d160d14e2d7580620449bf59fe7",
+  "REV3/results_rev3.json": "0dff51f8ac085d357e61aa0e22bbb946e3daab061d3f08ad5edbaf69d7564f48",
+  "REV4_CI_DENSE/table_rev4_ci_dense.csv": "bb241ac6d851672d20c89cdd048f5e989bdd5d257d794dd6b2d5f07e2336d99a",
+  "REV4_CI_DENSE/table_rev4_ci_cond.csv": "bfac6c84bf0ae9e04da73fb6d501861260aeeaecc2c54b3d1cdb47fb15d92aef"
+ },
+ "script": "fig_ci_horizon.py",
+ "fig_ci_stats": {
+  "p2": {
+   "n_pbme": 45,
+   "n_pfpbme": 45,
+   "n_cct_orbit_certified": 36,
+   "last_certified_orbit_t": 396.0,
+   "n_conditional": 9
+  },
+  "re": {
+   "n_pbme": 45,
+   "n_pfpbme": 45,
+   "n_cct_orbit_certified": 34,
+   "last_certified_orbit_t": 374.0,
+   "n_conditional": 9
+  },
+  "im": {
+   "n_pbme": 45,
+   "n_pfpbme": 45,
+   "n_cct_orbit_certified": 34,
+   "last_certified_orbit_t": 374.0,
+   "n_conditional": 9
+  }
+ }
+}

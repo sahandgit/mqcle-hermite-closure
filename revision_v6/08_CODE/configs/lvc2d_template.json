@@ -1,0 +1,25 @@
+{
+  "status": "LEGACY_HARMONIC_REGRESSION_ONLY_NOT_HEADLINE_MODEL",
+  "model": "LVC_2D",
+  "hbar": 1.0,
+  "masses": [
+    2000.0,
+    2000.0
+  ],
+  "omega": null,
+  "kappa": null,
+  "lambda": null,
+  "eta": 0.0,
+  "initial_position": null,
+  "initial_momentum": null,
+  "initial_sigma_position": null,
+  "initial_diabatic_state": 0,
+  "t_final": null,
+  "grid_R": null,
+  "grid_P": null,
+  "dt": null,
+  "solver": "strang_qcle_reference",
+  "error_tolerance": null,
+  "seed": 20261109,
+  "notes": "NOT a review-satisfying QCLE failure model: harmonic/linear LVC gives exact first-order Wigner-QCLE dynamics. Use anharmonic_ci_2d_template.json for the sole headline benchmark."
+}

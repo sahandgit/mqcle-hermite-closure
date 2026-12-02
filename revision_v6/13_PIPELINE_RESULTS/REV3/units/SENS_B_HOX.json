@@ -1,0 +1,29 @@
+{
+ "case": "HOX",
+ "N": 100000,
+ "xs": 0.0,
+ "kind": "HOX",
+ "kappa": 0.015811388300841896,
+ "lam": 0.016438440307199625,
+ "x0": -0.019764235376052368,
+ "Px0": 18.99012901483294,
+ "Vb": 0.04,
+ "lambda_b": NaN,
+ "E_over_Vb": 2.5,
+ "uid": "SENS_B_HOX",
+ "unit": {
+  "uid": "SENS_B_HOX",
+  "kind": "SENSB",
+  "case": "HOX",
+  "N": 100000
+ },
+ "code_key": "db587e02e6e60c06",
+ "wall_s": 986.3003828525543,
+ "peak_rss_mb": 583.66796875,
+ "platform": "win32",
+ "platform_long": "Windows-11-10.0.26200-SP0",
+ "numpy": "2.4.0",
+ "nonfinite_arrays": [],
+ "npz_sha256": "67293857025f1f471cb49f4df9bee9ee4399037a18afc53e190974be89484aac",
+ "completed_utc": "2026-12-01T19:07:51Z"
+}

@@ -1,0 +1,126 @@
+{
+ "utc": "2026-11-28T06:32:45Z",
+ "code_key": "84bc6e43dae34fa9",
+ "nv": 60,
+ "L_draws": 48,
+ "times": [
+  242.0,
+  264.0,
+  286.0,
+  308.0,
+  330.0,
+  440.0,
+  550.0
+ ],
+ "G3": {
+  "exceedances": 0,
+  "of": 15,
+  "pass": true,
+  "cells": []
+ },
+ "G4_se_limited": 5,
+ "a5_reference": true,
+ "t_c_ext": 1100.0,
+ "categories_vs_QM": {
+  "A": 9,
+  "B": 3,
+  "U": 9
+ },
+ "categories_vs_QM_pfpbme": {
+  "A": 9,
+  "B": 11,
+  "U": 1
+ },
+ "units": {
+  "CL_b00": {
+   "wall_s": 4710.301193475723,
+   "peak_rss_mb": 155.80078125,
+   "platform": "win32",
+   "n_lines": 16,
+   "n_outlier": 0
+  },
+  "CL_b01": {
+   "wall_s": 4709.170831918716,
+   "peak_rss_mb": 154.74609375,
+   "platform": "win32",
+   "n_lines": 16,
+   "n_outlier": 0
+  },
+  "CL_b02": {
+   "wall_s": 3934.780286550522,
+   "peak_rss_mb": 156.6015625,
+   "platform": "win32",
+   "n_lines": 16,
+   "n_outlier": 0
+  },
+  "CL_b03": {
+   "wall_s": 3779.5081284046173,
+   "peak_rss_mb": 154.65234375,
+   "platform": "win32",
+   "n_lines": 16,
+   "n_outlier": 0
+  },
+  "CL_b04": {
+   "wall_s": 4013.274316549301,
+   "peak_rss_mb": 155.828125,
+   "platform": "win32",
+   "n_lines": 16,
+   "n_outlier": 0
+  },
+  "CL_b05": {
+   "wall_s": 3888.232714653015,
+   "peak_rss_mb": 156.4140625,
+   "platform": "win32",
+   "n_lines": 16,
+   "n_outlier": 0
+  },
+  "CL_b06": {
+   "wall_s": 4382.990554571152,
+   "peak_rss_mb": 155.33203125,
+   "platform": "win32",
+   "n_lines": 16,
+   "n_outlier": 0
+  },
+  "CL_b07": {
+   "wall_s": 3889.176625728607,
+   "peak_rss_mb": 155.4140625,
+   "platform": "win32",
+   "n_lines": 16,
+   "n_outlier": 0
+  },
+  "CL_b08": {
+   "wall_s": 4261.365934848785,
+   "peak_rss_mb": 157.2109375,
+   "platform": "win32",
+   "n_lines": 16,
+   "n_outlier": 0
+  },
+  "CL_b09": {
+   "wall_s": 4121.410320520401,
+   "peak_rss_mb": 155.62890625,
+   "platform": "win32",
+   "n_lines": 16,
+   "n_outlier": 0
+  },
+  "CL_b10": {
+   "wall_s": 3873.21338391304,
+   "peak_rss_mb": 154.5859375,
+   "platform": "win32",
+   "n_lines": 16,
+   "n_outlier": 0
+  },
+  "CL_b11": {
+   "wall_s": 3905.014895915985,
+   "peak_rss_mb": 155.49609375,
+   "platform": "win32",
+   "n_lines": 16,
+   "n_outlier": 0
+  }
+ },
+ "categories_vs_QCLE_ext": {
+  "A": 13,
+  "B": 1,
+  "U": 7
+ },
+ "native_windows_units": true
+}

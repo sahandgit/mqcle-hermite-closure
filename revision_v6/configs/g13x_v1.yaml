@@ -1,0 +1,34 @@
+# G13-2D-CI Amendment A5 PRODUCTION configuration (02_ALGORITHMS/G13CI_AMENDMENT_A5.md).  Native Windows.  Output 13_PIPELINE_RESULTS/G13_2DCI_A5.
+benchmark: G13-2D-CI
+amendment: A5
+out_dir: 13_PIPELINE_RESULTS/G13_2DCI_A5
+registration: 02_ALGORITHMS/G13CI_AMENDMENT_A5.md
+registration_sha256: fb530a5459bfd37275267831030765cb7fcb65495c024369a57bd84f7a026c0e
+g13:
+  config: configs/g13ci_v1.yaml
+  config_sha256: 65b9c1ca93fc4d8aa26354bdffb150ac17c1653deed0ce618951fbab9ab6b0f6
+  registration: 02_ALGORITHMS/G13CI_REGISTRATION.md
+  registration_sha256: 6ccb09b630abe313181e80d0d3a5368b1191af6ab29653389747a96e9d9af602
+  code_manifest: configs/g13ci_v1_code_manifest.json
+  code_manifest_sha256: a1c586e96d6a07e22e6c9d863305ed146d17a857b0a78c9c4957ba1b08722fbe
+  results_dir: 13_PIPELINE_RESULTS/G13_2DCI_v1
+  results_json_sha256: 792d80a5adfd7cc5ae6457fe64688f86eea491169bfb381dceb65d32626ef3e0
+  zip_sha256: 25bf52459d233e7e054aa89182ba6e5a2bb4beb2464b283262add1ceb7975c62
+  t_c: 121.0
+rev1:
+  code_manifest: configs/rev1_code_manifest.json
+  code_manifest_sha256: 3a14edc6c4bd655d8a4cb42f772a345f53b5e6600c9995b3cc5bca3af2193793
+submitted: {src_hash: eac21733bcfc0c8f}
+# registered order (A5 item 3); the box, initial state, T = 1100 and the 101 saves come from the G13 configuration
+units:
+  - {uid: QX_y32, kind: QX, grid: [96, 32, 64, 32], dt: 1.0}
+  - {uid: PFD, kind: PFD, batches: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]}
+  - {uid: QX_256, kind: QX, grid: [256, 32, 192, 32], dt: 1.0}
+  - {uid: QX_320, kind: QX, grid: [320, 32, 240, 32], dt: 1.0}
+  - {uid: QX_256h, kind: QX, grid: [256, 32, 192, 32], dt: 0.5}
+qx: {chunk_bytes: 16777216}
+pfd: {n_dense: 100, every: 11.0}
+# cloud pilot S20261124-03: 3.46e-7 s/pt-step (256 and 320 grids), peak 3.29 GB (256) and 4.90 GiB (320), PFD 50 s and 0.77 GB;
+# speed_factor = native-Windows / cloud time of the registered Strang4D on Gf (4.4e-7 / 2.9e-7)
+estimates: {qx_s_per_pt_step: 3.5e-7, qx_bytes_per_pt: 64, qx_fixed_gb: 0.6, pfd_s: 50, pfd_gb: 0.9}
+resources: {max_ram_gb: 8.0, headroom_gb: 2.0, fft_workers: 2, checkpoint_minutes: 20, wait_s: 600, keep_checkpoints: false, speed_factor: 1.55}

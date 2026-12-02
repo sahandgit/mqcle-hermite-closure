@@ -1,0 +1,32 @@
+# G12-E production (registration 02_ALGORITHMS/G12E_REGISTRATION.md incl. amendment A1).  Native Windows only.
+mode: production
+registration: 02_ALGORITHMS/G12E_REGISTRATION.md
+registration_sha256: 4fd3e8939c9bfc8af3cfb489becce42eb0e044e02baa2c124ed523cf2d4822ca
+master_seed: 20261116
+time_scale: 1.0
+out_dir: 13_PIPELINE_RESULTS/g12e
+paths:
+  raw_references: ../results/raw
+  g12d_config: configs/reviewer_suite.yaml
+  g12d_units: 13_PIPELINE_RESULTS/g12d_production/units
+  g12d_results: 13_PIPELINE_RESULTS/g12d_production/results.json
+  code_manifest: configs/g12e_code_manifest.json
+E:
+  P0: [10, 20, 30, 40, 70, 100]
+  batch: 120
+  batches: {10: 50, 20: 50, 30: 50, 40: 25, 70: 25, 100: 25}
+  n_ref: 40
+S1:
+  P0: [10, 20, 30]
+  N: 2000
+  h: [1.0, 0.5, 0.25]
+  checkpoints: [0.5, 1.0, 2.0, 3.0, 4.0]
+S2:
+  P0: [10, 20, 30]
+  pf_batches: 4
+  pf_batch: 60
+  ex_P0: [20, 30]
+  ex_batches: 2
+  ex_batch: 120
+analysis: {g12d_reanalysis: true, references: true}
+resources: {workers: auto, reserve_ram_gb: 1.0, low_priority: true}

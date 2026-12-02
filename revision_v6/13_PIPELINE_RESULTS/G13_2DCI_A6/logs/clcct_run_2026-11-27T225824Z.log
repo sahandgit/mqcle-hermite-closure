@@ -1,0 +1,41 @@
+[17:58:24] G13-2D-CI A6 (CL-CCT): config configs/clcct_v1.yaml, output 13_PIPELINE_RESULTS/G13_2DCI_A6
+[17:58:37] stage 0 PASS: Windows-11-10.0.26200-SP0, RAM available 4.88 GB (psutil), code key 84bc6e43dae34fa9
+[17:58:37]   test_nodes_integrate_the_gaussian: PASS (0.1 s) {"0": [128, 0.999999999997434], "1": [241, 0.9999999994126839], "5": [720, 0.9999999961286745], "6": [835, 0.9999999961286745]}
+[17:58:37]   test_seed_keys_distinct_from_g13: PASS (0.0 s) {"seeds": [3020856555, 1388808955, 3521578048]}
+[17:58:37]   test_states_are_the_pf_ring: PASS (0.0 s) {"s0": 1.75}
+[17:58:37]   test_crossfit_cv_unbiased_and_calibrated: PASS (0.4 s) {"z_mean": 0.020191478029505282, "z_sd": 0.9940169146789054}
+[17:58:37]   test_line_checkpoints_are_reused: PASS (0.1 s) {"calls": [4, 4, 8]}
+[17:58:39]   test_line_evaluate_equals_direct_sum: PASS (1.1 s) {"max_abs_dO": 0.0020621512043682544}
+[17:58:51]   test_locator_finds_the_pilot_crossings: PASS (12.0 s) {"d854": [-11.987, 13.2157], "L000": [14.5619]}
+[17:58:51] stage 1 PASS: 7/7 self-tests
+[17:58:51]   start CL_conv60 (4 draws x 1 phases, nv 60, rho 2.0); running 1
+[17:58:51]   start CL_conv120 (4 draws x 1 phases, nv 120, rho 4.0); running 2
+[18:23:41]     done CL_conv60: 1491 s, peak 156 MB, lines 4, outlier recomputes 0
+[18:36:46]     done CL_conv120: 2276 s, peak 155 MB, lines 4, outlier recomputes 0
+[18:36:46] stage C: nv 60 (max |F60 - F120| = 7.24e-05 <= 0.002); 12 units
+[18:36:46]   start CL_b00 (4 draws x 4 phases, nv 60, rho 2.0); running 1
+[18:36:46]   start CL_b01 (4 draws x 4 phases, nv 60, rho 2.0); running 2
+[19:55:17]     done CL_b01: 4711 s, peak 155 MB, lines 16, outlier recomputes 0
+[19:55:17]   start CL_b02 (4 draws x 4 phases, nv 60, rho 2.0); running 2
+[19:55:22]     done CL_b00: 4716 s, peak 156 MB, lines 16, outlier recomputes 0
+[19:55:22]   start CL_b03 (4 draws x 4 phases, nv 60, rho 2.0); running 2
+[20:58:28]     done CL_b03: 3786 s, peak 155 MB, lines 16, outlier recomputes 0
+[20:58:28]   start CL_b04 (4 draws x 4 phases, nv 60, rho 2.0); running 2
+[21:00:58]     done CL_b02: 3941 s, peak 157 MB, lines 16, outlier recomputes 0
+[21:00:58]   start CL_b05 (4 draws x 4 phases, nv 60, rho 2.0); running 2
+[22:05:23]     done CL_b04: 4016 s, peak 156 MB, lines 16, outlier recomputes 0
+[22:05:24]   start CL_b06 (4 draws x 4 phases, nv 60, rho 2.0); running 2
+[22:05:49]     done CL_b05: 3891 s, peak 156 MB, lines 16, outlier recomputes 0
+[22:05:49]   start CL_b07 (4 draws x 4 phases, nv 60, rho 2.0); running 2
+[23:10:44]     done CL_b07: 3895 s, peak 155 MB, lines 16, outlier recomputes 0
+[23:10:44]   start CL_b08 (4 draws x 4 phases, nv 60, rho 2.0); running 2
+[23:18:39]     done CL_b06: 4396 s, peak 155 MB, lines 16, outlier recomputes 0
+[23:18:39]   start CL_b09 (4 draws x 4 phases, nv 60, rho 2.0); running 2
+[00:21:50]     done CL_b08: 4266 s, peak 157 MB, lines 16, outlier recomputes 0
+[00:21:50]   start CL_b10 (4 draws x 4 phases, nv 60, rho 2.0); running 2
+[00:27:25]     done CL_b09: 4126 s, peak 156 MB, lines 16, outlier recomputes 0
+[00:27:25]   start CL_b11 (4 draws x 4 phases, nv 60, rho 2.0); running 2
+[01:26:25]     done CL_b10: 3876 s, peak 155 MB, lines 16, outlier recomputes 0
+[01:32:40]     done CL_b11: 3916 s, peak 155 MB, lines 16, outlier recomputes 0
+[01:32:45] stage A: G3 0/15 exceedances (pass True); categories vs QM {'A': 9, 'B': 3, 'U': 9}
+[01:32:45] A6 complete

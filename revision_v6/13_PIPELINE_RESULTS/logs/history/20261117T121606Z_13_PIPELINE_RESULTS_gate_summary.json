@@ -1,0 +1,6 @@
+{
+ "0 environment/provenance": "PASS",
+ "1 self-tests": "PASS",
+ "2 Tully pilot (G12)": "FAIL",
+ "2a G12-A diagnostic (post-registered)": "DIAGNOSTIC: G12-A SUPPORTS ADVANCEMENT"
+}

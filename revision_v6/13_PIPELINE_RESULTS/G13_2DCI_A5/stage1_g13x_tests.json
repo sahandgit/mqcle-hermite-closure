@@ -1,0 +1,70 @@
+{
+ "utc": "2026-11-24T20:30:58Z",
+ "code_key": "b2b38c9d10f09b02",
+ "platform": "Windows-11-10.0.26200-SP0",
+ "status": "PASS",
+ "tests": {
+  "test_expi_pair_equals_expi": {
+   "status": "PASS",
+   "result": {
+    "(17, 9, 13, 7)": {
+     "max_abs_diff": 0.0,
+     "bitwise": true
+    },
+    "(16, 8, 12, 8)": {
+     "max_abs_diff": 0.0,
+     "bitwise": true
+    }
+   },
+   "s": 0.07970452308654785
+  },
+  "test_slab_equals_strang4d_small_grids": {
+   "status": "PASS",
+   "result": {
+    "max_field_diff": 0.0,
+    "max_obs_diff": 2.220446049250313e-16,
+    "cases": 12
+   },
+   "s": 9.448034286499023
+  },
+  "test_checkpoint_roundtrip_and_rejection": {
+   "status": "PASS",
+   "result": {
+    "ok": true
+   },
+   "s": 0.2309558391571045
+  },
+  "test_analysis_rules": {
+   "status": "PASS",
+   "result": {
+    "ok": true
+   },
+   "s": 0.00747227668762207
+  },
+  "test_pf_seeds_and_dense_grid": {
+   "status": "PASS",
+   "result": {
+    "seeds_match": 10,
+    "h": 1.0,
+    "grid_points": 1101
+   },
+   "s": 0.06711554527282715
+  },
+  "test_pf_dense_reproduces_registered_outputs_small_N": {
+   "status": "PASS",
+   "result": {
+    "max_abs_diff": 0.0
+   },
+   "s": 1.5273144245147705
+  },
+  "test_slab_reproduces_qs_base_on_gf": {
+   "status": "PASS",
+   "result": {
+    "t=0": 1.1102230246251565e-16,
+    "t=11": 3.3306690738754696e-16,
+    "t=22": 5.551115123125783e-17
+   },
+   "s": 133.0712125301361
+  }
+ }
+}

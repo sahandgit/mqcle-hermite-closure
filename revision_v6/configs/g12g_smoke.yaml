@@ -1,0 +1,24 @@
+# G12-G smoke test (non-inferential): every code path at tiny size, separate output directory.
+mode: smoke
+registration: 02_ALGORITHMS/G12G_REGISTRATION.md
+registration_sha256: 783e59d494ecc7fdb03699880a43681133d923133b78a468bea5e616f1feed4c
+master_seed: 20261116
+out_dir: 13_PIPELINE_RESULTS_G12G_SMOKE
+paths:
+  raw_references: ../results/raw
+  g12d_config: configs/reviewer_suite.yaml
+  g12e_results: 13_PIPELINE_RESULTS/g12e/results_g12e.json
+  g12f_results: 13_PIPELINE_RESULTS/g12f/results_g12f.json
+  code_manifest: configs/g12g_code_manifest.json
+truth_sha256: {g12e_results: b1826b05cc13bae2c59181062a7496b5022b72640d1e700b1765fd4b9ac90714, g12f_results: 349f083fe6538e7f14ae64acf6a942b8ecaf8e313a30b73dde09862068979fd2}
+Q:
+  n_ref: 2
+  groups:
+    - {P0: 10, times: [600.0, 1200.0], draws: 3, units: 2}
+    - {P0: 20, times: [600.0, 1200.0], draws: 4, units: 2}
+    - {P0: 70, times: [343.0, 428.75], draws: 3, units: 1}
+registered_cells: {10: [2400.0, 3000.0, 3600.0, 6000.0], 20: [1200.0, 1500.0, 1800.0, 3000.0]}
+single_algorithm_cells: {10: [2400.0, 3000.0, 3600.0, 6000.0], 20: [1200.0, 1500.0, 1800.0, 3000.0], 30: [800.0, 1000.0, 1200.0, 2000.0],
+                         40: [600.0, 750.0, 900.0, 1500.0], 70: [343.0, 428.75, 514.5, 857.5], 100: [240.0, 300.0, 360.0, 600.0]}
+F: {units: 1, N_per_unit: 3000}
+resources: {workers: auto, reserve_ram_gb: 0.5, low_priority: true}

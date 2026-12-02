@@ -1,0 +1,171 @@
+{
+ "utc": "2026-11-23T00:55:55Z",
+ "code_key": "1de1a6c6ffa90d78",
+ "status": "PASS",
+ "tests": {
+  "test_T1_2D_model": {
+   "status": "PASS",
+   "result": {
+    "model": "G13-2D-CI",
+    "residual": "0 (exact)",
+    "remainder": "-hbar^2 beta x d_Px^3 rho",
+    "commutator": "2 i kappa lambda sigma_y"
+   },
+   "s": 1.5978062152862549
+  },
+  "test_T1_2D_harmonic_control_exact": {
+   "status": "PASS",
+   "result": {
+    "harmonic_control": "QCLE exact"
+   },
+   "s": 1.4536142349243164
+  },
+  "test_T1_2D_converse_bilinear_h": {
+   "status": "PASS",
+   "result": {
+    "converse": "h_2 x y adds +(i hbar/4)[Q, d_Px d_Py rho]"
+   },
+   "s": 1.426875114440918
+  },
+  "test_T1_2D_general_quartic_linear_noncommuting_h": {
+   "status": "PASS",
+   "result": {
+    "general": "deg V <= 4 (15 monomials), generic Hermitian A + B x + C y",
+    "residual": "0 (exact)"
+   },
+   "s": 1.6544530391693115
+  },
+  "test_model_interfaces": {
+   "status": "PASS",
+   "result": {
+    "commutator": "2 i kappa lambda sigma_y",
+    "fd_err_Vx": 1.0012141116177986e-10,
+    "kappa": 0.015811388300841896,
+    "lam": 0.012490513561863804
+   },
+   "s": 0.003287792205810547
+  },
+  "test_rhs_lean": {
+   "status": "PASS",
+   "result": {
+    "max_diff": 0.0
+   },
+   "s": 0.0018088817596435547
+  },
+  "test_qm_lambda0_factorises_into_submitted_1d": {
+   "status": "PASS",
+   "result": {
+    "max_diff": 6.599180974351468e-14,
+    "scale": 2.0478036234559447
+   },
+   "s": 0.09790635108947754
+  },
+  "test_qcle_lambda0_factorises_into_submitted_1d": {
+   "status": "PASS",
+   "result": {
+    "max_diff": 4.1706922870081145e-16,
+    "scale": 0.05767772800397022
+   },
+   "s": 1.7645847797393799
+  },
+  "test_gh_lambda0_rhs_matches_submitted_1d_generator": {
+   "status": "PASS",
+   "result": {
+    "max_diff": 1.734723475976807e-18,
+    "scale": 0.003669147832079542,
+    "modes": 11,
+    "imag_Cx": 0.0
+   },
+   "s": 0.12754487991333008
+  },
+  "test_gh_t0_generator_equals_qcle": {
+   "status": "PASS",
+   "result": {
+    "max_diff": 1.3038061241586344e-18,
+    "scale": 0.0036691478320795426
+   },
+   "s": 0.1709914207458496
+  },
+  "test_gh_rk4_matches_strang_richardson": {
+   "status": "PASS",
+   "result": {
+    "GH_minus_Richardson": {
+     "p2": 6.74832988101226e-10,
+     "re": 3.44111162481342e-09,
+     "im": 5.760869364879184e-09,
+     "up": 3.4550356312057495e-08,
+     "right": 5.2128810157370253e-08,
+     "y": 1.0357384949699622e-09,
+     "Ey": 1.3464535042473358e-11
+    },
+    "dt_GH": 0.5747126436781609
+   },
+   "s": 34.475624799728394
+  },
+  "test_harmonic_control_qcle_and_gh_match_qm": {
+   "status": "PASS",
+   "result": {
+    "QCLE_minus_QM": {
+     "p2": 9.472155040428365e-06,
+     "re": 3.617019260888921e-05,
+     "im": 0.00020712104524550634,
+     "up": 0.0003809417326552378,
+     "right": 0.00042293431169426743,
+     "y": 0.0009887544563023098,
+     "Ey": 9.650500749329091e-06
+    },
+    "GH_minus_QCLE": {
+     "p2": 4.3667720117657183e-07,
+     "re": 1.940933607030848e-07,
+     "im": 1.0157903433394289e-06,
+     "up": 6.543887591803355e-07,
+     "right": 6.220103776488628e-07,
+     "y": 1.954670446613349e-07,
+     "Ey": 2.9186184375556978e-08
+    }
+   },
+   "s": 75.88426184654236
+  },
+  "test_two_dimensional_participation_qm": {
+   "status": "PASS",
+   "result": {
+    "max_dy12_over_sigma_y": 0.7934489435584404,
+    "max_dEy_over_wy": 0.06738291233842705
+   },
+   "s": 1.06080961227417
+  },
+  "test_pbme_2d_structure": {
+   "status": "PASS",
+   "result": {
+    "rho00_t0": 1.002263806699713,
+    "rho11_t0": 0.001761722503666703,
+    "energy_drift": 1.0275397547832021e-05
+   },
+   "s": 2.699537754058838
+  },
+  "test_pf_structure_2d": {
+   "status": "PASS",
+   "result": {
+    "forward_vs_cct_forward": 0.0,
+    "s0_drift": 0.0
+   },
+   "s": 2.8289072513580322
+  },
+  "test_pf_kernel_finite_differences_2d": {
+   "status": "PASS",
+   "result": {
+    "s=0": {
+     "scale": 0.00015041662507692772,
+     "err_pf": 3.335009625534549e-09,
+     "err_lin_only": 0.00014619563273175805
+    },
+    "s=20": {
+     "scale": 3.682946402897993e-05,
+     "err_pf": 1.6890149812534512e-09,
+     "err_lin_only": 3.625696941550351e-05
+    }
+   },
+   "s": 4.126007080078125
+  }
+ }
+}

@@ -1,0 +1,115 @@
+{
+ "utc": "2026-12-01T03:02:28Z",
+ "code_key": "db587e02e6e60c06",
+ "platform": "Windows-11-10.0.26200-SP0",
+ "status": "PASS",
+ "tests": {
+  "test_rev3.test_constants_and_registry": {
+   "status": "PASS",
+   "result": {
+    "n_units": 41,
+    "seeds": [
+     20260819,
+     20261820,
+     20262821,
+     20263822,
+     20264823,
+     20265824
+    ],
+    "T": 6000.0
+   },
+   "s": 0.06888532638549805
+  },
+  "test_rev3.test_driver_reproduces_script11_and_20": {
+   "status": "PASS",
+   "result": {
+    "projected_max_abs_diff": 0.0,
+    "focused": {
+     "populations_vs_11": 5.517808432387028e-14,
+     "populations_vs_20": 5.517808432387028e-14,
+     "adiabatic_vs_20": 2.220446049250313e-15,
+     "coherence_re_vs_20": 6.938893903907228e-17,
+     "coherence_im_vs_20": 4.85722573273506e-17,
+     "times": 0.0
+    }
+   },
+   "s": 8.024221897125244
+  },
+  "test_rev3.test_tangent_map": {
+   "status": "PASS",
+   "result": {
+    "rhs_vs_rhs_lean": 0.0,
+    "jdot_vs_fd_rel": 4.333004051549355e-10,
+    "logJ_h_vs_h2": 4.949137322185493e-09,
+    "pq_b00_O": 1.1102230246251565e-16,
+    "seam_shift_nuclear_force_unchanged": 0.0
+   },
+   "s": 5.917050838470459
+  },
+  "test_rev3.test_qref_archived": {
+   "status": "PASS",
+   "result": {
+    "10": {
+     "u_ref": 2.7021708013921645e-05,
+     "strang_minus_gh_rho22": 1.0521251736506088e-07
+    },
+    "20": {
+     "u_ref": 1.316967584767679e-06,
+     "strang_minus_gh_rho22": 9.581438404626663e-07
+    },
+    "30": {
+     "u_ref": 2.7910112224816753e-06,
+     "strang_minus_gh_rho22": 9.575517866400318e-07
+    },
+    "40": {
+     "u_ref": 6.285659276174054e-06,
+     "strang_minus_gh_rho22": 6.219310971444791e-06
+    },
+    "70": {
+     "u_ref": 1.2137959887726445e-05,
+     "strang_minus_gh_rho22": 1.2137921921118178e-05
+    },
+    "100": {
+     "u_ref": 1.614181512508005e-05,
+     "strang_minus_gh_rho22": 1.6141815121439862e-05
+    }
+   },
+   "s": 4.71069860458374
+  },
+  "test_rev3.test_dtc_11c_smoke": {
+   "status": "PASS",
+   "result": {
+    "ratio_max": 0.011208947612133265,
+    "abs_diff": [
+     8.336145435838133e-06,
+     8.336145445528298e-06
+    ]
+   },
+   "s": 4.923176050186157
+  },
+  "test_rev3.test_dtc_paired_matches_11c": {
+   "status": "PASS",
+   "result": {
+    "max_abs_diff": 0.0,
+    "p70_final_time": 857.5
+   },
+   "s": 22.228772401809692
+  },
+  "test_rev3.test_reproduction_fields_on_archive": {
+   "status": "PASS",
+   "result": {
+    "n_fields": 22
+   },
+   "s": 0.04640674591064453
+  },
+  "test_rev3.test_analysis_synthetic": {
+   "status": "PASS",
+   "result": {
+    "d_true": 4.6875e-05,
+    "max_B": 1.5625000000000004e-05,
+    "n_paired_rows": 390
+   },
+   "s": 0.02525806427001953
+  }
+ }
+}

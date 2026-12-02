@@ -1,0 +1,19 @@
+# G12-F production (registration 02_ALGORITHMS/G12F_REGISTRATION.md).  Native Windows only.
+mode: production
+registration: 02_ALGORITHMS/G12F_REGISTRATION.md
+registration_sha256: c42b7914083eae4a586004899a62edeb3b3cf779c60d15be0acdcac1d2dd8e24
+master_seed: 20261116
+out_dir: 13_PIPELINE_RESULTS/g12f
+paths:
+  raw_references: ../results/raw
+  g12d_config: configs/reviewer_suite.yaml
+  g12e_results: 13_PIPELINE_RESULTS/g12e/results_g12e.json
+  code_manifest: configs/g12f_code_manifest.json
+D:
+  n_ref: 40
+  groups:
+    - {name: A, P0: 10, times: [3000.0, 3600.0], B: 240, units: 200}
+    - {name: B, P0: 10, times: [2400.0], B: 120, units: 100}
+    - {name: C, P0: 20, times: [1200.0, 1500.0], B: 120, units: 50}
+R: {P0: [10, 20], units: 20, N_per_unit: 100000}
+resources: {workers: auto, reserve_ram_gb: 0.75, low_priority: true}

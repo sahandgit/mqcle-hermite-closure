@@ -1,0 +1,106 @@
+# REV3 PRODUCTION configuration (02_ALGORITHMS/REV3_REGISTRATION.md).  Native Windows.  Output 13_PIPELINE_RESULTS/REV3.
+benchmark: REV3
+out_dir: 13_PIPELINE_RESULTS/REV3
+vm_test: false
+registration: 02_ALGORITHMS/REV3_REGISTRATION.md
+registration_sha256: 96d1819da4978e2351fc2ba172fe7d1ea93d08316410ce20208682ef10f2e300
+deps:
+  g13: {code_manifest: configs/g13ci_v1_code_manifest.json, code_manifest_sha256: a1c586e96d6a07e22e6c9d863305ed146d17a857b0a78c9c4957ba1b08722fbe}
+  rev1: {code_manifest: configs/rev1_code_manifest.json, code_manifest_sha256: 3a14edc6c4bd655d8a4cb42f772a345f53b5e6600c9995b3cc5bca3af2193793}
+g13:
+  config: configs/g13ci_v1.yaml
+  config_sha256: 65b9c1ca93fc4d8aa26354bdffb150ac17c1653deed0ce618951fbab9ab6b0f6
+  results_dir: 13_PIPELINE_RESULTS/G13_2DCI_v1
+  code_key: 1de1a6c6ffa90d78
+submitted: {src_hash: eac21733bcfc0c8f}
+dac: {dir: 27_TULLY_DAC_ALL_METHODS, manifest_sha256: a4215a94bd04e7f04e85d95c325d4bbbcef44e0e758e0a81c30bf35f38e89d01}
+# archived inputs, relative to the paper root (the folder above revision_v6); stage 0 verifies each sha256
+archived:
+  scripts/11_pbme_projected.py: 59ead78be24192909f25df29ddd70c5dfafa5c1d0422fc9e6b2a7dd04f8415ae
+  scripts/11c_pbme_timestep_convergence.py: 8a779796f859a888883d2efa3263366b5720283ea5445197bcc0d7c409a27335
+  scripts/20_focused_pbme_observables.py: e227e56122e7ec6a3042cb3bdbf7fb61857eb7e97cbceea103905f8802fbd1b1
+  configs/base.yaml: b609512a7c091057fe7b0db95ebb4f4a57d4b0d6b8930df6939ffc46effc8734
+  configs/tully_default.yaml: d74b094e35170e311da64f9a7db9098ed9ac49792e432c0b8de8c009e1e00a31
+  results/raw/11_pbme_projected_P10.json: 936da78160b0316a9d89a67d153899dfdd34a2c683b7ab20f0f163e057bb051a
+  results/raw/20_focused_pbme_observables_P10.json: 43ecacda50ba2877f0bf4727c519cb7dd84be6e7044b3f3fe899963c5f579a09
+  results/raw/07c_p10_refinement_acceptance.json: dcb49731725f0edff5f315e2895c7f63e3661d9d655a51da6d11fc44effb737d
+  results/raw/13_P20_wide_momentum_box.json: de735c0550608678232a72f6bf39dfd5788a992c4f71a4448ac7d97f0392a14a
+  results/raw/07_coefficient_propagation_P10.json: 640988e525342a6068d6832001ad526a260038cdcf1f7e03fab4512ccaf44ebb
+  results/raw/07_coefficient_propagation_P30.json: e0ee69a7326fc66c81ad798e5e179e6e872ffa272c8d44c7ff6a114d0e7dfe84
+  results/raw/07_coefficient_propagation_P40.json: 545ebd2f480d80e3d5da136f8b488834ecbc187777e1b9dc4fd9fd82a070ddcb
+  results/raw/07_coefficient_propagation_P70.json: 84492ed18fe3895c34239b74af8a5c3eea5da90959e09853eca2b3b3a458fe38
+  results/raw/07_coefficient_propagation_P100.json: 7658d03ef301d43e707a142dd85ec8e5089b052db621772823f16eac8ff288fd
+  results/raw/07g_gh_coefficient_propagation_P10.json: 56043b49056386085949f157b4ba24db84780d209db8f0d884ec4bd71f4d3f52
+  results/raw/10b_qcle_grid_crosscheck_P10.json: 9d294e1c383564b748071148f5f4e539ff62f7afb52ce780884dece31ef5d7e9
+  results/raw/10_schrodinger_convergence_P10.json: ec03cdcbcacee9b297115dda9f17cc7c50cfc31642277ad4f99732c76daa7eff
+  results/raw/07g_gh_coefficient_propagation_P20.json: 2b21ee92e6b4f386f65ad2d12ac08e57096306021af3384164e2577ca4ac76e4
+  results/raw/10b_qcle_grid_crosscheck_P20.json: c3593e9dd045d35ce8d5ef809733dd87cffd741393e222d05f2c316b3a530ad7
+  results/raw/10_schrodinger_convergence_P20.json: e8446100cb6475fcb3a29eb34d76fc09aea4e18003a27d1109f32f73c417268b
+  results/raw/07g_gh_coefficient_propagation_P30.json: 2d3ff6d78cc96551177bfcf7bd07c031179763a69ab8c1a82ddd90fd75a815d4
+  results/raw/10b_qcle_grid_crosscheck_P30.json: bf6dc4eafe7ffc8ecf44f3a241a9403189436646cadddbb85f15236e77697aae
+  results/raw/10_schrodinger_convergence_P30.json: 03eef95c5c77dc97212fb91c2c129a38bf13b38eb00d9360f2c53679360bfd70
+  results/raw/07g_gh_coefficient_propagation_P40.json: 2c86ee11aa6d18cde59064f41a68b5c6915f854cea46dc3b9862541dcf3d90dd
+  results/raw/10b_qcle_grid_crosscheck_P40.json: 939ba83e369dee0cf3c4f1b400aabb35cd6ff6d172cac91bbca944974be4fbd3
+  results/raw/10_schrodinger_convergence_P40.json: 5f8c0eea03373404103d9c3e8381eaeea822074c61ba625ea06b361a836be4f9
+  results/raw/07g_gh_coefficient_propagation_P70.json: 08f457d9f4a72baa2cffdf0a3dee1650157020a2801fbd57f2d3c453f3977c1a
+  results/raw/10b_qcle_grid_crosscheck_P70.json: 8607fbd5702c063acb75d9fb7e380152c9c795fc28a3b17e6f3ca689aaab5126
+  results/raw/10_schrodinger_convergence_P70.json: 364b9c0d4af758bbdb8cd4fb9922720d5c901189bf85a069dc2d40e3db99f656
+  results/raw/07g_gh_coefficient_propagation_P100.json: c0640b733e3603d3ed2e938a510a1c25e04566570cca3c2ddade590ebdd21268
+  results/raw/10b_qcle_grid_crosscheck_P100.json: ec5baad338cb321bbe686292af85a09b64a67076ce25fad816a504c0a2b7acfa
+  results/raw/10_schrodinger_convergence_P100.json: d2a54883b2cde2683c8224e5af588509c8fa1cd6d54cefe567e5ca78f075a8a0
+p10: {P0: 10.0, archived_11: results/raw/11_pbme_projected_P10.json, archived_20: results/raw/20_focused_pbme_observables_P10.json, prod_overrides: {}, T_override: null}
+dtc: {n_samples: 20000, n_blocks: 20, T_P70: 857.5}
+sens: {N: 100000, T: 1100.0}
+resources: {slots: 4, max_ram_gb: 8.0, headroom_gb: 2.0, wait_s: 600}
+# estimates on native Windows: sample-steps per second per process (registration section 0 item 4); light units [hours, GB]
+estimates:
+  rate_sample_steps_per_s: 5.0e+5
+  gb: {PJ10: 0.8, FO10: 0.5, DTC: 0.4}
+  light:
+    default: [0.25, 1.4]
+    QREF: [0.01, 0.4]
+    SENS_A: [0.1, 1.2]
+    SENS_B_DW: [0.3, 2.2]
+# registered units (section 2); stage 0 compares this list with rev3.REGISTERED_UNITS
+units:
+  - {uid: "PJ10_d050_c0", kind: "PJ10", dt: 0.5, ci: 0}
+  - {uid: "PJ10_d050_c1", kind: "PJ10", dt: 0.5, ci: 1}
+  - {uid: "PJ10_d050_c2", kind: "PJ10", dt: 0.5, ci: 2}
+  - {uid: "PJ10_d050_c3", kind: "PJ10", dt: 0.5, ci: 3}
+  - {uid: "PJ10_d050_c4", kind: "PJ10", dt: 0.5, ci: 4}
+  - {uid: "PJ10_d050_c5", kind: "PJ10", dt: 0.5, ci: 5}
+  - {uid: "PJ10_d025_c0", kind: "PJ10", dt: 0.25, ci: 0}
+  - {uid: "PJ10_d025_c1", kind: "PJ10", dt: 0.25, ci: 1}
+  - {uid: "PJ10_d025_c2", kind: "PJ10", dt: 0.25, ci: 2}
+  - {uid: "PJ10_d025_c3", kind: "PJ10", dt: 0.25, ci: 3}
+  - {uid: "PJ10_d025_c4", kind: "PJ10", dt: 0.25, ci: 4}
+  - {uid: "PJ10_d025_c5", kind: "PJ10", dt: 0.25, ci: 5}
+  - {uid: "PJ10_d0125_c0", kind: "PJ10", dt: 0.125, ci: 0}
+  - {uid: "PJ10_d0125_c1", kind: "PJ10", dt: 0.125, ci: 1}
+  - {uid: "PJ10_d0125_c2", kind: "PJ10", dt: 0.125, ci: 2}
+  - {uid: "PJ10_d0125_c3", kind: "PJ10", dt: 0.125, ci: 3}
+  - {uid: "PJ10_d0125_c4", kind: "PJ10", dt: 0.125, ci: 4}
+  - {uid: "PJ10_d0125_c5", kind: "PJ10", dt: 0.125, ci: 5}
+  - {uid: "FO10_d050_s0", kind: "FO10", dt: 0.5, s: 0}
+  - {uid: "FO10_d050_s1", kind: "FO10", dt: 0.5, s: 1}
+  - {uid: "FO10_d050_s2", kind: "FO10", dt: 0.5, s: 2}
+  - {uid: "FO10_d050_s3", kind: "FO10", dt: 0.5, s: 3}
+  - {uid: "FO10_d025_s0", kind: "FO10", dt: 0.25, s: 0}
+  - {uid: "FO10_d025_s1", kind: "FO10", dt: 0.25, s: 1}
+  - {uid: "FO10_d025_s2", kind: "FO10", dt: 0.25, s: 2}
+  - {uid: "FO10_d025_s3", kind: "FO10", dt: 0.25, s: 3}
+  - {uid: "FO10_d0125_s0", kind: "FO10", dt: 0.125, s: 0}
+  - {uid: "FO10_d0125_s1", kind: "FO10", dt: 0.125, s: 1}
+  - {uid: "FO10_d0125_s2", kind: "FO10", dt: 0.125, s: 2}
+  - {uid: "FO10_d0125_s3", kind: "FO10", dt: 0.125, s: 3}
+  - {uid: "DTC_P30", kind: "DTC", P0: 30, mode: "11c"}
+  - {uid: "DTC_P40", kind: "DTC", P0: 40, mode: "11c"}
+  - {uid: "DTC_P70", kind: "DTC", P0: 70, mode: "paired"}
+  - {uid: "DTC_P100", kind: "DTC", P0: 100, mode: "11c"}
+  - {uid: "QREF", kind: "QREF"}
+  - {uid: "SENS_A", kind: "SENSA"}
+  - {uid: "SENS_B_DW", kind: "SENSB", case: "DW", N: 100000}
+  - {uid: "SENS_B_DW_PBME", kind: "SENSB", case: "DW_PBME", N: 100000}
+  - {uid: "SENS_B_DWshift", kind: "SENSB", case: "DWshift", N: 100000}
+  - {uid: "SENS_B_DW0", kind: "SENSB", case: "DW0", N: 100000}
+  - {uid: "SENS_B_HOX", kind: "SENSB", case: "HOX", N: 100000}

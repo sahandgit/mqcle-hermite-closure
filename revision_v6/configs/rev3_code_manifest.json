@@ -1,0 +1,16 @@
+{
+ "utc": "2026-12-01T02:32:41Z",
+ "note": "REV3 code manifest (S20261201-01)",
+ "files": {
+  "08_CODE/reviewer_pipeline/rev3.py": "3a039e2babf436912366b485a9f19961dcadcce34c7151bb3773b9c4593392cc",
+  "08_CODE/reviewer_pipeline/rev3_pbme.py": "a3ab1c16725b38e2efee907944c58c261e26bd626a7fbc83103af00e2af7f627",
+  "08_CODE/reviewer_pipeline/rev3_sens.py": "af986ab73b634870448d0385dad960c73b8577fb9599716eba56ed623ba03c9b",
+  "08_CODE/reviewer_pipeline/rev3_cli.py": "3e4da64997435e5f61217ced94a4234f04a14d0fe0ddca2e684ac296387997a4",
+  "08_CODE/reviewer_pipeline/tests/test_rev3.py": "71ca413a8343c0bc7c87128641fe330c08c393cea2a1316aa3076b08e9535b76",
+  "configs/rev3.yaml": "14789c3a257493604ba3257e9f90654d02dce6ff5ee05bf06e04b7dc127c9db2",
+  "configs/rev3_vmtest.yaml": "f53acb1b4dcdff22b0dd9af543d34af806a48bc6809289caede0d594100b9b6e",
+  "run_rev3.cmd": "a584bda95949c96e4176449188bcd7d050b9d7fb68d56aa1c694cc73fc5a2c91",
+  "package_rev3.cmd": "d7b7102b8cadcaf2f224314703e1e76c5e929d155cda1de3524cbb6304bf76fa",
+  "README_REV3_WINDOWS.md": "7674964a35b28c3c30b4560d3e30624144cdfc14f3a9b53cdb12ba38a7fdaba0"
+ }
+}

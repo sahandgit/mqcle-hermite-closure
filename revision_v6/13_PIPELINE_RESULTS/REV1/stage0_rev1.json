@@ -1,0 +1,11 @@
+{
+ "utc": "2026-11-24T14:42:03Z",
+ "platform": "Windows-11-10.0.26200-SP0",
+ "python": "3.13.14",
+ "native_windows": true,
+ "available_gb": 4.97,
+ "ram_source": "psutil",
+ "g13_units": 68,
+ "bad": [],
+ "status": "PASS"
+}

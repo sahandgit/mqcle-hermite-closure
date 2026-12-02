@@ -1,0 +1,38 @@
+[15:28:20] G13-2D-CI A5: config configs/g13x_v1.yaml, output 13_PIPELINE_RESULTS/G13_2DCI_A5
+[15:28:33] stage 0 PASS: Windows-11-10.0.26200-SP0, RAM available 4.29 GB (psutil), disk free 346 GB, code key b2b38c9d10f09b02
+[15:28:34]   test_expi_pair_equals_expi: PASS (0.1 s) {"(17, 9, 13, 7)": {"max_abs_diff": 0.0, "bitwise": true}, "(16, 8, 12, 8)": {"max_abs_diff": 0.0, "bitwise": true}}
+[15:28:43]   test_slab_equals_strang4d_small_grids: PASS (9.4 s) {"max_field_diff": 0.0, "max_obs_diff": 2.220446049250313e-16, "cases": 12}
+[15:28:43]   test_checkpoint_roundtrip_and_rejection: PASS (0.2 s) {"ok": true}
+[15:28:43]   test_analysis_rules: PASS (0.0 s) {"ok": true}
+[15:28:43]   test_pf_seeds_and_dense_grid: PASS (0.1 s) {"seeds_match": 10, "h": 1.0, "grid_points": 1101}
+[15:28:45]   test_pf_dense_reproduces_registered_outputs_small_N: PASS (1.5 s) {"max_abs_diff": 0.0}
+[15:30:58]   test_slab_reproduces_qs_base_on_gf: PASS (133.1 s) {"t=0": 1.1102230246251565e-16, "t=11": 3.3306690738754696e-16, "t=22": 5.551115123125783e-17}
+[15:30:58] stage 1 PASS: 7/7 self-tests
+[15:30:58]   QX_y32   grid 96x32x64x32 dt 1: est   1.0 h, peak 0.97 GB
+[15:30:58]   QX_256   grid 256x32x192x32 dt 1: est   8.3 h, peak 3.60 GB
+[15:30:58]   QX_320   grid 320x32x240x32 dt 1: est  13.0 h, peak 5.29 GB
+[15:30:58]   QX_256h  grid 256x32x192x32 dt 0.5: est  16.7 h, peak 3.60 GB
+[15:30:58]   PFD      10 batches: est  0.22 h, peak 0.90 GB each;  total estimate 39.3 h (sequential)
+[15:30:58] [1/14] QX_y32: est 1.04 h, peak 0.97 GB; available 4.28 GB (psutil)
+[16:44:19]     done QX_y32: 4401 s, peak 588 MB (est 998 MB), 6.26e-07 s/pt-step
+[16:44:19] [2/14] PFD_b00: est 0.02 h, peak 0.90 GB; available 7.20 GB (psutil)
+[16:46:14]     done PFD_b00: 114 s, peak 976 MB (est 922 MB), max |obs - PF| at the 37 times 0.0e+00
+[16:46:14] [3/14] PFD_b01: est 0.02 h, peak 0.90 GB; available 7.52 GB (psutil)
+[16:48:23]     done PFD_b01: 129 s, peak 976 MB (est 922 MB), max |obs - PF| at the 37 times 0.0e+00
+[16:48:23] [4/14] PFD_b02: est 0.02 h, peak 0.90 GB; available 6.87 GB (psutil)
+[16:50:20]     done PFD_b02: 117 s, peak 976 MB (est 922 MB), max |obs - PF| at the 37 times 0.0e+00
+[16:50:20] [5/14] PFD_b03: est 0.02 h, peak 0.90 GB; available 6.98 GB (psutil)
+[16:52:09]     done PFD_b03: 110 s, peak 975 MB (est 922 MB), max |obs - PF| at the 37 times 0.0e+00
+[16:52:09] [6/14] PFD_b04: est 0.02 h, peak 0.90 GB; available 6.96 GB (psutil)
+[16:54:03]     done PFD_b04: 113 s, peak 974 MB (est 922 MB), max |obs - PF| at the 37 times 0.0e+00
+[16:54:03] [7/14] PFD_b05: est 0.02 h, peak 0.90 GB; available 7.03 GB (psutil)
+[16:55:53]     done PFD_b05: 110 s, peak 974 MB (est 922 MB), max |obs - PF| at the 37 times 0.0e+00
+[16:55:53] [8/14] PFD_b06: est 0.02 h, peak 0.90 GB; available 7.02 GB (psutil)
+[16:57:43]     done PFD_b06: 110 s, peak 976 MB (est 922 MB), max |obs - PF| at the 37 times 0.0e+00
+[16:57:43] [9/14] PFD_b07: est 0.02 h, peak 0.90 GB; available 7.03 GB (psutil)
+[16:59:41]     done PFD_b07: 118 s, peak 976 MB (est 922 MB), max |obs - PF| at the 37 times 0.0e+00
+[16:59:41] [10/14] PFD_b08: est 0.02 h, peak 0.90 GB; available 7.11 GB (psutil)
+[17:01:28]     done PFD_b08: 107 s, peak 974 MB (est 922 MB), max |obs - PF| at the 37 times 0.0e+00
+[17:01:28] [11/14] PFD_b09: est 0.02 h, peak 0.90 GB; available 7.06 GB (psutil)
+[17:03:23]     done PFD_b09: 114 s, peak 978 MB (est 922 MB), max |obs - PF| at the 37 times 0.0e+00
+[17:03:23] [12/14] QX_256: est 8.34 h, peak 3.60 GB; available 7.15 GB (psutil)

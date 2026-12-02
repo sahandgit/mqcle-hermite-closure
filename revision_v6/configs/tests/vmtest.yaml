@@ -1,0 +1,42 @@
+# VM TEST configuration (Cowork Linux VM, inexpensive tests only; S20261116-05). C6 times shortened (test only).
+version: 2
+paths: {results: 13_PIPELINE_RESULTS_VMTEST, raw_references: ../results/raw, reference_manifest: configs/reference_manifest.json, reference_manifest_g12d: configs/reference_manifest_g12d.json,
+  code_manifest: configs/code_manifest.json}
+resources: {workers: 2, max_ram_gb: 1.5, reserve_ram_gb: 0.2, low_priority: false, max_workers: 1, max_threads: 2, max_ram_gb_legacy: 1.5, trajectory_batch_size: 120,
+  checkpoint_every_batches: 1, resume: true}
+stages:
+  tully_pilot:
+    P0: [30, 40]
+    n_batches: 5
+    batch: 120
+    n_refine: 40
+    hmax: 1.0
+    sampler: signopt
+  tully_production:
+    P0: [10, 30, 40, 70, 100]
+    n_batches: 25
+    batch: 120
+    n_refine: 40
+    hmax: 1.0
+    sampler: signopt
+  g12a_diagnostic: {authorized: true, runbook: 06_LOCAL_EXECUTION/session_records/S20261116-03_RUNBOOK.md}
+  tully_production_g12d:
+    mode: vmtest
+    authorized: true
+    authorization: G12-D researcher decision 2026-11-16; 02_ALGORITHMS/G12D_PRODUCTION_REGISTRATION.md
+    override_pilot_gate: true
+    P0: [100]
+    n_batches: 12
+    batch: 6
+    n_ref: 3
+    nboot: 20000
+    master_seed: 2
+    hmax: 1.0
+  c6_diagnostic:
+    authorized: true
+    n_batches: 2
+    batch: 2
+    n_ref: 2
+    master_seed: 2
+    times_override: [600.0, 700.0, 800.0]
+  anharmonic_ci: {authorized: false}

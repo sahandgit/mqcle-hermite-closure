@@ -1,0 +1,51 @@
+{
+ "uid": "Q_P20_b032",
+ "kind": "Q",
+ "P0": 20,
+ "times": [
+  300.0,
+  600.0,
+  900.0,
+  1200.0,
+  1500.0,
+  1800.0,
+  2100.0,
+  2400.0,
+  2700.0,
+  3000.0
+ ],
+ "h": 1.0,
+ "B": 40,
+ "batch": 32,
+ "master_seed": 20261116,
+ "spawn_key": [
+  1,
+  1,
+  7,
+  32,
+  0
+ ],
+ "finite": true,
+ "code_fingerprint": "d0272b19a9801b56",
+ "rng": {
+  "master_seed": 20261116,
+  "spawn_key": [
+   1,
+   1,
+   7,
+   32,
+   0
+  ],
+  "bit_generator": "PCG64DXSM",
+  "construction": "np.random.Generator(np.random.PCG64DXSM(np.random.SeedSequence(master_seed, spawn_key=spawn_key)))"
+ },
+ "platform": "win32",
+ "python": "3.13.14",
+ "numpy": "2.4.0",
+ "seconds": 1197.61,
+ "peak_rss_mb": 179.30859375,
+ "representation": "PF ring n1* = 3/2, n2 = 1/4, projected observables; quarter-turn phase orbits (4 nodes per draw)",
+ "integrator": "RK4 (two half steps per interval) + adjoint RK4; composite Simpson",
+ "npz_sha256": "098385f9c06bdd753214acc45607164ac0acfcb5ee877fef1dbf2f9b8e3b1590",
+ "completed_utc": "2026-11-22T04:31:51Z"
+}

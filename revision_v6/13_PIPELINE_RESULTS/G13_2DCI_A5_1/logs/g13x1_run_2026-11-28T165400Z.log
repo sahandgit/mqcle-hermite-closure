@@ -1,0 +1,24 @@
+[11:54:00] G13-2D-CI A5.1: config configs/g13x1_v1.yaml, output 13_PIPELINE_RESULTS/G13_2DCI_A5_1
+[11:54:09] stage 0 PASS: Windows-11-10.0.26200-SP0, RAM available 4.08 GB (psutil), disk free 336 GB, code key 1fbb913509c49c45
+[11:54:09]   test_g13x.test_expi_pair_equals_expi: PASS (0.0 s) {"(17, 9, 13, 7)": {"max_abs_diff": 0.0, "bitwise": true}, "(16, 8, 12, 8)": {"max_abs_diff": 0.0, "bitwise": true}}
+[11:54:17]   test_g13x.test_slab_equals_strang4d_small_grids: PASS (8.0 s) {"max_field_diff": 0.0, "max_obs_diff": 2.220446049250313e-16, "cases": 12}
+[11:54:17]   test_g13x.test_checkpoint_roundtrip_and_rejection: PASS (0.2 s) {"ok": true}
+[11:54:17]   test_g13x.test_analysis_rules: PASS (0.0 s) {"ok": true}
+[11:54:17]   test_g13x.test_pf_seeds_and_dense_grid: PASS (0.0 s) {"seeds_match": 10, "h": 1.0, "grid_points": 1101}
+[11:54:18]   test_g13x.test_pf_dense_reproduces_registered_outputs_small_N: PASS (1.3 s) {"max_abs_diff": 0.0}
+[11:56:15]   test_g13x.test_slab_reproduces_qs_base_on_gf: PASS (117.0 s) {"t=0": 1.1102230246251565e-16, "t=11": 3.3306690738754696e-16, "t=22": 5.551115123125783e-17}
+[11:56:15]   test_g13x1.test_registered_constants_and_config: PASS (0.0 s) {"QX_448_est_h": 18.55, "QX_448_est_peak_gb": 5.77}
+[11:56:15]   test_g13x1.test_rules_synthetic: PASS (0.0 s) {"ok": true}
+[11:56:15]   test_g13x1.test_ref448_terms_synthetic: PASS (0.0 s) {"ok": true}
+[11:56:19]   test_g13x1.test_a5_as_run_reproduced: PASS (3.4 s) {"D1": 0.04591321347565103, "categories": {"A": 119, "B": 28, "U": 1}, "methods": {"PBME": {"A": 11, "B": 84, "U": 9, "X": 0}, "PF-PBME": {"A": 27, "B": 66, "U": 11, "X": 0}, "PF-CCT": {"A": 40, "B": 0, "U": 17, "X": 21}}}
+[11:56:19]   test_g13x1.test_saved_grid_matches_independent_computation: PASS (0.0 s) {"D1": 0.055346195381713814, "t": 638.0, "categories": {"A": 214, "B": 170, "U": 16}}
+[11:56:19]   test_g13x1.test_a3_pbme_37_reproduces_as_run: PASS (0.0 s) {"at_37": {"A": 43, "B": 96, "U": 9}, "saved_grid": {"A": 59, "B": 312, "U": 29}}
+[11:56:19]   test_g13x1.test_end_to_end_with_stand_ins: PASS (0.1 s) {"t_c_448_stand_in": 1056.0, "D1_stand_in": 0.05149264506552098, "categories_stand_in": {"A": 197, "B": 145, "U": 42}}
+[11:56:19] stage 1 PASS: 14/14 self-tests
+[11:56:19]   QX_y24   grid 96x24x64x24 dt 1: est   0.8 h, peak 0.81 GB
+[11:56:19]   QX_448   grid 448x24x336x24 dt 1: est  18.5 h, peak 5.77 GB
+[11:56:19]   total estimate 19.3 h (sequential); gate Y between QX_y24 and QX_448 (limit 0.001)
+[11:56:19] [1/2] QX_y24: est 0.76 h, peak 0.81 GB; available 4.05 GB (psutil)
+[12:31:46]     done QX_y24: 2127 s, peak 404 MB (est 830 MB), 5.37e-07 s/pt-step
+[12:31:46] gate Y: max |S_y24 - S_y32| = 1.551e-04 (limit 0.001) -> PASS; per observable p2 4.2e-05, re 1.8e-05, im 2.9e-05, up 1.6e-04, right 2.0e-06
+[12:41:46] STOP before QX_448: available 4.59 GB < estimated peak 5.77 + headroom 2.0 GB (psutil); close other programs and rerun: finished units are kept and checkpoints resume

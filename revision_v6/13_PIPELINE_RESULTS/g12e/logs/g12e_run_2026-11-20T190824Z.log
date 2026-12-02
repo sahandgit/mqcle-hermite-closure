@@ -1,0 +1,48 @@
+[14:08:24] G12-E run: config configs/g12e.yaml, mode production, stages 0,1,S,E,A, output D:\Paper_SNN_MQCLE\revision_v6\13_PIPELINE_RESULTS\g12e
+[14:08:24] plan: 250 registered units, estimated 81.8 CPU-h (G12-D-calibrated), about 20.5 h on 4 workers; RAM budget 7.152 GB, reserve 1.0 GB
+[14:08:24]   E     P0=10   units  50   34.46 CPU-h
+[14:08:24]   Eref  P0=10   units   1    0.69 CPU-h
+[14:08:24]   E     P0=20   units  50   17.23 CPU-h
+[14:08:24]   Eref  P0=20   units   1    0.34 CPU-h
+[14:08:24]   E     P0=30   units  50   11.49 CPU-h
+[14:08:24]   Eref  P0=30   units   1    0.23 CPU-h
+[14:08:24]   E     P0=40   units  25    4.31 CPU-h
+[14:08:24]   Eref  P0=40   units   1    0.17 CPU-h
+[14:08:24]   E     P0=70   units  25    2.46 CPU-h
+[14:08:24]   Eref  P0=70   units   1    0.10 CPU-h
+[14:08:24]   E     P0=100  units  25    1.72 CPU-h
+[14:08:24]   Eref  P0=100  units   1    0.07 CPU-h
+[14:08:24]   S1    P0=10   units   1    0.36 CPU-h
+[14:08:24]   S1    P0=20   units   1    0.18 CPU-h
+[14:08:24]   S1    P0=30   units   1    0.12 CPU-h
+[14:08:24]   S2pf  P0=10   units   4    3.51 CPU-h
+[14:08:24]   S2pf  P0=20   units   4    1.75 CPU-h
+[14:08:24]   S2ex  P0=20   units   2    0.88 CPU-h
+[14:08:24]   S2pf  P0=30   units   4    1.17 CPU-h
+[14:08:24]   S2ex  P0=30   units   2    0.58 CPU-h
+[14:08:26] stage 0 PASS (references 38, mismatch 0; code mismatch 0; config problems 0; missing deps 0)
+[14:08:26] stage 0 PASS (G12-D checks PASS; registration hash ok; G12-E code mismatch 0)
+[14:08:26] stage 1 PASS (cached: G12-E code unchanged since the recorded run)
+[14:08:26]   stale run lock taken over (host Sahand, pid 10912, heartbeat 187 s ago)
+[14:08:31]   250 registered units, 231 complete, 19 to run on 4 worker(s); estimated 13.10 CPU-h
+[14:58:17]   unit E_P10_b034 done in 2984.3 s (peak RSS 388 MB)
+[14:58:17]   unit E_P10_b033 done in 2984.5 s (peak RSS 386 MB)
+[14:58:20]   unit E_P10_b031 done in 2987.8 s (peak RSS 386 MB)
+[14:58:20]   unit E_P10_b032 done in 2988.2 s (peak RSS 387 MB)
+[15:42:07]   unit E_P10_b035 done in 2629.9 s (peak RSS 385 MB)
+[15:42:09]   unit E_P10_b037 done in 2628.1 s (peak RSS 386 MB)
+[15:42:11]   unit E_P10_b038 done in 2630.6 s (peak RSS 386 MB)
+[15:42:19]   unit E_P10_b036 done in 2641.9 s (peak RSS 388 MB)
+[16:29:15]   unit E_P10_b041 done in 2823.2 s (peak RSS 386 MB)
+[16:29:15]   unit E_P10_b040 done in 2826.3 s (peak RSS 387 MB)
+[16:29:17]   unit E_P10_b039 done in 2829.0 s (peak RSS 387 MB)
+[16:29:35]   unit E_P10_b042 done in 2835.7 s (peak RSS 387 MB)
+[17:16:20]   unit E_P10_b043 done in 2824.1 s (peak RSS 374 MB)
+[17:16:22]   unit E_P10_b045 done in 2824.7 s (peak RSS 371 MB)
+[17:16:26]   unit E_P10_b044 done in 2830.1 s (peak RSS 373 MB)
+[17:16:27]   unit E_P10_b046 done in 2811.5 s (peak RSS 376 MB)
+[17:51:36]   unit E_P10_b047 done in 2115.4 s (peak RSS 385 MB)
+[17:51:39]   unit E_P10_b048 done in 2116.6 s (peak RSS 386 MB)
+[17:51:43]   unit E_P10_b049 done in 2116.3 s (peak RSS 386 MB)
+[17:51:43] units: 19 done now, 0 failed, stopped=False, skipped(budget)=0
+[17:52:05] analysis written: D:\Paper_SNN_MQCLE\revision_v6\13_PIPELINE_RESULTS\g12e\SUMMARY_G12E.md (units 250/250; infrastructure PASS; interpretation: undetermined: no W/G, but some primary label U or a stability/infrastructure check failed)

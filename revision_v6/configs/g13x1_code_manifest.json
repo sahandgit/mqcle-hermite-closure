@@ -1,0 +1,14 @@
+{
+ "utc": "2026-11-28T16:43:58Z",
+ "note": "G13-2D-CI Amendment A5.1 code manifest (S20261128-01)",
+ "files": {
+  "08_CODE/reviewer_pipeline/g13x1.py": "e130da7d0838bde86f416da509d5b797ddb63fb9af8e1036f1b6612c5f7bdc60",
+  "08_CODE/reviewer_pipeline/g13x1_cli.py": "cc62ec9d00191aef724df1d631ca15b70534844e3e04c55c6847ff17b4082104",
+  "08_CODE/reviewer_pipeline/tests/test_g13x1.py": "685613889a342686b6ccbde6d0d200dc6f90c97499d4214a831ae2a23a6f6b4e",
+  "configs/g13x1_v1.yaml": "2e77427712d7ed276266aab508b10d30d6c795651577fb9bd4b8b2e9b4e98f63",
+  "configs/g13x1_v1_vmtest.yaml": "ac3d6d5edc7ee7b123b7039844995190b3e0a8b5cfe5cd343f50c1c9c7a7f601",
+  "run_g13x1.cmd": "d619ba4190a5c7eace53eb61d3f4542fb3aedff35ecb49bd25e7b3841ba021f9",
+  "package_g13x1.cmd": "541eef823c0e0e311f94e49ddaafea997ac481a5d915e8838b5b03bc8a5f88ec",
+  "README_G13X1_WINDOWS.md": "e05a77cc805eda6575fba656dc86f12e245660e7b04800fc36063aaadcd985b5"
+ }
+}

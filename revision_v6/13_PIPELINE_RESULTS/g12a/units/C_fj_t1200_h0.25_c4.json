@@ -1,0 +1,26 @@
+{
+ "uid": "C_fj_t1200_h0.25_c4",
+ "kind": "fj",
+ "group": "C",
+ "P0": 30,
+ "t": 1200.0,
+ "h": 0.25,
+ "sel": [
+  4
+ ],
+ "est": 80,
+ "observables": [
+  "p2",
+  "re_c12",
+  "im_c12",
+  "trace",
+  "meanP"
+ ],
+ "rng": "numpy PCG64 default_rng",
+ "integrator": "RK4 (two half steps per interval) + adjoint RK4",
+ "steps": 5376,
+ "seconds": 61.61,
+ "peak_rss_mb": 68.99609375,
+ "npz_sha256": "e85f79f9ceda955ac07bcdb8b0cadd089762a9816ef621fde1185745e111057b",
+ "completed_utc": "2026-11-16T14:32:52Z"
+}

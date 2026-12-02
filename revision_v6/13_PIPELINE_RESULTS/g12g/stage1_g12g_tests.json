@@ -1,0 +1,373 @@
+{
+ "status": "PASS",
+ "utc": "2026-11-21T17:55:54Z",
+ "code_key": "29b37a4257826dbf52f1671b62d4c096fd14c29000ed2848de065a71a5b9bc36",
+ "tests": {
+  "test_extra_false_reproduces_g12d_kernel": {
+   "status": "PASS",
+   "seconds": 1.3,
+   "details": {
+    "max_abs_diff": 0.0
+   }
+  },
+  "test_integrator_order": {
+   "status": "PASS",
+   "seconds": 25.3,
+   "details": {
+    "diffs": [
+     5.965981986211233e-08,
+     3.7098418781411624e-09,
+     2.312544600258093e-10
+    ],
+    "orders": [
+     4.007330019240806,
+     4.0038046020753075
+    ]
+   }
+  },
+  "test_pf_initial_state_and_estimators": {
+   "status": "PASS",
+   "seconds": 0.0,
+   "details": {
+    "1.25": {
+     "p1": 1.0,
+     "p2_max_abs": 0.0
+    },
+    "1.5": {
+     "p1": 1.0,
+     "p2_max_abs": 0.0
+    },
+    "2.0": {
+     "p1": 1.0,
+     "p2_max_abs": 0.0
+    }
+   }
+  },
+  "test_pf_kernel_finite_differences": {
+   "status": "PASS",
+   "seconds": 21.9,
+   "details": {
+    "n1*=1.25, s=0": {
+     "scale": 0.00014196899812961658,
+     "err_pf": 1.612894439747837e-09,
+     "err_lin_only": 0.00015198086101240354
+    },
+    "n1*=1.25, s=20": {
+     "scale": 3.411439156248463e-05,
+     "err_pf": 1.666580220042877e-09,
+     "err_lin_only": 3.465585122128176e-05
+    },
+    "n1*=2.0, s=0": {
+     "scale": 0.00025925142442443034,
+     "err_pf": 3.309698252306403e-09,
+     "err_lin_only": 0.00026969091524611577
+    },
+    "n1*=2.0, s=20": {
+     "scale": 8.761205474565223e-05,
+     "err_pf": 2.3932601018284783e-09,
+     "err_lin_only": 8.110875164568354e-05
+    }
+   }
+  },
+  "test_rhs_lean_equals_rhs": {
+   "status": "PASS",
+   "seconds": 0.0,
+   "details": {
+    "max_rel_diff": 6.8318301110099804e-18
+   }
+  },
+  "test_trace_correction_and_s0_exact": {
+   "status": "PASS",
+   "seconds": 1.5,
+   "details": {
+    "dO_trace": 0.0,
+    "pbme_trace_dev": 0.0
+   }
+  },
+  "test_symbolic_exactness_and_nonequivalence": {
+   "status": "PASS",
+   "seconds": 26.2,
+   "details": {
+    "c": "1/8",
+    "K": 4,
+    "exact": {
+     "EX|p2": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "FOC|p2": [
+      true,
+      true,
+      true,
+      true,
+      false
+     ],
+     "PF5/4|p2": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "PF3/2|p2": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "PF2|p2": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "EX|re_c12": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "FOC|re_c12": [
+      true,
+      true,
+      true,
+      true,
+      false
+     ],
+     "PF5/4|re_c12": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "PF3/2|re_c12": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "PF2|re_c12": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "EX|im_c12": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "FOC|im_c12": [
+      true,
+      true,
+      true,
+      false,
+      false
+     ],
+     "PF5/4|im_c12": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "PF3/2|im_c12": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "PF2|im_c12": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    }
+   }
+  },
+  "test_symbolic_pf_kernel_identity": {
+   "status": "PASS",
+   "seconds": 3.8,
+   "details": {
+    "identity": true,
+    "monomials": 15
+   }
+  },
+  "test_label_rules": {
+   "status": "PASS",
+   "seconds": 0.1,
+   "details": {
+    "labels": {
+     "I": "I",
+     "N": "N",
+     "E": "E",
+     "I2": "I",
+     "X": "X"
+    },
+    "null_resolved_rate": 0.01535
+   }
+  },
+  "test_reference_unit_equals_cct_pbme": {
+   "status": "PASS",
+   "seconds": 6.2,
+   "details": {
+    "max_abs_diff": 0.0
+   }
+  },
+  "test_registry_g12f": {
+   "status": "PASS",
+   "seconds": 0.0,
+   "details": {
+    "units": 393,
+    "kinds": {
+     "D": 350,
+     "Dref": 3,
+     "R": 40
+    }
+   }
+  },
+  "test_adiabatic_factor_derivatives": {
+   "status": "PASS",
+   "seconds": 1.5,
+   "details": {
+    "value_vs_model": 2.220446049250313e-16,
+    "unit_norm": 2.220446049250313e-16,
+    "fd_rel": 9.229443493358867e-08
+   }
+  },
+  "test_closure_class_and_accuracy_rules": {
+   "status": "PASS",
+   "seconds": 0.2,
+   "details": {
+    "classes": {
+     "same": "inconclusive",
+     "reduced": "reduced",
+     "increased": "increased",
+     "negligible": "negligible",
+     "uncertified": "uncertified"
+    },
+    "categories": [
+     "A",
+     "B",
+     "U",
+     "B",
+     "A"
+    ],
+    "gains_pure_nuclear": [
+     0.24623135121922432,
+     0.49246270243844864
+    ]
+   }
+  },
+  "test_harmonic_identities": {
+   "status": "PASS",
+   "seconds": 0.4,
+   "details": {
+    "band_limited": 1.5543122344752192e-15,
+    "m2_bin": 1.2212453270876722e-15,
+    "lower_bound_200_random": true
+   }
+  },
+  "test_orbit_unit_and_forward_unit": {
+   "status": "PASS",
+   "seconds": 14.5,
+   "details": {
+    "layout": 0.0,
+    "quarter_turn": 2.7755575615628914e-16,
+    "node2_vs_direct": 0.0,
+    "forward_vs_cct_pbme": 0.0,
+    "forward_vs_cct_pbme_noninteger_h": 0.0,
+    "h_noninteger": 0.997093023255814,
+    "trace_correction_max": 0.0
+   }
+  },
+  "test_registry_g12g": {
+   "status": "PASS",
+   "seconds": 0.0,
+   "details": {
+    "units": 304,
+    "kinds": {
+     "Q": 238,
+     "Qref": 6,
+     "F": 60
+    },
+    "cpu_h": 60.1,
+    "max_unit_gb": 0.24
+   }
+  },
+  "test_single_algorithm_rule": {
+   "status": "PASS",
+   "seconds": 0.0,
+   "details": {
+    "rows": 6,
+    "p2_summary": {
+     "cells": 2,
+     "mean_abs_error_pf_cct": 0.007825,
+     "max_abs_error_pf_cct": 0.00885,
+     "categories": {
+      "U": 1,
+      "B": 1
+     },
+     "labels_vs_pf_pbme": {
+      "W": 1,
+      "U": 1
+     },
+     "improves_on_paper_pbme": 2,
+     "not_worse_than_paper_pbme": 2,
+     "mean_abs_error_paper_pbme": 0.035500000000000004,
+     "spread_pbme_mean": 0.027299999999999998,
+     "spread_cct_mean": 0.0060999999999999995
+    }
+   }
+  },
+  "test_symbolic_harmonic_selection": {
+   "status": "PASS",
+   "seconds": 18.9,
+   "details": {
+    "K": 4,
+    "exact_selection_and_coefficients": {
+     "p2|k=0": true,
+     "p2|k=1": true,
+     "p2|k=2": true,
+     "p2|k=3": true,
+     "p2|k=4": true,
+     "re_c12|k=0": true,
+     "re_c12|k=1": true,
+     "re_c12|k=2": true,
+     "re_c12|k=3": true,
+     "re_c12|k=4": true,
+     "im_c12|k=0": true,
+     "im_c12|k=1": true,
+     "im_c12|k=2": true,
+     "im_c12|k=3": true,
+     "im_c12|k=4": true,
+     "p_up_generic_R|k=0": true,
+     "p_up_generic_R|k=1": true,
+     "p_up_generic_R|k=2": true,
+     "p_up_generic_R|k=3": true
+    },
+    "pbme_p2_m2_nonzero_by_k": {
+     "0": false,
+     "1": false,
+     "2": false,
+     "3": true,
+     "4": true
+    }
+   }
+  }
+ }
+}

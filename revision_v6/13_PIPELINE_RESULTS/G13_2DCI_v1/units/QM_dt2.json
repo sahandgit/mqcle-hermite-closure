@@ -1,0 +1,16 @@
+{
+ "uid": "QM_dt2",
+ "unit": {
+  "uid": "QM_dt2",
+  "kind": "QM",
+  "nx": 256,
+  "ny": 128,
+  "dt": 0.125
+ },
+ "code_key": "1de1a6c6ffa90d78",
+ "wall_s": 44.44058060646057,
+ "peak_rss_mb": 70.69921875,
+ "platform": "win32",
+ "npz_sha256": "a3ac6f19448381f4d846a2fe51135407854749d8d44d8a37df35bd077c886803",
+ "completed_utc": "2026-11-23T00:58:39Z"
+}

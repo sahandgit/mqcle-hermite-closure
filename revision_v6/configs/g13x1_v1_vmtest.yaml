@@ -1,0 +1,41 @@
+# G13-2D-CI Amendment A5.1 VM TEST configuration: tiny grids, gate Y relaxed; not evidence.  Output 13_PIPELINE_RESULTS_G13X1_VMTEST.
+benchmark: G13-2D-CI
+amendment: A5.1
+out_dir: 13_PIPELINE_RESULTS_G13X1_VMTEST
+registration: 02_ALGORITHMS/G13CI_AMENDMENT_A5_1.md
+registration_sha256: 531efec753af0b371cc1915e0d258c1b60cb43ed32190bc63d6d921ba5ab72fd
+vm_test: true
+a5:
+  registration: 02_ALGORITHMS/G13CI_AMENDMENT_A5.md
+  registration_sha256: fb530a5459bfd37275267831030765cb7fcb65495c024369a57bd84f7a026c0e
+  code_manifest: configs/g13x_code_manifest.json
+  code_manifest_sha256: 51b69238cea78d5fa301e7cdefda44221e8cffa7ffed1d9ca9aeaaeff7ff8116
+  out_dir: 13_PIPELINE_RESULTS/G13_2DCI_A5
+  results_json_sha256: 5aff2b2810c2a961c2fe7620ac372c4d10729a7bc714c1bc77d93ade4ab3e023
+  code_key: b2b38c9d10f09b02
+a6:
+  table: 13_PIPELINE_RESULTS/G13_2DCI_A6/table_clcct.csv
+  table_sha256: 552b569b315a22fd968c234df848a3bc2c7c724c945d62638dc264eaae960f85
+g13:
+  config: configs/g13ci_v1.yaml
+  config_sha256: 65b9c1ca93fc4d8aa26354bdffb150ac17c1653deed0ce618951fbab9ab6b0f6
+  registration: 02_ALGORITHMS/G13CI_REGISTRATION.md
+  registration_sha256: 6ccb09b630abe313181e80d0d3a5368b1191af6ab29653389747a96e9d9af602
+  code_manifest: configs/g13ci_v1_code_manifest.json
+  code_manifest_sha256: a1c586e96d6a07e22e6c9d863305ed146d17a857b0a78c9c4957ba1b08722fbe
+  results_dir: 13_PIPELINE_RESULTS/G13_2DCI_v1
+  results_json_sha256: 792d80a5adfd7cc5ae6457fe64688f86eea491169bfb381dceb65d32626ef3e0
+  t_c: 121.0
+rev1:
+  code_manifest: configs/rev1_code_manifest.json
+  code_manifest_sha256: 3a14edc6c4bd655d8a4cb42f772a345f53b5e6600c9995b3cc5bca3af2193793
+submitted: {src_hash: eac21733bcfc0c8f}
+# registered units, order and gate (A5.1 item 2); box, initial state, T = 1100 and the 101 saves come from the G13 configuration
+units:
+  - {uid: QX_y24, kind: QX, grid: [24, 6, 16, 6], dt: 1.0}
+  - {uid: QX_448, kind: QX, grid: [40, 6, 30, 6], dt: 1.0}
+gate_y: 10.0
+qx: {chunk_bytes: 16777216}
+# measured on this PC in A5 (native Windows): 6.3e-7 to 7.0e-7 s per point-step at dt 1 (9.1e-7 in QX_256h); QX_320 peak 5.0 GB (78.6e6 points)
+estimates: {qx_s_per_pt_step: 7.0e-7, qx_bytes_per_pt: 64, qx_fixed_gb: 0.6}
+resources: {max_ram_gb: 8.0, headroom_gb: 2.0, fft_workers: 2, checkpoint_minutes: 0.02, wait_s: 600, keep_checkpoints: false}

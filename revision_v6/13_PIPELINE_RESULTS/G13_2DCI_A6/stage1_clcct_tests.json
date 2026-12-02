@@ -1,0 +1,87 @@
+{
+ "utc": "2026-11-27T22:58:51Z",
+ "code_key": "84bc6e43dae34fa9",
+ "platform": "Windows-11-10.0.26200-SP0",
+ "status": "PASS",
+ "tests": {
+  "test_nodes_integrate_the_gaussian": {
+   "status": "PASS",
+   "result": {
+    "0": [
+     128,
+     0.999999999997434
+    ],
+    "1": [
+     241,
+     0.9999999994126839
+    ],
+    "5": [
+     720,
+     0.9999999961286745
+    ],
+    "6": [
+     835,
+     0.9999999961286745
+    ]
+   },
+   "s": 0.13623666763305664
+  },
+  "test_seed_keys_distinct_from_g13": {
+   "status": "PASS",
+   "result": {
+    "seeds": [
+     3020856555,
+     1388808955,
+     3521578048
+    ]
+   },
+   "s": 0.00525975227355957
+  },
+  "test_states_are_the_pf_ring": {
+   "status": "PASS",
+   "result": {
+    "s0": 1.75
+   },
+   "s": 0.011218547821044922
+  },
+  "test_crossfit_cv_unbiased_and_calibrated": {
+   "status": "PASS",
+   "result": {
+    "z_mean": 0.020191478029505282,
+    "z_sd": 0.9940169146789054
+   },
+   "s": 0.37906956672668457
+  },
+  "test_line_checkpoints_are_reused": {
+   "status": "PASS",
+   "result": {
+    "calls": [
+     4,
+     4,
+     8
+    ]
+   },
+   "s": 0.07110762596130371
+  },
+  "test_line_evaluate_equals_direct_sum": {
+   "status": "PASS",
+   "result": {
+    "max_abs_dO": 0.0020621512043682544
+   },
+   "s": 1.0689246654510498
+  },
+  "test_locator_finds_the_pilot_crossings": {
+   "status": "PASS",
+   "result": {
+    "d854": [
+     -11.987,
+     13.2157
+    ],
+    "L000": [
+     14.5619
+    ]
+   },
+   "s": 12.021635293960571
+  }
+ }
+}

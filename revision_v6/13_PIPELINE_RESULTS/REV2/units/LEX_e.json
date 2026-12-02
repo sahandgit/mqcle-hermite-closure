@@ -1,0 +1,29 @@
+{
+ "nx": 128,
+ "nv": 960,
+ "nf": 128,
+ "h": 0.5,
+ "n_traj": 174080,
+ "sum_weights": 0.999999999959843,
+ "chunk": 10000,
+ "uid": "LEX_e",
+ "unit": {
+  "uid": "LEX_e",
+  "kind": "LEX",
+  "res": [
+   128,
+   960,
+   128,
+   0.5
+  ]
+ },
+ "code_key": "25cb61e6101d8e6b",
+ "wall_s": 2446.491016149521,
+ "peak_rss_mb": 896.1875,
+ "platform": "win32",
+ "platform_long": "Windows-11-10.0.26200-SP0",
+ "numpy": "2.4.0",
+ "nonfinite_arrays": [],
+ "npz_sha256": "59cae2d55a1e3f9b22abe0f81671885eac73f0a292e51be7ebd02a0d337bd676",
+ "completed_utc": "2026-11-30T04:56:12Z"
+}

@@ -1,0 +1,18 @@
+{
+ "uid": "QM_box15",
+ "unit": {
+  "uid": "QM_box15",
+  "kind": "QM",
+  "nx": 384,
+  "ny": 192,
+  "dt": 0.25,
+  "box_x": 2.8461,
+  "box_y": 2.3717
+ },
+ "code_key": "1de1a6c6ffa90d78",
+ "wall_s": 61.687105894088745,
+ "peak_rss_mb": 81.35546875,
+ "platform": "win32",
+ "npz_sha256": "fb56ccf1fe8fc65c446cef894187688a3407f280c375d80b9b704d5687f20542",
+ "completed_utc": "2026-11-23T00:59:41Z"
+}

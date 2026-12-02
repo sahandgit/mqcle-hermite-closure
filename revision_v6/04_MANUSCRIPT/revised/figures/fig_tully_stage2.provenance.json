@@ -1,0 +1,83 @@
+{
+ "reproduction_check_P10_d050_vs_archive": {
+  "rho22": 9.955686448848144e-17,
+  "rho22_sem": 9.990923019453923e-17,
+  "up": 9.920449878242366e-17,
+  "re": 9.974659986866641e-17,
+  "im": 9.996344030316351e-17,
+  "focused_rho22": 1.4654943925052066e-14
+ },
+ "info": {
+  "fig2": {
+   "e_pf_T": {
+    "10": 0.041132016196490026,
+    "20": 0.029773992443763234,
+    "30": 0.010846583699919643,
+    "40": 0.0026798287496791473,
+    "70": 0.005617643201882239,
+    "100": 0.001397462699995189
+   },
+   "s_pf_T": {
+    "10": 8.945250130133814e-05,
+    "20": 0.000116888776666,
+    "30": 0.0003235375945631,
+    "40": 0.0003399650687085,
+    "70": 0.0003500411762836,
+    "100": 0.000249828000602
+   },
+   "e_cct_T": {
+    "10": 0.0005082620956735756,
+    "20": 0.01175995328622343,
+    "30": 0.006914257500422183,
+    "40": 0.0004234058474156255,
+    "70": 0.00022706301170466459,
+    "100": 0.00023426264838943833
+   },
+   "e_pbme_P10": 0.10465983124750693
+  },
+  "populations": {
+   "10": {
+    "max_abs_pf": 0.0484232585113211,
+    "max_abs_cct": 0.010184809160171601,
+    "max_abs_pbme": 0.11318783686963706
+   },
+   "20": {
+    "max_abs_pf": 0.029780604131648097,
+    "max_abs_cct": 0.011947340469706996,
+    "max_abs_pbme": 0.05136682783274683
+   },
+   "30": {
+    "max_abs_pf": 0.010863452935736428,
+    "max_abs_cct": 0.0069358539557551335,
+    "max_abs_pbme": 0.032228016068373444
+   },
+   "40": {
+    "max_abs_pf": 0.007550938951209063,
+    "max_abs_cct": 0.0004566371054124385,
+    "max_abs_pbme": 0.030317385276351527
+   },
+   "70": {
+    "max_abs_pf": 0.005688067915974482,
+    "max_abs_cct": 0.0004945063372102099,
+    "max_abs_pbme": 0.010697182672208816
+   },
+   "100": {
+    "max_abs_pf": 0.0016495003913575834,
+    "max_abs_cct": 0.00040811898466808216,
+    "max_abs_pbme": 0.0050889014388677545
+   }
+  }
+ },
+ "inputs_sha256": {
+  "revision_v6/13_PIPELINE_RESULTS/REV3/pbme_projected_P010_d050.csv": "1d700115ba9ca127e2406d35fc89c7a5b6d93456212b92f204cc8efa7de85865",
+  "revision_v6/13_PIPELINE_RESULTS/REV3/pbme_focused_P010_d050.csv": "13317778c80410d789456be6f179aeaedaa3b4e880b0fe35713d215a700e21f1",
+  "revision_v6/13_PIPELINE_RESULTS/REV3/pbme_projected_P010_d0125.csv": "c1b764e4d224d563755b07a92098c7f06bd9fd9e0153a4503e677e1ca3c8463b",
+  "revision_v6/27_TULLY_DAC_ALL_METHODS/P010/pf_cct.csv": "d860da7296067962f2c982e1be7563cc159f6a2f378952978f3e8f864e09153a",
+  "revision_v6/27_TULLY_DAC_ALL_METHODS/P020/pf_cct.csv": "d7473bc09cb51913342ce05107bb55931b777ea7da5da4e54d73ac922742f673",
+  "revision_v6/27_TULLY_DAC_ALL_METHODS/P030/pf_cct.csv": "8caf5cbd222d0c1b991d5b3a0e0c0bc8c48c974dff6399dd272e87653c9bf499",
+  "revision_v6/27_TULLY_DAC_ALL_METHODS/P040/pf_cct.csv": "f3542c3384cfc29ff1442e9f9749add192f85a15548e4edca66d0073b3a3c36c",
+  "revision_v6/27_TULLY_DAC_ALL_METHODS/P070/pf_cct.csv": "d7c7156eb80c1cc9047437ff97868f46a9d9036d6f0270489eec7090218c5472",
+  "revision_v6/27_TULLY_DAC_ALL_METHODS/P100/pf_cct.csv": "25ef19ff7e7050f432783d540be3810c53b1e7632dfd0e68cf98022e0e7a13af",
+  "revision_v6/13_PIPELINE_RESULTS/g12g/results_g12g.json": "ae925fc062087baa06d747f3701301a660a5df701825f8079475177cab06d42a"
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "seed": 3745438943,
+ "uid": "PF_b01",
+ "unit": {
+  "uid": "PF_b01",
+  "kind": "PF",
+  "batch": 1
+ },
+ "code_key": "1de1a6c6ffa90d78",
+ "wall_s": 94.14548420906067,
+ "peak_rss_mb": 240.515625,
+ "platform": "win32",
+ "npz_sha256": "a3469771e3d255958a2b9d0d102ffc2add5eb722a27163cc7bd8d65376650042",
+ "completed_utc": "2026-11-24T10:06:19Z"
+}

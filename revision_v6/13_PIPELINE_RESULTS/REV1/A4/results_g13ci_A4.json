@@ -1,0 +1,242 @@
+{
+ "t_analysis": [
+  11.0,
+  22.0,
+  33.0,
+  44.0,
+  55.0,
+  66.0,
+  77.0,
+  88.0,
+  99.0,
+  110.0,
+  121.0,
+  132.0,
+  143.0,
+  154.0,
+  165.0,
+  176.0,
+  187.0,
+  198.0,
+  209.0,
+  220.0,
+  231.0,
+  242.0,
+  253.0,
+  264.0,
+  275.0,
+  286.0,
+  297.0,
+  308.0,
+  319.0,
+  330.0,
+  440.0,
+  550.0,
+  660.0,
+  770.0,
+  880.0,
+  990.0,
+  1100.0
+ ],
+ "t_c": 121.0,
+ "t_c_as_registered": true,
+ "counts": {
+  "PBME": {
+   "vs_QM": {
+    "A": 43,
+    "B": 96,
+    "U": 9,
+    "X": 0
+   },
+   "vs_QCLE": {
+    "A": 35,
+    "B": 7,
+    "U": 2,
+    "X": 0
+   }
+  },
+  "PF-PBME": {
+   "vs_QM": {
+    "A": 70,
+    "B": 72,
+    "U": 6,
+    "X": 0
+   },
+   "vs_QCLE": {
+    "A": 38,
+    "B": 4,
+    "U": 2,
+    "X": 0
+   }
+  },
+  "PF-CCT": {
+   "vs_QM": {
+    "A": 55,
+    "B": 9,
+    "U": 26,
+    "X": 21
+   },
+   "vs_QCLE": {
+    "A": 33,
+    "B": 0,
+    "U": 0,
+    "X": 0
+   }
+  },
+  "PF-CCT[orbit-only, corrected grouping]": {
+   "vs_QM": {
+    "A": 11,
+    "B": 4,
+    "U": 75,
+    "X": 21
+   },
+   "vs_QCLE": {
+    "A": 11,
+    "B": 0,
+    "U": 22,
+    "X": 0
+   }
+  },
+  "PF-CCT[as run]": {
+   "vs_QM": {
+    "A": 3,
+    "B": 12,
+    "U": 75,
+    "X": 21
+   },
+   "vs_QCLE": {
+    "A": 3,
+    "B": 0,
+    "U": 30,
+    "X": 0
+   }
+  }
+ },
+ "comparisons_certified": {
+  "amended_A1": {
+   "vs_PBME": {
+    "vs_QM": {
+     "better": 62,
+     "worse": 0,
+     "unresolved": 6,
+     "not_assessable": 22
+    },
+    "vs_QCLE": {
+     "better": 11,
+     "worse": 0,
+     "unresolved": 4,
+     "not_assessable": 18
+    }
+   },
+   "vs_PF-PBME": {
+    "vs_QM": {
+     "better": 48,
+     "worse": 5,
+     "unresolved": 20,
+     "not_assessable": 17
+    },
+    "vs_QCLE": {
+     "better": 17,
+     "worse": 0,
+     "unresolved": 0,
+     "not_assessable": 16
+    }
+   }
+  },
+  "original_1.7": {
+   "vs_PBME": {
+    "vs_QM": {
+     "better": 62,
+     "worse": 0,
+     "unresolved": 28,
+     "not_assessable": 0
+    },
+    "vs_QCLE": {
+     "better": 11,
+     "worse": 0,
+     "unresolved": 22,
+     "not_assessable": 0
+    }
+   },
+   "vs_PF-PBME": {
+    "vs_QM": {
+     "better": 57,
+     "worse": 13,
+     "unresolved": 20,
+     "not_assessable": 0
+    },
+    "vs_QCLE": {
+     "better": 26,
+     "worse": 7,
+     "unresolved": 0,
+     "not_assessable": 0
+    }
+   }
+  }
+ },
+ "named_cells": {
+  "B_vs_QM": [
+   "re t=264: +0.0086 +/- 0.0017",
+   "re t=275: +0.0092 +/- 0.0020",
+   "re t=286: +0.0097 +/- 0.0024",
+   "im t=187: +0.0079 +/- 0.0008",
+   "im t=198: +0.0097 +/- 0.0009",
+   "im t=209: +0.0108 +/- 0.0009",
+   "im t=220: +0.0110 +/- 0.0010",
+   "im t=231: +0.0101 +/- 0.0011",
+   "im t=242: +0.0083 +/- 0.0012"
+  ],
+  "B_vs_QCLE": [],
+  "worse_than_PBME": [],
+  "worse_than_PF-PBME": [
+   "re t=242 (QM): CCT +0.00576, PF-PBME -0.00091",
+   "re t=253 (QM): CCT +0.00745, PF-PBME -0.00077",
+   "re t=264 (QM): CCT +0.00858, PF-PBME -0.00140",
+   "re t=275 (QM): CCT +0.00924, PF-PBME -0.00256",
+   "re t=286 (QM): CCT +0.00968, PF-PBME -0.00406"
+  ],
+  "worse_than_PF-PBME_original_rule": [
+   "p2 t=11 (QM): CCT -0.00002, PF-PBME -0.00001",
+   "p2 t=11 (QCLE): CCT -0.00002, PF-PBME -0.00001",
+   "p2 t=22 (QM): CCT -0.00003, PF-PBME -0.00001",
+   "p2 t=22 (QCLE): CCT -0.00003, PF-PBME -0.00001",
+   "p2 t=33 (QM): CCT -0.00005, PF-PBME +0.00003",
+   "p2 t=33 (QCLE): CCT -0.00005, PF-PBME +0.00003",
+   "re t=242 (QM): CCT +0.00576, PF-PBME -0.00091",
+   "re t=253 (QM): CCT +0.00745, PF-PBME -0.00077",
+   "re t=264 (QM): CCT +0.00858, PF-PBME -0.00140",
+   "re t=275 (QM): CCT +0.00924, PF-PBME -0.00256",
+   "re t=286 (QM): CCT +0.00968, PF-PBME -0.00406",
+   "im t=11 (QM): CCT +0.00003, PF-PBME +0.00003",
+   "im t=11 (QCLE): CCT +0.00003, PF-PBME +0.00003",
+   "im t=22 (QM): CCT +0.00004, PF-PBME +0.00003",
+   "im t=22 (QCLE): CCT +0.00004, PF-PBME +0.00003",
+   "im t=33 (QM): CCT +0.00005, PF-PBME +0.00002",
+   "im t=33 (QCLE): CCT +0.00005, PF-PBME +0.00002",
+   "im t=44 (QM): CCT +0.00007, PF-PBME -0.00005",
+   "im t=44 (QCLE): CCT +0.00007, PF-PBME -0.00004",
+   "im t=143 (QM): CCT +0.00074, PF-PBME +0.00006"
+  ]
+ },
+ "first_uncertified_t": {
+  "p2": 440.0,
+  "re": 440.0,
+  "im": 440.0
+ },
+ "n_pf": 1000000,
+ "n_orbits": 1000,
+ "consistency_z_max": {
+  "p2": 2.5304166123681413,
+  "re": 2.1497556494133687,
+  "im": 2.2058493844964264
+ },
+ "consistency_flag": false,
+ "h_refine": {
+  "max_certified": 2.0766530536842076e-08,
+  "max_all": 68.52901293337345
+ },
+ "as_run_reproduces_frozen": {
+  "QM": true,
+  "QCLE": true
+ }
+}

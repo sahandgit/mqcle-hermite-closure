@@ -1,0 +1,22 @@
+{
+ "seed": 437088282,
+ "batch": 6,
+ "N": 100000,
+ "max_abs_diff_obs_37": 0.0,
+ "max_abs_diff_mean_37": 0.0,
+ "accept_le_1e-12": true,
+ "pf_unit_npz_sha256": "f445f8324dd3b2b6a868810c6a0957e9d05a48adbca5622986f7ecae938c0987",
+ "uid": "PFD_b06",
+ "unit": {
+  "uid": "PFD_b06",
+  "kind": "PFD",
+  "batch": 6
+ },
+ "code_key": "b2b38c9d10f09b02",
+ "wall_s": 109.29810857772827,
+ "peak_rss_mb": 975.6640625,
+ "platform": "win32",
+ "platform_long": "Windows-11-10.0.26200-SP0",
+ "npz_sha256": "e30045bf2eda74af6ba1fb1f29e6f3fea20f0a9afdcc86b77795ee55d307fc40",
+ "completed_utc": "2026-11-24T21:57:43Z"
+}

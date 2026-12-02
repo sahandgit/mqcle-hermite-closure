@@ -1,0 +1,43 @@
+{
+ "uid": "S2_P10_pf_b1",
+ "kind": "S2pf",
+ "P0": 10,
+ "times": [
+  6000.0,
+  12000.0
+ ],
+ "h": 1.0,
+ "B": 60,
+ "batch": 1,
+ "master_seed": 20261116,
+ "spawn_key": [
+  1,
+  0,
+  4,
+  1,
+  0
+ ],
+ "finite": true,
+ "code_fingerprint": "c7b928095bcc8021",
+ "rng": {
+  "master_seed": 20261116,
+  "spawn_key": [
+   1,
+   0,
+   4,
+   1,
+   0
+  ],
+  "bit_generator": "PCG64DXSM",
+  "construction": "np.random.Generator(np.random.PCG64DXSM(np.random.SeedSequence(master_seed, spawn_key=spawn_key)))"
+ },
+ "platform": "win32",
+ "python": "3.13.14",
+ "numpy": "2.4.0",
+ "seconds": 1920.36,
+ "peak_rss_mb": 432.9296875,
+ "representation": "PF rings n1* in (1.25, 2.0), n2 = 1/4, projected observables",
+ "integrator": "RK4 (two half steps per interval) + adjoint RK4; composite Simpson",
+ "npz_sha256": "a4f9a4c89f1787b5b26812d003755929caab552d34576ea81d9c83e4dc512a91",
+ "completed_utc": "2026-11-19T22:00:58Z"
+}

@@ -1,0 +1,29 @@
+{
+ "case": "DW_PBME",
+ "N": 100000,
+ "xs": 0.0,
+ "kind": "DW",
+ "kappa": 0.015811388300841896,
+ "lam": 0.016438440307199625,
+ "x0": -0.6513634131645627,
+ "Px0": 19.959860509097386,
+ "Vb": 0.04,
+ "lambda_b": 0.01414213562373095,
+ "E_over_Vb": 2.5,
+ "uid": "SENS_B_DW_PBME",
+ "unit": {
+  "uid": "SENS_B_DW_PBME",
+  "kind": "SENSB",
+  "case": "DW_PBME",
+  "N": 100000
+ },
+ "code_key": "db587e02e6e60c06",
+ "wall_s": 1664.4999830722809,
+ "peak_rss_mb": 622.9765625,
+ "platform": "win32",
+ "platform_long": "Windows-11-10.0.26200-SP0",
+ "numpy": "2.4.0",
+ "nonfinite_arrays": [],
+ "npz_sha256": "9d354a2d81cd9a31918bb0a797c0e2139e9b4bb2a5aaa22d909cdc5b8853d37e",
+ "completed_utc": "2026-12-01T18:52:20Z"
+}

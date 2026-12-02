@@ -1,0 +1,26 @@
+{
+ "slice": 1,
+ "n_slices": 4,
+ "blocks": 5,
+ "block_size": 10000,
+ "nf": 200000,
+ "dt": 0.5,
+ "T": 6000.0,
+ "n_steps": 12000,
+ "uid": "FO10_d050_s1",
+ "unit": {
+  "uid": "FO10_d050_s1",
+  "kind": "FO10",
+  "dt": 0.5,
+  "s": 1
+ },
+ "code_key": "db587e02e6e60c06",
+ "wall_s": 992.6174793243408,
+ "peak_rss_mb": 633.2265625,
+ "platform": "win32",
+ "platform_long": "Windows-11-10.0.26200-SP0",
+ "numpy": "2.4.0",
+ "nonfinite_arrays": [],
+ "npz_sha256": "909be708cdce5c0b6b776ad1715a5d379c9c4a9c04022755a45c595fa024741b",
+ "completed_utc": "2026-12-01T18:24:26Z"
+}

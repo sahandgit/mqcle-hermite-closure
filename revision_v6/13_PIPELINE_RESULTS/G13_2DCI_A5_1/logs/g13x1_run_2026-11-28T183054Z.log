@@ -1,0 +1,9 @@
+[13:30:54] G13-2D-CI A5.1: config configs/g13x1_v1.yaml, output 13_PIPELINE_RESULTS/G13_2DCI_A5_1
+[13:30:56] stage 0 PASS: Windows-11-10.0.26200-SP0, RAM available 4.41 GB (psutil), disk free 336 GB, code key 1fbb913509c49c45
+[13:30:56] stage 1 cached PASS
+[13:30:56]   QX_y24   grid 96x24x64x24 dt 1: est   0.8 h, peak 0.81 GB
+[13:30:56]   QX_448   grid 448x24x336x24 dt 1: est  18.5 h, peak 5.77 GB
+[13:30:56]   total estimate 19.3 h (sequential); gate Y between QX_y24 and QX_448 (limit 0.001)
+[13:30:56]   QX_y24: already complete (not repeated)
+[13:30:56] gate Y: max |S_y24 - S_y32| = 1.551e-04 (limit 0.001) -> PASS; per observable p2 4.2e-05, re 1.8e-05, im 2.9e-05, up 1.6e-04, right 2.0e-06
+[13:40:56] STOP before QX_448: available 4.65 GB < estimated peak 5.77 + headroom 2.0 GB (psutil); close other programs and rerun: finished units are kept and checkpoints resume

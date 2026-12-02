@@ -1,0 +1,30 @@
+{
+ "note": "G12-E code manifest (stage 0 verifies every entry; regenerate only with a registered change)",
+ "utc": "2026-11-19T20:31:33Z",
+ "files": {
+  "08_CODE/reviewer_pipeline/pf.py": "06c00f227295aa8258a364583e21696c9f6449afb6fb2676826ec75b4d2957e1",
+  "08_CODE/reviewer_pipeline/g12e.py": "cf80c45c79f016ecbf7c8cc96738c835afbb83f4f877c38997f86ae0b473aeff",
+  "08_CODE/reviewer_pipeline/g12e_report.py": "86701b0d311de9657d0ec69b781fe6d0fd61ab614925e74a6ac164be3747d89c",
+  "08_CODE/reviewer_pipeline/g12e_cli.py": "e19febccafba510b4caa739174203e1cd9153b51ca23e56508bbbdee180bd4e1",
+  "08_CODE/reviewer_pipeline/tests/test_g12e.py": "ec217e9c677838fae0de98cbdc3dff97054aa4c4f0a90206a86118a6232d27ef",
+  "08_CODE/reviewer_pipeline/tests/test_g12e_symbolic.py": "47e760cdd3da176112c0517f7c2aa0ea29e0820bb51bf249bfacddb10d1fc000",
+  "08_CODE/reviewer_pipeline/cct.py": "7de8033dceb39daef14a570c4be355fbe7a5c07424456dfaadb37ccc906ad65f",
+  "08_CODE/reviewer_pipeline/trajectories.py": "773dea86d79d630c5c47843b8f8cd3ecd6529c3f9f0faa68227efd9e70f773ae",
+  "08_CODE/reviewer_pipeline/sensitivities.py": "bb47f761f572c3280784d793e80c2e356dc6d3ab4f1c52df04250f866897c77d",
+  "08_CODE/reviewer_pipeline/mapping.py": "72050a8261992db26db6dbbbd41b60006ddc11c86c7bf86804b98a8e25a62590",
+  "08_CODE/reviewer_pipeline/models.py": "0b14f12550d68875cc88c8c7cc7e70c490c0704061be3c17c8d2d918aef571eb",
+  "08_CODE/reviewer_pipeline/seeds.py": "a8b57171879f00faf0bb7cb81e3b233138c6b75f08d121c9fb392a1fac8d5298",
+  "08_CODE/reviewer_pipeline/tully.py": "635ef87289f01438a55c10b3e4dfea6b22f99abf8248b3b4caa612f72639ef90",
+  "08_CODE/reviewer_pipeline/g12a.py": "13940cb98ace350f151306605d5dd5bac444ae7052072ff8732ac11e868fdecb",
+  "08_CODE/reviewer_pipeline/util.py": "067b986442f69c8ae82246e2ec296fb866bc1e88b660240fc0dd94fda874342f",
+  "08_CODE/reviewer_pipeline/runner.py": "61ab82614eaa2c9ac456a3da62089bdd3c8ed67055908390e56cfe03ef3f54c7",
+  "08_CODE/reviewer_pipeline/resources.py": "ab201898b323e92c96c40aba49a07c4b4c87f2be4fbb05dacea0e40962855e10",
+  "08_CODE/reviewer_pipeline/production.py": "59df2c0d9b0cd44416f13a90a23be1ddb395eb659df4936585a33901e3c7e08c",
+  "08_CODE/reviewer_pipeline/cli.py": "e7c272d23ad3d8e806d7a1c7d7b53aa5a9c0bdcf2efacaff0b84968b69885170",
+  "configs/g12e.yaml": "cb89ca5d4f80f9fb9d12633f852555b3e187406043c2d0607743d5a972ea387f",
+  "configs/g12e_smoke.yaml": "42f3c63693bbda196dcc46bfa1e3b392abf14b38d53dd2b9678b7b4c7b14d0a4",
+  "run_g12e.cmd": "ba9d0ff934a91e56907e28395f4cae427e2b2c2febda76a6c6d23b86c0c76092",
+  "package_g12e.cmd": "1e0834aad9380741c959c1367d04109be3bf15ece364d8ea26c87f78496620ca",
+  "02_ALGORITHMS/G12E_PF_DERIVATION.md": "7f54e43ef03ee41c0c5eb9ef6d00f35db255d6e54157f98f4a96d6c6052b139e"
+ }
+}

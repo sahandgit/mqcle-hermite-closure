@@ -1,0 +1,27 @@
+{
+ "dt": 0.2037037037037037,
+ "n_steps": 1620,
+ "rho_bar_runtime": 11.003245003686507,
+ "rho_bar_registered": 11.0033,
+ "resumed_from_save": 0,
+ "uid": "GH_base",
+ "unit": {
+  "uid": "GH_base",
+  "kind": "GH",
+  "grid": [
+   96,
+   40,
+   64,
+   40
+  ],
+  "rho_bar": 11.0033,
+  "T": 330.0,
+  "n_out": 30
+ },
+ "code_key": "1de1a6c6ffa90d78",
+ "wall_s": 65170.38366436958,
+ "peak_rss_mb": 5160.16015625,
+ "platform": "win32",
+ "npz_sha256": "209b037906770f9ff35e359948c9d70597c38df9a84f91c56b17d5f46e8b5143",
+ "completed_utc": "2026-11-23T23:22:07Z"
+}

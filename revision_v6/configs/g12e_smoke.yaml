@@ -1,0 +1,32 @@
+# G12-E smoke test (non-inferential): every code path at tiny size, real gate times, separate output directory.
+mode: smoke
+registration: 02_ALGORITHMS/G12E_REGISTRATION.md
+registration_sha256: 4fd3e8939c9bfc8af3cfb489becce42eb0e044e02baa2c124ed523cf2d4822ca
+master_seed: 20261116
+time_scale: 1.0
+out_dir: 13_PIPELINE_RESULTS_G12E_SMOKE
+paths:
+  raw_references: ../results/raw
+  g12d_config: configs/reviewer_suite.yaml
+  g12d_units: 13_PIPELINE_RESULTS/g12d_production/units
+  g12d_results: 13_PIPELINE_RESULTS/g12d_production/results.json
+  code_manifest: configs/g12e_code_manifest.json
+E:
+  P0: [100]
+  batch: 6
+  batches: {100: 2}
+  n_ref: 3
+S1:
+  P0: [30]
+  N: 40
+  h: [1.0, 0.5, 0.25]
+  checkpoints: [0.5, 1.0, 2.0]
+S2:
+  P0: [100]
+  pf_batches: 1
+  pf_batch: 4
+  ex_P0: [100]
+  ex_batches: 1
+  ex_batch: 6
+analysis: {g12d_reanalysis: true, references: true}
+resources: {workers: auto, reserve_ram_gb: 0.5, low_priority: true}

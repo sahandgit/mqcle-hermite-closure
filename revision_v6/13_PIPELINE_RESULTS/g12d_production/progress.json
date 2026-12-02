@@ -1,0 +1,48 @@
+{
+ "note": "descriptive interim progress only; no classes (registration D)",
+ "utc": "2026-11-17T23:15:54Z",
+ "per_P0": {
+  "10": {
+   "units_done": 101,
+   "units_total": 101,
+   "trajectories": 12000,
+   "running_dO_p2_final": -1.2676006095642048e+16,
+   "running_se": 1.2122987819437478e+16
+  },
+  "20": {
+   "units_done": 101,
+   "units_total": 101,
+   "trajectories": 12000,
+   "running_dO_p2_final": -3.160529575306208,
+   "running_se": 13.928762753068964
+  },
+  "30": {
+   "units_done": 101,
+   "units_total": 101,
+   "trajectories": 12000,
+   "running_dO_p2_final": 0.031960820779771186,
+   "running_se": 0.0008689136856014113
+  },
+  "40": {
+   "units_done": 101,
+   "units_total": 101,
+   "trajectories": 12000,
+   "running_dO_p2_final": -0.03051834145736169,
+   "running_se": 0.0003472444301947677
+  },
+  "70": {
+   "units_done": 101,
+   "units_total": 101,
+   "trajectories": 12000,
+   "running_dO_p2_final": 0.009226172865155192,
+   "running_se": 8.413911457425375e-05
+  },
+  "100": {
+   "units_done": 101,
+   "units_total": 101,
+   "trajectories": 12000,
+   "running_dO_p2_final": 0.0014164682547014623,
+   "running_se": 1.425146115483825e-05
+  }
+ }
+}

@@ -1,0 +1,60 @@
+# Reviewer pipeline configuration.  Version 2 (G12-D, S20261116-05): blocks tully_production_g12d, c6_diagnostic and
+# anharmonic_ci are registered in 02_ALGORITHMS/G12D_PRODUCTION_REGISTRATION.md; in mode "production" stage 0 rejects any
+# value that differs from the registration.  Earlier blocks are kept unchanged for provenance.
+version: 2
+paths:
+  results: 13_PIPELINE_RESULTS            # relative to revision_v6
+  raw_references: ../results/raw          # submitted QCLE / PBME / quantum raw data (read-only)
+  reference_manifest: configs/reference_manifest.json
+  reference_manifest_g12d: configs/reference_manifest_g12d.json
+  code_manifest: configs/code_manifest.json
+resources:                                # native Windows production: NO total runtime limit
+  workers: auto                           # auto = usable physical cores, capped by the RAM budget; e.g. 3 keeps the PC responsive
+  max_ram_gb: auto                        # auto = min(50 % of physical RAM, available RAM - reserve_ram_gb)
+  reserve_ram_gb: 1.0                     # free physical RAM always left untouched (live check before every unit)
+  low_priority: true                      # workers run at below-normal priority, 1 numerical thread each
+  # S20261116-02 keys, kept for provenance (not used by stages 3/3c):
+  max_workers: 1
+  max_threads: 2
+  max_ram_gb_legacy: 1.5
+  trajectory_batch_size: 120
+  checkpoint_every_batches: 1
+  resume: true
+stages:
+  tully_pilot:        # G12 pilot (registered S20261116-02); retained gate FAIL
+    P0: [30, 40]
+    n_batches: 5
+    batch: 120
+    n_refine: 40
+    hmax: 1.0
+    sampler: signopt
+  tully_production:   # SUPERSEDED by tully_production_g12d (never run; colliding seed rule; P70 times absent from the references)
+    P0: [10, 30, 40, 70, 100]
+    n_batches: 25
+    batch: 120
+    n_refine: 40
+    hmax: 1.0
+    sampler: signopt
+  g12a_diagnostic:    # G12-A (S20261116-03): post-registered diagnosis of the G12 pilot FAIL; stage 2a
+    authorized: true
+    runbook: 06_LOCAL_EXECUTION/session_records/S20261116-03_RUNBOOK.md
+  tully_production_g12d:    # stage 3 (registration sections A-I)
+    mode: production
+    authorized: true
+    authorization: "G12-D researcher decision 2026-11-16; 02_ALGORITHMS/G12D_PRODUCTION_REGISTRATION.md"
+    override_pilot_gate: true             # runs despite the retained G12 pilot FAIL, which is NOT relabelled
+    P0: [10, 20, 30, 40, 70, 100]
+    n_batches: 100                        # N = 12,000 trajectories per P0
+    batch: 120
+    n_ref: 40
+    nboot: 200000
+    master_seed: 20261116
+    hmax: 1.0
+  c6_diagnostic:            # stage 3c (registration section J), optional
+    authorized: true
+    n_batches: 40                         # N = 4,800
+    batch: 120
+    n_ref: 40
+    master_seed: 20261116
+  anharmonic_ci:            # stages 4-5: G12-D section 8 - interfaces only; NOT to be run before the Tully production is reviewed
+    authorized: false

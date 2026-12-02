@@ -1,0 +1,22 @@
+{
+ "resumed_from_save": 0,
+ "uid": "QS_ry",
+ "unit": {
+  "uid": "QS_ry",
+  "kind": "QS",
+  "grid": [
+   96,
+   48,
+   64,
+   48
+  ],
+  "dt": 1.0,
+  "stage": 2
+ },
+ "code_key": "1de1a6c6ffa90d78",
+ "wall_s": 8591.368166923523,
+ "peak_rss_mb": 5458.109375,
+ "platform": "win32",
+ "npz_sha256": "2c6902acf98012fd973d845f9160aaa314b8c18776f6d4123a809ba37b82437a",
+ "completed_utc": "2026-11-24T08:34:35Z"
+}

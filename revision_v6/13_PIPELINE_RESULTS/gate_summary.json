@@ -1,0 +1,6 @@
+{
+ "0 environment/provenance/validation": "PASS",
+ "1 self-tests": "PASS",
+ "3 Tully production (G12-D)": "FAIL",
+ "3c C6 mechanism diagnostic (G12-D)": "DIAGNOSTIC: p2 UNDETERMINED (total change not resolved); rho12 UNDETERMINED (total change not resolved)"
+}

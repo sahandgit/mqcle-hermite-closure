@@ -1,0 +1,43 @@
+{
+ "uid": "DB_P10_b038",
+ "kind": "D",
+ "group": "B",
+ "P0": 10,
+ "times": [
+  2400.0
+ ],
+ "h": 1.0,
+ "B": 120,
+ "batch": 38,
+ "master_seed": 20261116,
+ "spawn_key": [
+  1,
+  0,
+  6,
+  38,
+  1
+ ],
+ "finite": true,
+ "code_fingerprint": "061323358481187a",
+ "rng": {
+  "master_seed": 20261116,
+  "spawn_key": [
+   1,
+   0,
+   6,
+   38,
+   1
+  ],
+  "bit_generator": "PCG64DXSM",
+  "construction": "np.random.Generator(np.random.PCG64DXSM(np.random.SeedSequence(master_seed, spawn_key=spawn_key)))"
+ },
+ "platform": "win32",
+ "python": "3.13.14",
+ "numpy": "2.4.0",
+ "seconds": 145.73,
+ "peak_rss_mb": 97.87109375,
+ "representation": "PF ring n1* = 3/2, n2 = 1/4, projected observables",
+ "integrator": "RK4 (two half steps per interval) + adjoint RK4; composite Simpson",
+ "npz_sha256": "a3ad7490b5775976f33768a505119e5a45f3f3ad6f073acfab74799558de3bfd",
+ "completed_utc": "2026-11-21T14:32:32Z"
+}

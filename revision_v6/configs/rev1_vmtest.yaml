@@ -1,0 +1,30 @@
+# REV1 VM test configuration (02_ALGORITHMS/REV1_REGISTRATION.md): tiny trajectory counts, not evidence.
+registration: 02_ALGORITHMS/REV1_REGISTRATION.md
+registration_sha256: 981f1d403ed14e308e0db72998bb9cf8cc0164477fa96cad23e88d0ed5bd2475
+out_dir: 13_PIPELINE_RESULTS_REV1_VMTEST2
+g13:
+  results_dir: 13_PIPELINE_RESULTS/G13_2DCI_v1
+  config: configs/g13ci_v1.yaml
+  code_manifest: configs/g13ci_v1_code_manifest.json
+  code_manifest_sha256: a1c586e96d6a07e22e6c9d863305ed146d17a857b0a78c9c4957ba1b08722fbe
+  zip_sha256: null
+  results_json_sha256: 792d80a5adfd7cc5ae6457fe64688f86eea491169bfb381dceb65d32626ef3e0
+  t_c: 121.0
+tully:
+  dac_dir: 27_TULLY_DAC_ALL_METHODS
+  dac_manifest_sha256: a4215a94bd04e7f04e85d95c325d4bbbcef44e0e758e0a81c30bf35f38e89d01
+  g12g_results: 13_PIPELINE_RESULTS/g12g/results_g12g.json
+  g12g_results_sha256: ae925fc062087baa06d747f3701301a660a5df701825f8079475177cab06d42a
+  g12g_units: 13_PIPELINE_RESULTS/g12g/units
+  focused_n_samples: {10: 200000, 20: 200000, 30: 200000, 40: 200000, 70: 200000, 100: 200000}
+submitted:
+  src_hash: eac21733bcfc0c8f
+  script_11c_sha256: 8a779796f859a888883d2efa3263366b5720283ea5445197bcc0d7c409a27335
+  raw_dir: results/raw
+dt:
+  tully_n_samples: 200
+  tully_n_blocks: 4
+  ci_n: 400
+  ci_n_blocks: 4
+  ci_seed: 20261124
+  ratio_max: 0.1

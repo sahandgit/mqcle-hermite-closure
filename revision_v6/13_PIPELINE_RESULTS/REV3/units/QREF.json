@@ -1,0 +1,407 @@
+{
+ "rows": [
+  {
+   "P0": 10,
+   "strang_source": "07_coefficient_propagation_P10.json",
+   "strang_boundary_mass_R": 1.0920938854095625e-05,
+   "strang_boundary_mass_P": 1.571741787536653e-05,
+   "strang_checks_failed": [
+    "gateL.boundary_mass_P",
+    "gateL.boundary_mass_R"
+   ],
+   "gh_checks_failed": [],
+   "rk4_checks_failed": [
+    "qcle_grid.boundary_mass_P",
+    "qcle_grid.boundary_mass_R",
+    "qcle_grid.energy_conservation",
+    "qcle_grid.spatial_refinement"
+   ],
+   "qm_checks_failed": [],
+   "rk4_values": {
+    "qcle_grid.operator_rhs_identity": 1.0453589979417046e-15,
+    "qcle_grid.initial_normalisation": 2.220446049250313e-16,
+    "qcle_grid.trace_conservation": 6.661338147750939e-16,
+    "qcle_grid.energy_conservation": 0.0005768984899885459,
+    "qcle_grid.boundary_mass_R": 0.0005871619936203743,
+    "qcle_grid.boundary_mass_P": 0.0005193014710350731,
+    "qcle_grid.spatial_refinement": 0.0013499708039200753,
+    "qcle_grid.rk4_measured_order": 0.046263197728766414,
+    "qcle_grid.cross_code_population_agreement": 4.412190809199856e-05,
+    "qcle_grid.cross_code_difference_is_discretisation": 0.0
+   },
+   "gh_values": {
+    "physical_frame_residual_max": 7.788948620838764e-12,
+    "parity_leakage_max": 0.0,
+    "trace_drift": 2.924707365181689e-09,
+    "hermiticity_max": 0.0,
+    "initial_state_imaginary_part": 0.0
+   },
+   "n_common_strang_gh": 41,
+   "max_abs_strang_minus_gh": {
+    "rho22": 1.0521251736506088e-07,
+    "adiab_upper": 3.8335128445948774e-07,
+    "re_rho12": 4.234566116090299e-07,
+    "im_rho12": 9.8738142724486e-07
+   },
+   "descriptive_cubic_strang_at_gh_times": {
+    "rho22": 1.0521251736506088e-07,
+    "adiab_upper": 3.8335128445948774e-07,
+    "re_rho12": 4.234566116090299e-07,
+    "im_rho12": 9.8738142724486e-07
+   },
+   "max_abs_rk4_minus_strang": {
+    "rho22": 4.412190746501399e-05,
+    "adiab_upper": 7.680702844226756e-06,
+    "re_rho12": 1.562707555018833e-05,
+    "im_rho12": 8.34835721768277e-06
+   },
+   "n_common_quantum": 41,
+   "max_abs_quantum_strang_grid_minus_finest": {
+    "rho22": 7.148503344822643e-09,
+    "adiab_upper": 2.2555233025051136e-08
+   },
+   "u_ref": 2.7021708013921645e-05,
+   "p10_07c": {
+    "p10_refinement.exact_grids": {
+     "passed": true,
+     "value": 0.0
+    },
+    "p10_refinement.same_physical_configuration": {
+     "passed": true,
+     "value": 0.0
+    },
+    "p10_refinement.only_boundary_sentinels_fail": {
+     "passed": true,
+     "value": 0.0
+    },
+    "p10_refinement.complete_matching_histories": {
+     "passed": true,
+     "value": 0.0
+    },
+    "p10_refinement.finite_inputs": {
+     "passed": true,
+     "value": 0.0
+    },
+    "p10_refinement.population_history_change": {
+     "passed": true,
+     "value": 1.4400365585087727e-05
+    },
+    "p10_refinement.boundary_R_reduction": {
+     "passed": true,
+     "value": 0.0
+    },
+    "p10_refinement.boundary_P_reduction": {
+     "passed": true,
+     "value": 0.0
+    },
+    "p10_refinement.fine_boundary_R_below_observable_budget": {
+     "passed": true,
+     "value": 1.0920938854095625e-05
+    },
+    "p10_refinement.fine_boundary_P_below_observable_budget": {
+     "passed": true,
+     "value": 1.571741787536653e-05
+    },
+    "p10_refinement.opposite_R_edges_symmetric": {
+     "passed": true,
+     "value": 1.9620235593629964e-06
+    },
+    "p10_refinement.opposite_P_edges_symmetric": {
+     "passed": true,
+     "value": 0.010444861173947818
+    }
+   }
+  },
+  {
+   "P0": 20,
+   "strang_source": "13_P20_wide_momentum_box.json",
+   "strang_boundary_mass_R": 5.827321851394848e-10,
+   "strang_boundary_mass_P": 3.245109833979196e-11,
+   "strang_checks_failed": [],
+   "gh_checks_failed": [],
+   "rk4_checks_failed": [],
+   "qm_checks_failed": [],
+   "rk4_values": {
+    "qcle_grid.operator_rhs_identity": 1.0453589979417046e-15,
+    "qcle_grid.initial_normalisation": 2.220446049250313e-16,
+    "qcle_grid.trace_conservation": 6.661338147750939e-16,
+    "qcle_grid.energy_conservation": 3.296919401381253e-11,
+    "qcle_grid.boundary_mass_R": 5.806734823237737e-10,
+    "qcle_grid.boundary_mass_P": 3.948647466650971e-11,
+    "qcle_grid.temporal_refinement": 1.1201428673501823e-11,
+    "qcle_grid.spatial_refinement": 1.913635777617273e-10,
+    "qcle_grid.rk4_measured_order": 0.046336593571908224,
+    "qcle_grid.cross_code_population_agreement": 9.581882196574298e-07,
+    "qcle_grid.cross_code_difference_is_discretisation": 9.874143312549322e-06
+   },
+   "gh_values": {
+    "physical_frame_residual_max": 1.5660154974388822e-10,
+    "parity_leakage_max": 0.0,
+    "trace_drift": 4.953405463581362e-10,
+    "hermiticity_max": 0.0,
+    "initial_state_imaginary_part": 0.0
+   },
+   "n_common_strang_gh": 21,
+   "max_abs_strang_minus_gh": {
+    "rho22": 9.581438404626663e-07,
+    "adiab_upper": 1.3163524014841999e-06,
+    "re_rho12": 1.4687152135040016e-06,
+    "im_rho12": 2.3001530281008264e-06
+   },
+   "descriptive_cubic_strang_at_gh_times": {
+    "rho22": 9.58157171299101e-07,
+    "adiab_upper": 1.3163524014841999e-06,
+    "re_rho12": 1.4687152135040016e-06,
+    "im_rho12": 2.3001530281008264e-06
+   },
+   "max_abs_rk4_minus_strang": {
+    "rho22": 9.581873998132373e-07,
+    "adiab_upper": 1.3163659435266872e-06,
+    "re_rho12": 1.4686660173013344e-06,
+    "im_rho12": 2.3041455219363627e-06
+   },
+   "n_common_quantum": 21,
+   "max_abs_quantum_strang_grid_minus_finest": {
+    "rho22": 5.14373905829979e-08,
+    "adiab_upper": 7.713000599318676e-08
+   },
+   "u_ref": 1.316967584767679e-06
+  },
+  {
+   "P0": 30,
+   "strang_source": "07_coefficient_propagation_P30.json",
+   "strang_boundary_mass_R": 1.9317406547243338e-11,
+   "strang_boundary_mass_P": 4.693121539827223e-12,
+   "strang_checks_failed": [],
+   "gh_checks_failed": [],
+   "rk4_checks_failed": [],
+   "qm_checks_failed": [],
+   "rk4_values": {
+    "qcle_grid.operator_rhs_identity": 1.0447472623135627e-15,
+    "qcle_grid.initial_normalisation": 2.220446049250313e-16,
+    "qcle_grid.trace_conservation": 6.661338147750939e-16,
+    "qcle_grid.energy_conservation": 1.8160652317578606e-11,
+    "qcle_grid.boundary_mass_R": 1.9302706232645916e-11,
+    "qcle_grid.boundary_mass_P": 5.057251221896626e-12,
+    "qcle_grid.temporal_refinement": 1.8879394714232944e-09,
+    "qcle_grid.spatial_refinement": 1.5650380991161228e-10,
+    "qcle_grid.rk4_measured_order": 0.046264828557567306,
+    "qcle_grid.cross_code_population_agreement": 9.601620182819737e-07,
+    "qcle_grid.cross_code_difference_is_discretisation": 0.00830465375575784
+   },
+   "gh_values": {
+    "physical_frame_residual_max": 3.205885493809174e-10,
+    "parity_leakage_max": 0.0,
+    "trace_drift": 9.599518957514874e-10,
+    "hermiticity_max": 0.0,
+    "initial_state_imaginary_part": 0.0
+   },
+   "n_common_strang_gh": 41,
+   "max_abs_strang_minus_gh": {
+    "rho22": 9.575517866400318e-07,
+    "adiab_upper": 2.7909872119535883e-06,
+    "re_rho12": 3.7101506697324177e-06,
+    "im_rho12": 2.9788392157392707e-06
+   },
+   "descriptive_cubic_strang_at_gh_times": {
+    "rho22": 9.575517866400318e-07,
+    "adiab_upper": 2.7909872119535883e-06,
+    "re_rho12": 3.7101506697324177e-06,
+    "im_rho12": 2.9788392157392707e-06
+   },
+   "max_abs_rk4_minus_strang": {
+    "rho22": 9.601618651267074e-07,
+    "adiab_upper": 3.059776889635657e-06,
+    "re_rho12": 3.845939191109149e-06,
+    "im_rho12": 3.0910880685630637e-06
+   },
+   "n_common_quantum": 41,
+   "max_abs_quantum_strang_grid_minus_finest": {
+    "rho22": 5.669836777855153e-08,
+    "adiab_upper": 1.640092365251533e-07
+   },
+   "u_ref": 2.7910112224816753e-06
+  },
+  {
+   "P0": 40,
+   "strang_source": "07_coefficient_propagation_P40.json",
+   "strang_boundary_mass_R": 2.036229845674278e-11,
+   "strang_boundary_mass_P": 8.039471973920753e-14,
+   "strang_checks_failed": [],
+   "gh_checks_failed": [],
+   "rk4_checks_failed": [],
+   "qm_checks_failed": [],
+   "rk4_values": {
+    "qcle_grid.operator_rhs_identity": 1.0447472623135627e-15,
+    "qcle_grid.initial_normalisation": 0.0,
+    "qcle_grid.trace_conservation": 4.440892098500626e-16,
+    "qcle_grid.energy_conservation": 2.3644151197752706e-13,
+    "qcle_grid.boundary_mass_R": 2.034450755506398e-11,
+    "qcle_grid.boundary_mass_P": 8.698649201829173e-14,
+    "qcle_grid.temporal_refinement": 4.89634727207644e-09,
+    "qcle_grid.spatial_refinement": 4.36233271727815e-11,
+    "qcle_grid.rk4_measured_order": 0.046034712486792806,
+    "qcle_grid.cross_code_population_agreement": 6.2632756523406385e-06,
+    "qcle_grid.cross_code_difference_is_discretisation": 0.00041201461330531153
+   },
+   "gh_values": {
+    "physical_frame_residual_max": 9.465012269647816e-12,
+    "parity_leakage_max": 0.0,
+    "trace_drift": 6.082478964941629e-10,
+    "hermiticity_max": 0.0,
+    "initial_state_imaginary_part": 0.0
+   },
+   "n_common_strang_gh": 11,
+   "max_abs_strang_minus_gh": {
+    "rho22": 6.219310971444791e-06,
+    "adiab_upper": 6.285638833480878e-06,
+    "re_rho12": 4.374682954041975e-06,
+    "im_rho12": 2.439995993468169e-06
+   },
+   "descriptive_cubic_strang_at_gh_times": {
+    "rho22": 7.311364538187259e-06,
+    "adiab_upper": 6.375001975866823e-06,
+    "re_rho12": 9.430553918832185e-06,
+    "im_rho12": 8.888962560529845e-06
+   },
+   "max_abs_rk4_minus_strang": {
+    "rho22": 6.263275378892708e-06,
+    "adiab_upper": 6.3872059385405855e-06,
+    "re_rho12": 5.156353395902036e-06,
+    "im_rho12": 4.691300664008691e-06
+   },
+   "n_common_quantum": 11,
+   "max_abs_quantum_strang_grid_minus_finest": {
+    "rho22": 3.633891093590691e-07,
+    "adiab_upper": 3.672760194861624e-07
+   },
+   "u_ref": 6.285659276174054e-06
+  },
+  {
+   "P0": 70,
+   "strang_source": "07_coefficient_propagation_P70.json",
+   "strang_boundary_mass_R": 1.1724498793992585e-15,
+   "strang_boundary_mass_P": 9.154025148965598e-16,
+   "strang_checks_failed": [],
+   "gh_checks_failed": [],
+   "rk4_checks_failed": [],
+   "qm_checks_failed": [],
+   "rk4_values": {
+    "qcle_grid.operator_rhs_identity": 1.0453589979417046e-15,
+    "qcle_grid.initial_normalisation": 0.0,
+    "qcle_grid.trace_conservation": 4.440892098500626e-16,
+    "qcle_grid.energy_conservation": 5.424266393405009e-16,
+    "qcle_grid.boundary_mass_R": 1.7031112155036342e-16,
+    "qcle_grid.boundary_mass_P": 9.110225012724779e-17,
+    "qcle_grid.temporal_refinement": 8.099413362216978e-10,
+    "qcle_grid.spatial_refinement": 3.3306690738754696e-16,
+    "qcle_grid.rk4_measured_order": 0.003082378349045456,
+    "qcle_grid.cross_code_population_agreement": 1.2162429065376568e-05,
+    "qcle_grid.cross_code_difference_is_discretisation": 6.760109514614143e-06
+   },
+   "gh_values": {
+    "physical_frame_residual_max": 2.8849085754292894e-12,
+    "parity_leakage_max": 0.0,
+    "trace_drift": 8.676923624051369e-10,
+    "hermiticity_max": 0.0,
+    "initial_state_imaginary_part": 0.0
+   },
+   "n_common_strang_gh": 2,
+   "max_abs_strang_minus_gh": {
+    "rho22": 1.2137921921118178e-05,
+    "adiab_upper": 1.2137959885638594e-05,
+    "re_rho12": 5.763070346900823e-06,
+    "im_rho12": 2.4683188744878404e-06
+   },
+   "descriptive_cubic_strang_at_gh_times": {
+    "rho22": 2.226959375456472e-05,
+    "adiab_upper": 4.395637004882269e-05,
+    "re_rho12": 3.9209422108194e-05,
+    "im_rho12": 3.853631674502478e-05
+   },
+   "max_abs_rk4_minus_strang": {
+    "rho22": 1.2162429065376568e-05,
+    "adiab_upper": 1.299327868692357e-05,
+    "re_rho12": 9.502211362102941e-06,
+    "im_rho12": 7.497137888501371e-06
+   },
+   "n_common_quantum": 2,
+   "max_abs_quantum_strang_grid_minus_finest": {
+    "rho22": 7.110238392504797e-07,
+    "adiab_upper": 7.110259575560107e-07
+   },
+   "u_ref": 1.2137959887726445e-05
+  },
+  {
+   "P0": 100,
+   "strang_source": "07_coefficient_propagation_P100.json",
+   "strang_boundary_mass_R": 9.047059164120094e-16,
+   "strang_boundary_mass_P": 2.7354812724495407e-15,
+   "strang_checks_failed": [],
+   "gh_checks_failed": [],
+   "rk4_checks_failed": [
+    "qcle_grid.rk4_measured_order"
+   ],
+   "qm_checks_failed": [],
+   "rk4_values": {
+    "qcle_grid.operator_rhs_identity": 1.0447472623135627e-15,
+    "qcle_grid.initial_normalisation": 1.2212453270876722e-15,
+    "qcle_grid.trace_conservation": 1.2212453270876722e-15,
+    "qcle_grid.energy_conservation": 9.214020513597322e-15,
+    "qcle_grid.boundary_mass_R": 2.894144591207007e-16,
+    "qcle_grid.boundary_mass_P": 2.5587194693838314e-15,
+    "qcle_grid.temporal_refinement": 1.160364138108605e-09,
+    "qcle_grid.spatial_refinement": 3.3306690738754696e-16,
+    "qcle_grid.rk4_measured_order": 0.6397045707452151,
+    "qcle_grid.cross_code_population_agreement": 1.614178613984496e-05,
+    "qcle_grid.cross_code_difference_is_discretisation": 9.596055892435729e-05
+   },
+   "gh_values": {
+    "physical_frame_residual_max": 8.865039736472109e-11,
+    "parity_leakage_max": 0.0,
+    "trace_drift": 8.646671156853358e-10,
+    "hermiticity_max": 0.0,
+    "initial_state_imaginary_part": 0.0
+   },
+   "n_common_strang_gh": 21,
+   "max_abs_strang_minus_gh": {
+    "rho22": 1.6141815121439862e-05,
+    "adiab_upper": 1.530770667734771e-05,
+    "re_rho12": 1.0283845652398621e-05,
+    "im_rho12": 1.2175362335636875e-05
+   },
+   "descriptive_cubic_strang_at_gh_times": {
+    "rho22": 3.979641690238234e-05,
+    "adiab_upper": 0.0002613719769760936,
+    "re_rho12": 0.00011294975493733594,
+    "im_rho12": 9.522845486378828e-05
+   },
+   "max_abs_rk4_minus_strang": {
+    "rho22": 1.614178613984496e-05,
+    "adiab_upper": 1.5307515396467686e-05,
+    "re_rho12": 1.2076817114667349e-05,
+    "im_rho12": 1.261194885909811e-05
+   },
+   "n_common_quantum": 21,
+   "max_abs_quantum_strang_grid_minus_finest": {
+    "rho22": 9.457779768240471e-07,
+    "adiab_upper": 8.969013123305558e-07
+   },
+   "u_ref": 1.614181512508005e-05
+  }
+ ],
+ "uid": "QREF",
+ "unit": {
+  "uid": "QREF",
+  "kind": "QREF"
+ },
+ "code_key": "db587e02e6e60c06",
+ "wall_s": 0.5034520626068115,
+ "peak_rss_mb": 77.1171875,
+ "platform": "win32",
+ "platform_long": "Windows-11-10.0.26200-SP0",
+ "numpy": "2.4.0",
+ "nonfinite_arrays": [],
+ "npz_sha256": "f443ac0603acb12cf56a552022fa2e85de1ab750c541a7095202960c20302a18",
+ "completed_utc": "2026-12-01T19:01:21Z"
+}

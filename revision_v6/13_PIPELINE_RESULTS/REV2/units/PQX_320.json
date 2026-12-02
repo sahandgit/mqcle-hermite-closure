@@ -1,0 +1,46 @@
+{
+ "resumed_from_save": 0,
+ "n_points": 78643200,
+ "steps": 880,
+ "dt": 1.0,
+ "t_end": 880.0,
+ "saves": 80,
+ "chunk_bytes": 16777216,
+ "s_per_pt_step_this_process": 6.937210551582625e-07,
+ "diag_s": 917.1439213752747,
+ "reproduction_max_abs_diff": 0.0,
+ "reproduction_reference": "QX_320",
+ "uid": "PQX_320",
+ "unit": {
+  "uid": "PQX_320",
+  "kind": "PQX",
+  "grid": [
+   320,
+   32,
+   240,
+   32
+  ],
+  "dt": 1.0,
+  "t_end": 880.0,
+  "ref": "QX_320"
+ },
+ "code_key": "25cb61e6101d8e6b",
+ "wall_s": 49814.4019613266,
+ "peak_rss_mb": 5004.14453125,
+ "platform": "win32",
+ "platform_long": "Windows-11-10.0.26200-SP0",
+ "numpy": "2.4.0",
+ "nonfinite_arrays": [
+  "rmin2_4d",
+  "rmin2_xPx",
+  "rmin2_yPy",
+  "rmin2_xy",
+  "rmin2_PxPy",
+  "rmin2_x",
+  "rmin2_y",
+  "rmin2_Px",
+  "rmin2_Py"
+ ],
+ "npz_sha256": "27c1329a5e5fc795cf6c90a396fcbfa8ec8a8994f800388027c026c752db0e6a",
+ "completed_utc": "2026-12-01T00:25:44Z"
+}

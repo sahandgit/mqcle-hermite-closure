@@ -1,0 +1,17 @@
+{
+ "utc": "2026-11-30T02:07:09Z",
+ "note": "REV2 code manifest (S20261130-01)",
+ "files": {
+  "08_CODE/reviewer_pipeline/rev2.py": "9ca8b7c78bb8dcec9a052e4b230a39d8c2ab95d393e2b5d6fbe5127d09ce1088",
+  "08_CODE/reviewer_pipeline/rev2_lean.py": "eec3f6aaaebd4e2043d6c5a697b92280d35de4ab7ef14d0521b707f484ff26a1",
+  "08_CODE/reviewer_pipeline/rev2_pos.py": "2183e9d7d6f1649793616db1fb309adf04d1b2b65044906a2c0cb4a47f409ad3",
+  "08_CODE/reviewer_pipeline/rev2_cli.py": "f18ec623ed644f65f91b901038e66f64c5ecdf18cd44956eb43241df7f696266",
+  "08_CODE/reviewer_pipeline/tests/test_rev2.py": "201cc3486698e406a527bbb5f645f275abd0e07ab8d80c5dc5efaad352b53b19",
+  "08_CODE/reviewer_pipeline/tests/rev2_golden.json": "8032bd93fe1b69cd5dce5aa7c28b8e7e2012e7fd63d4e28f9214630a1977a731",
+  "configs/rev2.yaml": "0bdc87ebca2cf085db8968715b92020b8fc20791fa92b85cc1aa14502f33865c",
+  "configs/rev2_vmtest.yaml": "5ba73c6a929b8a63d9e7bd47fb7c84f89a12ada067264f953137d758e836e425",
+  "run_rev2.cmd": "282f19f21f180f08fec55f4f1356271c756fbd9d39566b4b8e70df8463065de2",
+  "package_rev2.cmd": "75c8d47bf423c2f74e0ca1d8a644ba0c05126d5f9df6b49ad20e5488c4361fb7",
+  "README_REV2_WINDOWS.md": "ca74c479625dcc519212d0a0c00610181e055aeb871b946f75a0abfbad9d5fc4"
+ }
+}

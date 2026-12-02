@@ -1,0 +1,39 @@
+# G13-2D-CI v1 PRODUCTION configuration (registration 02_ALGORITHMS/G13CI_REGISTRATION.md with Amendments A1-A3).  Output 13_PIPELINE_RESULTS/G13_2DCI_v1.
+benchmark: G13-2D-CI
+version: v1
+out_dir: 13_PIPELINE_RESULTS/G13_2DCI_v1
+master_seed: 20261122
+registration: 02_ALGORITHMS/G13CI_REGISTRATION.md
+registration_sha256: 6ccb09b630abe313181e80d0d3a5368b1191af6ab29653389747a96e9d9af602
+code_manifest: configs/g13ci_v1_code_manifest.json
+src_sha: eac21733bcfc0c8f
+model: {M: 2000.0, wx: 0.02, bw: 2.0, tau: 0.5, ry: 0.5, eps: 1.5, ny0: 2.0}
+T: 1100.0
+n_out: 100
+box: {x: 1.5874, y: 1.1068, Px: 43.844, Py: 22.136}
+qm:
+  box_x: 1.8974
+  box_y: 1.5811
+  variants:
+    base: {nx: 256, ny: 128, dt: 0.25}
+    grid2: {nx: 512, ny: 256, dt: 0.25}
+    dt2: {nx: 256, ny: 128, dt: 0.125}
+    box15: {nx: 384, ny: 192, dt: 0.25, box_x: 2.8461, box_y: 2.3717}
+qs:
+  variants:
+    base: {grid: [96, 40, 64, 40], dt: 1.0, stage: 1}
+    dt2: {grid: [96, 40, 64, 40], dt: 0.5, stage: 1}
+    gc: {grid: [64, 32, 48, 32], dt: 1.0, stage: 2}
+    rx: {grid: [112, 40, 80, 40], dt: 1.0, stage: 2}
+    ry: {grid: [96, 48, 64, 48], dt: 1.0, stage: 2}
+gh:
+  safety: 0.8
+  variants:
+    base: {grid: [96, 40, 64, 40], rho_bar: 11.0033, T: 330.0, n_out: 30}
+    gc: {grid: [64, 32, 48, 32], rho_bar: 8.0921, T: 330.0, n_out: 30}
+pb: {N: 200000, n_blocks: 4, batches: 6, dt: 0.5}
+pf: {N: 100000, batches: 10}
+pq: {B: 25, batches: 40, h: 1.0, refine: 20, window: [11.0, 30]}
+estimates: {qm_s_per_pt_step: 1.0e-7, qs_s_per_pt_step: 2.8e-7, qs_bytes_per_pt: 350, gh_s_per_pt_rhs: 7.0e-7, gh_bytes_per_pt: 420,
+            pb_s_per_traj_step: 1.1e-6, pf_s_per_traj_au: 1.0e-6, pq_s_per_traj_au: 3.0e-4, pq_gb_per_traj: 3.0e-4}
+resources: {max_ram_gb: 8.0, headroom_gb: 2.0, fft_workers: 2, checkpoint_minutes: 20, wait_s: 600, keep_checkpoints: false, speed_factor: 1.3}

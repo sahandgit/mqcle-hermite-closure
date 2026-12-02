@@ -1,0 +1,7 @@
+[11c] P0=40.0 dt=0.5: final [0.6654341048806842, 0.3337002596809714] +/- [0.007045575832447794, 0.007108902143656104]  E drift 7.80e-07  rev 3.99e-16  (114s)
+[11c] P0=40.0 dt=0.25: final [0.6654300168451337, 0.3337043477164946] +/- [0.007045585204122214, 0.00710892242621462]  E drift 1.95e-07  rev 6.22e-16  (209s)
+[11c] P0=40.0 0.5->0.25: |dpop| [4.08803555e-06 4.08803552e-06] (its own SEM [4.81788625e-08 4.81788626e-08]), L2 3.788e-06, 0.001 of the single-run SEM
+[11c] written to D:\Paper_SNN_MQCLE\revision_v6\13_PIPELINE_RESULTS\REV3\units\DTC_P40_11c.json;  checks all passed: True
+  PASS  pbme.integration_error_below_sampling_error    5.751e-04  (tol 1.0e+00)
+  PASS  pbme.reversibility                             6.222e-16  (tol 1.0e-10)
+  PASS  pbme.mapping_radius_drift                      7.816e-13  (tol 1.0e-08)

@@ -1,0 +1,433 @@
+[16:02:07] G12-E run: config configs/g12e.yaml, mode production, stages 0,1,S,E,A, output D:\Paper_SNN_MQCLE\revision_v6\13_PIPELINE_RESULTS\g12e
+[16:02:07] plan: 250 registered units, estimated 81.8 CPU-h (G12-D-calibrated), about 20.5 h on 4 workers; RAM budget 1.004 GB, reserve 1.0 GB
+[16:02:07]   E     P0=10   units  50   34.46 CPU-h
+[16:02:07]   Eref  P0=10   units   1    0.69 CPU-h
+[16:02:07]   E     P0=20   units  50   17.23 CPU-h
+[16:02:07]   Eref  P0=20   units   1    0.34 CPU-h
+[16:02:07]   E     P0=30   units  50   11.49 CPU-h
+[16:02:07]   Eref  P0=30   units   1    0.23 CPU-h
+[16:02:07]   E     P0=40   units  25    4.31 CPU-h
+[16:02:07]   Eref  P0=40   units   1    0.17 CPU-h
+[16:02:08]   E     P0=70   units  25    2.46 CPU-h
+[16:02:08]   Eref  P0=70   units   1    0.10 CPU-h
+[16:02:08]   E     P0=100  units  25    1.72 CPU-h
+[16:02:08]   Eref  P0=100  units   1    0.07 CPU-h
+[16:02:08]   S1    P0=10   units   1    0.36 CPU-h
+[16:02:08]   S1    P0=20   units   1    0.18 CPU-h
+[16:02:08]   S1    P0=30   units   1    0.12 CPU-h
+[16:02:08]   S2pf  P0=10   units   4    3.51 CPU-h
+[16:02:08]   S2pf  P0=20   units   4    1.75 CPU-h
+[16:02:08]   S2ex  P0=20   units   2    0.88 CPU-h
+[16:02:08]   S2pf  P0=30   units   4    1.17 CPU-h
+[16:02:08]   S2ex  P0=30   units   2    0.58 CPU-h
+[16:02:08]   note: memory budget 1.00 GB holds 1 of the largest units (model 1.07 GB) at once; units are admitted by estimated memory (refined from measured peaks), so the budget is never exceeded; free RAM or lower --reserve-ram-gb (now 1 GB) to allow more
+[16:02:08] stage 0 PASS (references 38, mismatch 0; code mismatch 0; config problems 0; missing deps 0)
+[16:02:08] stage 0 PASS (G12-D checks PASS; registration hash ok; G12-E code mismatch 0)
+[16:02:09]   PASS test_extra_false_reproduces_g12d_kernel (1.0 s)
+[16:02:22]   PASS test_integrator_order (12.4 s)
+[16:02:22]   PASS test_pf_initial_state_and_estimators (0.0 s)
+[16:02:37]   PASS test_pf_kernel_finite_differences (15.0 s)
+[16:02:37]   PASS test_rhs_lean_equals_rhs (0.0 s)
+[16:02:38]   PASS test_trace_correction_and_s0_exact (1.1 s)
+[16:02:58]   PASS test_symbolic_exactness_and_nonequivalence (19.9 s)
+[16:03:01]   PASS test_symbolic_pf_kernel_identity (3.2 s)
+[16:03:01] stage 1 PASS (8/8 tests)
+[16:03:01]   250 registered units, 0 complete, 250 to run on 4 worker(s); estimated 81.84 CPU-h
+[16:03:01]   unit S2_P10_pf_b0 (estimated 1.07 GB) exceeds the memory budget 1.00 GB: running it alone
+[16:03:01]   memory: 1 unit(s) running (estimated 1.07 of 1.00 GB budget); next unit waits
+[16:28:57]   unit S2_P10_pf_b0 done in 1555.4 s (peak RSS 433 MB)
+[16:28:57]   memory: 2 unit(s) running (estimated 0.90 of 1.00 GB budget); next unit waits
+[16:54:55]   unit S1_P10 done in 1557.7 s (peak RSS 51 MB)
+[16:54:55]   memory: 2 unit(s) running (estimated 1.00 of 1.00 GB budget); next unit waits
+[17:00:58]   unit S2_P10_pf_b1 done in 1920.4 s (peak RSS 433 MB)
+[17:00:58]   memory: 2 unit(s) running (estimated 1.00 of 1.00 GB budget); next unit waits
+[17:07:17]   unit E_P20_refine done in 741.8 s (peak RSS 153 MB)
+[17:07:17]   memory: 2 unit(s) running (estimated 1.00 of 1.00 GB budget); next unit waits
+[17:15:16]   unit E_P30_b000 done in 479.1 s (peak RSS 201 MB)
+[17:15:16]   memory: 2 unit(s) running (estimated 0.80 of 1.00 GB budget); next unit waits
+[17:24:51]   unit E_P30_b001 done in 574.3 s (peak RSS 197 MB)
+[17:24:51]   memory: 2 unit(s) running (estimated 0.80 of 1.00 GB budget); next unit waits
+[17:33:41]   unit E_P30_b002 done in 529.7 s (peak RSS 200 MB)
+[17:33:41]   memory: 2 unit(s) running (estimated 0.80 of 1.00 GB budget); next unit waits
+[17:36:00]   unit S2_P10_pf_b2 done in 2102.4 s (peak RSS 433 MB)
+[17:36:00]   memory: 2 unit(s) running (estimated 0.81 of 1.00 GB budget); next unit waits
+[17:42:23]   unit E_P30_b003 done in 522.1 s (peak RSS 199 MB)
+[17:42:23]   memory: 2 unit(s) running (estimated 0.81 of 1.00 GB budget); next unit waits
+[17:50:40]   unit E_P30_b004 done in 496.3 s (peak RSS 200 MB)
+[17:50:40]   memory: 2 unit(s) running (estimated 0.81 of 1.00 GB budget); next unit waits
+[18:04:16]   unit E_P30_b005 done in 816.6 s (peak RSS 198 MB)
+[18:04:16]   memory: 2 unit(s) running (estimated 0.81 of 1.00 GB budget); next unit waits
+[18:27:52]   unit E_P30_b006 done in 1415.4 s (peak RSS 196 MB)
+[18:27:52]   memory: 2 unit(s) running (estimated 0.81 of 1.00 GB budget); next unit waits
+[18:36:02]   unit S2_P10_pf_b3 done in 3601.8 s (peak RSS 400 MB)
+[18:36:02]   memory: 2 unit(s) running (estimated 0.91 of 1.00 GB budget); next unit waits
+[18:50:33]   unit E_P30_b007 done in 1360.1 s (peak RSS 192 MB)
+[18:50:33]   memory: 2 unit(s) running (estimated 0.91 of 1.00 GB budget); next unit waits
+[19:09:25]   unit E_P30_b008 done in 1131.0 s (peak RSS 194 MB)
+[19:09:25]   memory: 2 unit(s) running (estimated 0.91 of 1.00 GB budget); next unit waits
+[19:29:29]   unit E_P30_b009 done in 1204.0 s (peak RSS 192 MB)
+[19:29:29]   memory: 2 unit(s) running (estimated 0.91 of 1.00 GB budget); next unit waits
+[19:41:40]   unit E_P10_refine done in 3937.5 s (peak RSS 229 MB)
+[19:41:40]   memory: 2 unit(s) running (estimated 0.91 of 1.00 GB budget); next unit waits
+[19:48:58]   unit E_P30_b010 done in 1168.3 s (peak RSS 192 MB)
+[19:48:58]   memory: 2 unit(s) running (estimated 0.91 of 1.00 GB budget); next unit waits
+[20:04:51]   unit E_P30_b011 done in 952.1 s (peak RSS 194 MB)
+[20:04:51]   memory: 2 unit(s) running (estimated 0.91 of 1.00 GB budget); next unit waits
+[20:10:44]   unit S2_P20_pf_b0 done in 1743.6 s (peak RSS 240 MB)
+[20:10:44]   memory: 3 unit(s) running (estimated 0.86 of 1.00 GB budget); next unit waits
+[20:13:41]   unit E_P30_b012 done in 529.5 s (peak RSS 200 MB)
+[20:13:41]   memory: 3 unit(s) running (estimated 0.91 of 1.00 GB budget); next unit waits
+[20:31:35]   unit S2_P20_pf_b1 done in 1250.7 s (peak RSS 248 MB)
+[20:31:35]   memory: 3 unit(s) running (estimated 0.88 of 1.00 GB budget); next unit waits
+[20:31:46]   unit S2_P20_pf_b2 done in 1261.5 s (peak RSS 248 MB)
+[20:31:46]   memory: 3 unit(s) running (estimated 0.83 of 1.00 GB budget); next unit waits
+[20:34:50]   unit S2_P20_pf_b3 done in 1268.9 s (peak RSS 248 MB)
+[20:34:50]   memory: 3 unit(s) running (estimated 0.77 of 1.00 GB budget); next unit waits
+[20:42:37]   unit E_P30_b013 done in 661.5 s (peak RSS 201 MB)
+[20:42:37]   memory: 3 unit(s) running (estimated 0.77 of 1.00 GB budget); next unit waits
+[20:42:49]   unit E_P30_b014 done in 662.9 s (peak RSS 200 MB)
+[20:42:49]   memory: 3 unit(s) running (estimated 0.77 of 1.00 GB budget); next unit waits
+[20:45:46]   unit E_P30_b015 done in 656.3 s (peak RSS 200 MB)
+[20:45:46]   memory: 3 unit(s) running (estimated 0.77 of 1.00 GB budget); next unit waits
+[20:53:39]   unit E_P30_b016 done in 661.8 s (peak RSS 200 MB)
+[20:53:39]   memory: 3 unit(s) running (estimated 0.77 of 1.00 GB budget); next unit waits
+[20:53:51]   unit E_P30_b017 done in 661.8 s (peak RSS 203 MB)
+[20:53:51]   memory: 3 unit(s) running (estimated 0.77 of 1.00 GB budget); next unit waits
+[20:56:53]   unit E_P30_b018 done in 666.7 s (peak RSS 199 MB)
+[20:56:53]   memory: 3 unit(s) running (estimated 0.77 of 1.00 GB budget); next unit waits
+[21:04:32]   unit E_P30_b019 done in 652.5 s (peak RSS 199 MB)
+[21:04:32]   memory: 3 unit(s) running (estimated 0.77 of 1.00 GB budget); next unit waits
+[21:04:45]   unit E_P30_b020 done in 654.3 s (peak RSS 200 MB)
+[21:04:45]   memory: 3 unit(s) running (estimated 0.77 of 1.00 GB budget); next unit waits
+[21:07:54]   unit E_P30_b021 done in 660.4 s (peak RSS 201 MB)
+[21:07:54]   memory: 3 unit(s) running (estimated 0.77 of 1.00 GB budget); next unit waits
+[21:15:53]   unit E_P30_b022 done in 681.5 s (peak RSS 199 MB)
+[21:15:53]   memory: 3 unit(s) running (estimated 0.77 of 1.00 GB budget); next unit waits
+[21:16:08]   unit E_P30_b023 done in 682.4 s (peak RSS 199 MB)
+[21:16:08]   memory: 3 unit(s) running (estimated 0.77 of 1.00 GB budget); next unit waits
+[21:19:11]   unit E_P30_b024 done in 676.8 s (peak RSS 201 MB)
+[21:19:11]   memory: 3 unit(s) running (estimated 0.77 of 1.00 GB budget); next unit waits
+[21:27:11]   unit E_P30_b025 done in 677.6 s (peak RSS 200 MB)
+[21:27:11]   memory: 3 unit(s) running (estimated 0.77 of 1.00 GB budget); next unit waits
+[21:27:26]   unit E_P30_b026 done in 677.8 s (peak RSS 200 MB)
+[21:27:26]   memory: 3 unit(s) running (estimated 0.77 of 1.00 GB budget); next unit waits
+[21:30:37]   unit E_P30_b027 done in 686.5 s (peak RSS 200 MB)
+[21:30:37]   memory: 3 unit(s) running (estimated 0.77 of 1.00 GB budget); next unit waits
+[21:38:48]   unit E_P30_b028 done in 696.5 s (peak RSS 200 MB)
+[21:38:48]   memory: 3 unit(s) running (estimated 0.77 of 1.00 GB budget); next unit waits
+[21:39:05]   unit E_P30_b029 done in 698.8 s (peak RSS 199 MB)
+[21:39:05]   memory: 3 unit(s) running (estimated 0.77 of 1.00 GB budget); next unit waits
+[21:42:20]   unit E_P30_b030 done in 702.9 s (peak RSS 200 MB)
+[21:42:20]   memory: 3 unit(s) running (estimated 0.77 of 1.00 GB budget); next unit waits
+[21:50:19]   unit E_P30_b031 done in 690.7 s (peak RSS 200 MB)
+[21:50:19]   memory: 3 unit(s) running (estimated 0.77 of 1.00 GB budget); next unit waits
+[21:50:30]   unit E_P30_b032 done in 684.6 s (peak RSS 200 MB)
+[21:50:30]   memory: 3 unit(s) running (estimated 0.77 of 1.00 GB budget); next unit waits
+[21:53:42]   unit E_P30_b033 done in 681.1 s (peak RSS 201 MB)
+[21:53:42]   memory: 3 unit(s) running (estimated 0.77 of 1.00 GB budget); next unit waits
+[22:01:26]   unit E_P30_b034 done in 666.8 s (peak RSS 199 MB)
+[22:01:26]   memory: 3 unit(s) running (estimated 0.77 of 1.00 GB budget); next unit waits
+[22:01:36]   unit E_P30_b035 done in 666.2 s (peak RSS 199 MB)
+[22:01:36]   memory: 3 unit(s) running (estimated 0.77 of 1.00 GB budget); next unit waits
+[22:04:45]   unit E_P30_b036 done in 663.2 s (peak RSS 202 MB)
+[22:04:45]   memory: 3 unit(s) running (estimated 0.77 of 1.00 GB budget); next unit waits
+[22:13:02]   unit E_P30_b037 done in 695.1 s (peak RSS 199 MB)
+[22:13:02]   memory: 3 unit(s) running (estimated 0.77 of 1.00 GB budget); next unit waits
+[22:13:10]   unit E_P30_b038 done in 693.5 s (peak RSS 200 MB)
+[22:13:10]   memory: 3 unit(s) running (estimated 0.77 of 1.00 GB budget); next unit waits
+[22:16:23]   unit E_P30_b039 done in 697.5 s (peak RSS 202 MB)
+[22:16:23]   memory: 3 unit(s) running (estimated 0.77 of 1.00 GB budget); next unit waits
+[22:24:38]   unit E_P30_b040 done in 696.1 s (peak RSS 199 MB)
+[22:24:38]   memory: 3 unit(s) running (estimated 0.77 of 1.00 GB budget); next unit waits
+[22:24:47]   unit E_P30_b041 done in 697.4 s (peak RSS 200 MB)
+[22:24:47]   memory: 3 unit(s) running (estimated 0.77 of 1.00 GB budget); next unit waits
+[22:27:57]   unit E_P30_b042 done in 693.7 s (peak RSS 200 MB)
+[22:27:57]   memory: 3 unit(s) running (estimated 0.77 of 1.00 GB budget); next unit waits
+[22:35:55]   unit E_P30_b043 done in 676.5 s (peak RSS 201 MB)
+[22:35:55]   memory: 3 unit(s) running (estimated 0.77 of 1.00 GB budget); next unit waits
+[22:36:04]   unit E_P30_b044 done in 676.8 s (peak RSS 199 MB)
+[22:36:04]   memory: 3 unit(s) running (estimated 0.77 of 1.00 GB budget); next unit waits
+[22:39:34]   unit E_P30_b045 done in 697.5 s (peak RSS 200 MB)
+[22:39:35]   memory: 3 unit(s) running (estimated 0.77 of 1.00 GB budget); next unit waits
+[22:47:59]   unit E_P30_b046 done in 723.8 s (peak RSS 199 MB)
+[22:47:59]   memory: 3 unit(s) running (estimated 0.77 of 1.00 GB budget); next unit waits
+[22:48:08]   unit E_P30_b047 done in 724.1 s (peak RSS 204 MB)
+[22:48:08]   memory: 3 unit(s) running (estimated 0.90 of 1.00 GB budget); next unit waits
+[22:51:20]   unit E_P30_b048 done in 704.4 s (peak RSS 200 MB)
+[22:51:20]   memory: 3 unit(s) running (estimated 1.00 of 1.00 GB budget); next unit waits
+[22:59:27]   unit E_P30_b049 done in 688.2 s (peak RSS 199 MB)
+[22:59:51]   unit E_P30_refine done in 702.4 s (peak RSS 124 MB)
+[22:59:51]   memory: 2 unit(s) running (estimated 0.91 of 1.00 GB budget); next unit waits
+[23:06:50]   unit S1_P20 done in 929.7 s (peak RSS 51 MB)
+[23:06:50]   memory: 2 unit(s) running (estimated 0.96 of 1.00 GB budget); next unit waits
+[23:12:33]   unit E_P20_b000 done in 761.9 s (peak RSS 248 MB)
+[23:12:33]   memory: 2 unit(s) running (estimated 0.72 of 1.00 GB budget); next unit waits
+[23:13:20]   unit E_P40_b000 done in 389.9 s (peak RSS 175 MB)
+[23:13:20]   memory: 2 unit(s) running (estimated 0.97 of 1.00 GB budget); next unit waits
+[23:26:05]   unit E_P20_b001 done in 811.4 s (peak RSS 248 MB)
+[23:26:05]   memory: 2 unit(s) running (estimated 0.97 of 1.00 GB budget); next unit waits
+[23:31:38]   unit S2_P20_ex_b0 done in 1098.0 s (peak RSS 275 MB)
+[23:31:38]   memory: 3 unit(s) running (estimated 0.98 of 1.00 GB budget); next unit waits
+[23:42:38]   unit E_P20_b002 done in 992.8 s (peak RSS 248 MB)
+[23:42:38]   memory: 3 unit(s) running (estimated 0.98 of 1.00 GB budget); next unit waits
+[23:49:49]   unit E_P20_b003 done in 1090.5 s (peak RSS 247 MB)
+[23:49:49]   memory: 3 unit(s) running (estimated 0.98 of 1.00 GB budget); next unit waits
+[23:56:48]   unit S2_P20_ex_b1 done in 1510.2 s (peak RSS 272 MB)
+[23:56:48]   memory: 3 unit(s) running (estimated 0.95 of 1.00 GB budget); next unit waits
+[00:01:49]   unit E_P20_b004 done in 1151.7 s (peak RSS 243 MB)
+[00:01:50]   memory: 3 unit(s) running (estimated 0.95 of 1.00 GB budget); next unit waits
+[00:08:37]   unit E_P20_b005 done in 1128.4 s (peak RSS 247 MB)
+[00:08:38]   memory: 3 unit(s) running (estimated 0.95 of 1.00 GB budget); next unit waits
+[00:13:37]   unit E_P20_b006 done in 1007.9 s (peak RSS 243 MB)
+[00:13:37]   memory: 3 unit(s) running (estimated 0.95 of 1.00 GB budget); next unit waits
+[00:18:09]   unit E_P20_b007 done in 979.4 s (peak RSS 248 MB)
+[00:18:09]   memory: 3 unit(s) running (estimated 0.95 of 1.00 GB budget); next unit waits
+[00:24:00]   unit E_P20_b008 done in 922.1 s (peak RSS 247 MB)
+[00:24:00]   memory: 3 unit(s) running (estimated 0.95 of 1.00 GB budget); next unit waits
+[00:28:56]   unit E_P20_b009 done in 918.7 s (peak RSS 242 MB)
+[00:28:56]   memory: 3 unit(s) running (estimated 0.95 of 1.00 GB budget); next unit waits
+[00:33:26]   unit E_P20_b010 done in 917.0 s (peak RSS 247 MB)
+[00:33:26]   memory: 3 unit(s) running (estimated 0.95 of 1.00 GB budget); next unit waits
+[00:39:15]   unit E_P20_b011 done in 914.7 s (peak RSS 246 MB)
+[00:39:15]   memory: 3 unit(s) running (estimated 0.95 of 1.00 GB budget); next unit waits
+[00:44:10]   unit E_P20_b012 done in 914.0 s (peak RSS 242 MB)
+[00:44:10]   memory: 3 unit(s) running (estimated 0.95 of 1.00 GB budget); next unit waits
+[00:48:43]   unit E_P20_b013 done in 915.9 s (peak RSS 247 MB)
+[00:48:43]   memory: 3 unit(s) running (estimated 0.95 of 1.00 GB budget); next unit waits
+[00:54:32]   unit E_P20_b014 done in 917.5 s (peak RSS 247 MB)
+[00:54:32]   memory: 3 unit(s) running (estimated 0.95 of 1.00 GB budget); next unit waits
+[00:59:31]   unit E_P20_b015 done in 920.6 s (peak RSS 247 MB)
+[00:59:31]   memory: 3 unit(s) running (estimated 0.95 of 1.00 GB budget); next unit waits
+[01:03:57]   unit E_P20_b016 done in 913.8 s (peak RSS 246 MB)
+[01:03:57]   memory: 3 unit(s) running (estimated 0.95 of 1.00 GB budget); next unit waits
+[01:09:48]   unit E_P20_b017 done in 916.0 s (peak RSS 246 MB)
+[01:09:48]   memory: 3 unit(s) running (estimated 0.95 of 1.00 GB budget); next unit waits
+[01:14:47]   unit E_P20_b018 done in 916.1 s (peak RSS 243 MB)
+[01:14:47]   memory: 3 unit(s) running (estimated 0.95 of 1.00 GB budget); next unit waits
+[01:19:15]   unit E_P20_b019 done in 918.5 s (peak RSS 247 MB)
+[01:19:15]   memory: 3 unit(s) running (estimated 0.95 of 1.00 GB budget); next unit waits
+[01:25:03]   unit E_P20_b020 done in 914.3 s (peak RSS 246 MB)
+[01:25:03]   memory: 3 unit(s) running (estimated 0.95 of 1.00 GB budget); next unit waits
+[01:30:05]   unit E_P20_b021 done in 918.0 s (peak RSS 244 MB)
+[01:30:05]   memory: 3 unit(s) running (estimated 0.95 of 1.00 GB budget); next unit waits
+[01:34:31]   unit E_P20_b022 done in 915.3 s (peak RSS 247 MB)
+[01:34:31]   memory: 3 unit(s) running (estimated 0.95 of 1.00 GB budget); next unit waits
+[01:40:22]   unit E_P20_b023 done in 918.6 s (peak RSS 246 MB)
+[01:40:22]   memory: 3 unit(s) running (estimated 0.95 of 1.00 GB budget); next unit waits
+[01:45:23]   unit E_P20_b024 done in 917.1 s (peak RSS 245 MB)
+[01:45:23]   memory: 3 unit(s) running (estimated 0.95 of 1.00 GB budget); next unit waits
+[01:49:47]   unit E_P20_b025 done in 916.4 s (peak RSS 247 MB)
+[01:49:48]   memory: 3 unit(s) running (estimated 0.95 of 1.00 GB budget); next unit waits
+[01:55:42]   unit E_P20_b026 done in 920.3 s (peak RSS 251 MB)
+[01:55:42]   memory: 3 unit(s) running (estimated 0.95 of 1.00 GB budget); next unit waits
+[02:00:43]   unit E_P20_b027 done in 920.3 s (peak RSS 244 MB)
+[02:00:43]   memory: 3 unit(s) running (estimated 0.95 of 1.00 GB budget); next unit waits
+[02:05:00]   unit E_P20_b028 done in 911.9 s (peak RSS 245 MB)
+[02:05:00]   memory: 3 unit(s) running (estimated 0.95 of 1.00 GB budget); next unit waits
+[02:10:56]   unit E_P20_b029 done in 913.3 s (peak RSS 249 MB)
+[02:10:56]   memory: 3 unit(s) running (estimated 0.95 of 1.00 GB budget); next unit waits
+[02:15:57]   unit E_P20_b030 done in 913.8 s (peak RSS 244 MB)
+[02:15:57]   memory: 3 unit(s) running (estimated 0.95 of 1.00 GB budget); next unit waits
+[02:20:18]   unit E_P20_b031 done in 918.2 s (peak RSS 251 MB)
+[02:20:18]   memory: 3 unit(s) running (estimated 0.96 of 1.00 GB budget); next unit waits
+[02:26:13]   unit E_P20_b032 done in 917.0 s (peak RSS 247 MB)
+[02:26:13]   memory: 3 unit(s) running (estimated 0.96 of 1.00 GB budget); next unit waits
+[02:31:16]   unit E_P20_b033 done in 919.2 s (peak RSS 244 MB)
+[02:31:16]   memory: 3 unit(s) running (estimated 0.96 of 1.00 GB budget); next unit waits
+[02:35:31]   unit E_P20_b034 done in 913.0 s (peak RSS 250 MB)
+[02:35:31]   memory: 3 unit(s) running (estimated 0.96 of 1.00 GB budget); next unit waits
+[02:41:30]   unit E_P20_b035 done in 916.6 s (peak RSS 244 MB)
+[02:41:30]   memory: 3 unit(s) running (estimated 0.96 of 1.00 GB budget); next unit waits
+[02:46:34]   unit E_P20_b036 done in 917.3 s (peak RSS 243 MB)
+[02:46:34]   memory: 3 unit(s) running (estimated 0.96 of 1.00 GB budget); next unit waits
+[02:50:52]   unit E_P20_b037 done in 920.8 s (peak RSS 249 MB)
+[02:50:52]   memory: 3 unit(s) running (estimated 0.96 of 1.00 GB budget); next unit waits
+[02:56:46]   unit E_P20_b038 done in 915.5 s (peak RSS 243 MB)
+[02:56:46]   memory: 3 unit(s) running (estimated 0.96 of 1.00 GB budget); next unit waits
+[03:01:53]   unit E_P20_b039 done in 919.5 s (peak RSS 247 MB)
+[03:01:54]   memory: 3 unit(s) running (estimated 0.96 of 1.00 GB budget); next unit waits
+[03:06:09]   unit E_P20_b040 done in 917.0 s (peak RSS 245 MB)
+[03:06:09]   memory: 3 unit(s) running (estimated 0.96 of 1.00 GB budget); next unit waits
+[03:12:06]   unit E_P20_b041 done in 919.8 s (peak RSS 243 MB)
+[03:12:06]   memory: 3 unit(s) running (estimated 0.96 of 1.00 GB budget); next unit waits
+[03:17:11]   unit E_P20_b042 done in 917.3 s (peak RSS 243 MB)
+[03:17:11]   memory: 3 unit(s) running (estimated 0.96 of 1.00 GB budget); next unit waits
+[03:21:25]   unit E_P20_b043 done in 915.5 s (peak RSS 245 MB)
+[03:21:25]   memory: 3 unit(s) running (estimated 0.96 of 1.00 GB budget); next unit waits
+[03:27:20]   unit E_P20_b044 done in 914.2 s (peak RSS 243 MB)
+[03:27:20]   memory: 3 unit(s) running (estimated 0.96 of 1.00 GB budget); next unit waits
+[03:32:29]   unit E_P20_b045 done in 917.4 s (peak RSS 245 MB)
+[03:32:29]   memory: 3 unit(s) running (estimated 0.96 of 1.00 GB budget); next unit waits
+[03:36:40]   unit E_P20_b046 done in 914.5 s (peak RSS 246 MB)
+[03:36:40]   memory: 3 unit(s) running (estimated 0.96 of 1.00 GB budget); next unit waits
+[03:42:35]   unit E_P20_b047 done in 914.9 s (peak RSS 244 MB)
+[03:42:35]   memory: 3 unit(s) running (estimated 0.86 of 1.00 GB budget); next unit waits
+[03:47:47]   unit E_P20_b048 done in 917.7 s (peak RSS 248 MB)
+[03:50:44]   unit E_P40_b001 done in 488.3 s (peak RSS 179 MB)
+[03:52:46]   unit E_P20_b049 done in 966.3 s (peak RSS 248 MB)
+[03:56:52]   unit E_P40_b003 done in 544.3 s (peak RSS 176 MB)
+[03:56:52]   unit E_P40_b002 done in 544.8 s (peak RSS 178 MB)
+[03:59:47]   unit E_P40_b004 done in 542.3 s (peak RSS 175 MB)
+[04:01:47]   unit E_P40_b005 done in 540.8 s (peak RSS 177 MB)
+[04:05:55]   unit E_P40_b006 done in 543.0 s (peak RSS 176 MB)
+[04:05:57]   unit E_P40_b007 done in 544.5 s (peak RSS 175 MB)
+[04:08:48]   unit E_P40_b008 done in 540.7 s (peak RSS 176 MB)
+[04:10:54]   unit E_P40_b009 done in 545.8 s (peak RSS 177 MB)
+[04:15:01]   unit E_P40_b010 done in 544.6 s (peak RSS 176 MB)
+[04:15:05]   unit E_P40_b011 done in 547.5 s (peak RSS 176 MB)
+[04:17:55]   unit E_P40_b012 done in 546.2 s (peak RSS 176 MB)
+[04:19:59]   unit E_P40_b013 done in 544.8 s (peak RSS 177 MB)
+[04:24:06]   unit E_P40_b014 done in 545.0 s (peak RSS 179 MB)
+[04:24:11]   unit E_P40_b015 done in 545.3 s (peak RSS 176 MB)
+[04:26:58]   unit E_P40_b016 done in 542.4 s (peak RSS 177 MB)
+[04:29:07]   unit E_P40_b017 done in 546.6 s (peak RSS 178 MB)
+[04:33:10]   unit E_P40_b018 done in 543.1 s (peak RSS 176 MB)
+[04:33:15]   unit E_P40_b019 done in 543.7 s (peak RSS 177 MB)
+[04:36:00]   unit E_P40_b020 done in 540.8 s (peak RSS 177 MB)
+[04:38:12]   unit E_P40_b021 done in 544.7 s (peak RSS 175 MB)
+[04:42:13]   unit E_P40_b022 done in 541.7 s (peak RSS 179 MB)
+[04:42:13]   memory: 3 unit(s) running (estimated 0.76 of 1.00 GB budget); next unit waits
+[04:42:17]   unit E_P40_b023 done in 540.9 s (peak RSS 175 MB)
+[04:42:17]   memory: 3 unit(s) running (estimated 0.89 of 1.00 GB budget); next unit waits
+[04:43:09]   unit E_P70_refine done in 296.0 s (peak RSS 91 MB)
+[04:43:09]   memory: 3 unit(s) running (estimated 0.93 of 1.00 GB budget); next unit waits
+[04:44:38]   unit E_P40_b024 done in 518.2 s (peak RSS 176 MB)
+[04:44:39]   memory: 3 unit(s) running (estimated 0.99 of 1.00 GB budget); next unit waits
+[04:47:29]   unit E_P100_refine done in 170.0 s (peak RSS 82 MB)
+[04:49:20]   unit E_P40_refine done in 423.4 s (peak RSS 108 MB)
+[04:49:20]   memory: 2 unit(s) running (estimated 0.87 of 1.00 GB budget); next unit waits
+[04:51:34]   unit S1_P30 done in 505.4 s (peak RSS 51 MB)
+[04:51:34]   memory: 2 unit(s) running (estimated 0.86 of 1.00 GB budget); next unit waits
+[04:54:46]   unit E_P70_b000 done in 191.5 s (peak RSS 148 MB)
+[04:54:46]   memory: 3 unit(s) running (estimated 0.90 of 1.00 GB budget); next unit waits
+[04:59:03]   unit E_P70_b001 done in 257.0 s (peak RSS 146 MB)
+[04:59:03]   memory: 3 unit(s) running (estimated 0.90 of 1.00 GB budget); next unit waits
+[04:59:03]   unit E_P70_b002 done in 257.2 s (peak RSS 146 MB)
+[04:59:03]   memory: 3 unit(s) running (estimated 0.90 of 1.00 GB budget); next unit waits
+[05:00:53]   unit S2_P30_pf_b0 done in 692.0 s (peak RSS 184 MB)
+[05:03:38]   unit E_P70_b004 done in 274.1 s (peak RSS 148 MB)
+[05:03:39]   unit E_P70_b003 done in 275.5 s (peak RSS 147 MB)
+[05:08:22]   unit E_P70_b005 done in 282.9 s (peak RSS 146 MB)
+[05:13:17]   unit E_P70_b006 done in 293.7 s (peak RSS 147 MB)
+[05:16:04]   unit S2_P30_pf_b1 done in 911.5 s (peak RSS 185 MB)
+[05:16:06]   unit S2_P30_pf_b2 done in 913.1 s (peak RSS 185 MB)
+[05:18:29]   unit E_P70_b007 done in 311.4 s (peak RSS 147 MB)
+[05:19:11]   unit S2_P30_pf_b3 done in 932.1 s (peak RSS 185 MB)
+[05:21:19]   unit E_P70_b008 done in 313.8 s (peak RSS 146 MB)
+[05:21:20]   unit E_P70_b009 done in 313.6 s (peak RSS 145 MB)
+[05:23:34]   unit E_P70_b010 done in 304.2 s (peak RSS 147 MB)
+[05:24:18]   unit E_P70_b011 done in 306.6 s (peak RSS 147 MB)
+[05:26:25]   unit E_P70_b012 done in 304.9 s (peak RSS 147 MB)
+[05:26:27]   unit E_P70_b013 done in 305.7 s (peak RSS 148 MB)
+[05:28:40]   unit E_P70_b014 done in 306.0 s (peak RSS 146 MB)
+[05:29:25]   unit E_P70_b015 done in 306.1 s (peak RSS 147 MB)
+[05:31:33]   unit E_P70_b016 done in 307.6 s (peak RSS 146 MB)
+[05:31:35]   unit E_P70_b017 done in 307.5 s (peak RSS 146 MB)
+[05:33:47]   unit E_P70_b018 done in 306.3 s (peak RSS 147 MB)
+[05:34:31]   unit E_P70_b019 done in 306.1 s (peak RSS 147 MB)
+[05:36:40]   unit E_P70_b020 done in 306.2 s (peak RSS 148 MB)
+[05:36:41]   unit E_P70_b021 done in 305.7 s (peak RSS 148 MB)
+[05:38:56]   unit E_P70_b022 done in 308.1 s (peak RSS 147 MB)
+[05:39:42]   unit E_P70_b023 done in 309.6 s (peak RSS 149 MB)
+[05:39:42]   memory: 3 unit(s) running (estimated 0.81 of 1.00 GB budget); next unit waits
+[05:40:13]   unit E_P100_b000 done in 210.9 s (peak RSS 134 MB)
+[05:40:13]   memory: 3 unit(s) running (estimated 0.88 of 1.00 GB budget); next unit waits
+[05:41:25]   unit E_P70_b024 done in 284.2 s (peak RSS 147 MB)
+[05:41:25]   memory: 3 unit(s) running (estimated 0.86 of 1.00 GB budget); next unit waits
+[05:42:01]   unit E_P100_b001 done in 184.1 s (peak RSS 133 MB)
+[05:42:01]   memory: 3 unit(s) running (estimated 0.86 of 1.00 GB budget); next unit waits
+[05:44:24]   unit E_P100_b002 done in 179.2 s (peak RSS 134 MB)
+[05:44:24]   memory: 3 unit(s) running (estimated 0.86 of 1.00 GB budget); next unit waits
+[05:44:57]   unit E_P100_b003 done in 175.8 s (peak RSS 137 MB)
+[05:44:57]   memory: 3 unit(s) running (estimated 0.87 of 1.00 GB budget); next unit waits
+[05:47:22]   unit E_P100_b004 done in 178.1 s (peak RSS 136 MB)
+[05:47:23]   memory: 3 unit(s) running (estimated 0.87 of 1.00 GB budget); next unit waits
+[05:47:59]   unit E_P100_b005 done in 181.8 s (peak RSS 133 MB)
+[05:47:59]   memory: 3 unit(s) running (estimated 0.87 of 1.00 GB budget); next unit waits
+[05:50:23]   unit E_P100_b006 done in 180.7 s (peak RSS 135 MB)
+[05:50:23]   memory: 3 unit(s) running (estimated 0.87 of 1.00 GB budget); next unit waits
+[05:51:01]   unit E_P100_b007 done in 182.6 s (peak RSS 137 MB)
+[05:51:02]   memory: 3 unit(s) running (estimated 0.87 of 1.00 GB budget); next unit waits
+[05:53:27]   unit S2_P30_ex_b0 done in 793.9 s (peak RSS 203 MB)
+[05:53:29]   unit E_P100_b008 done in 185.2 s (peak RSS 136 MB)
+[05:54:06]   unit E_P100_b009 done in 184.6 s (peak RSS 138 MB)
+[05:56:59]   unit E_P100_b010 done in 210.9 s (peak RSS 134 MB)
+[05:57:00]   unit E_P100_b011 done in 210.7 s (peak RSS 137 MB)
+[05:57:42]   unit E_P100_b012 done in 214.8 s (peak RSS 135 MB)
+[06:00:25]   unit E_P100_b013 done in 205.5 s (peak RSS 134 MB)
+[06:00:26]   unit E_P100_b014 done in 205.8 s (peak RSS 133 MB)
+[06:01:08]   unit E_P100_b015 done in 205.4 s (peak RSS 134 MB)
+[06:04:01]   unit E_P100_b016 done in 214.8 s (peak RSS 135 MB)
+[06:04:02]   unit E_P100_b017 done in 215.2 s (peak RSS 136 MB)
+[06:04:43]   unit E_P100_b018 done in 214.2 s (peak RSS 134 MB)
+[06:07:38]   unit E_P100_b019 done in 216.4 s (peak RSS 134 MB)
+[06:07:39]   unit E_P100_b020 done in 215.9 s (peak RSS 134 MB)
+[06:08:20]   unit E_P100_b021 done in 216.7 s (peak RSS 134 MB)
+[06:09:01]   unit S2_P30_ex_b1 done in 934.3 s (peak RSS 204 MB)
+[06:09:01]   memory: 3 unit(s) running (estimated 0.52 of 1.00 GB budget); next unit waits
+[06:10:55]   unit E_P100_b022 done in 196.2 s (peak RSS 134 MB)
+[06:10:55]   unit E_P100_b023 done in 195.6 s (peak RSS 135 MB)
+[06:11:17]   unit E_P100_b024 done in 176.2 s (peak RSS 137 MB)
+[06:11:17]   memory: 1 unit(s) running (estimated 0.86 of 1.00 GB budget); next unit waits
+[06:30:23]   unit E_P10_b000 done in 1145.7 s (peak RSS 384 MB)
+[06:30:23]   memory: 2 unit(s) running (estimated 0.97 of 1.00 GB budget); next unit waits
+[06:54:37]   unit E_P10_b001 done in 1454.1 s (peak RSS 385 MB)
+[06:54:37]   memory: 2 unit(s) running (estimated 0.98 of 1.00 GB budget); next unit waits
+[06:54:39]   unit E_P10_b002 done in 1455.7 s (peak RSS 383 MB)
+[06:54:39]   memory: 2 unit(s) running (estimated 0.98 of 1.00 GB budget); next unit waits
+[07:18:49]   unit E_P10_b004 done in 1450.0 s (peak RSS 387 MB)
+[07:18:49]   memory: 2 unit(s) running (estimated 0.98 of 1.00 GB budget); next unit waits
+[07:19:01]   unit E_P10_b003 done in 1463.7 s (peak RSS 388 MB)
+[07:19:01]   memory: 2 unit(s) running (estimated 0.98 of 1.00 GB budget); next unit waits
+[07:43:07]   unit E_P10_b005 done in 1457.9 s (peak RSS 383 MB)
+[07:43:07]   memory: 2 unit(s) running (estimated 0.98 of 1.00 GB budget); next unit waits
+[07:43:18]   unit E_P10_b006 done in 1457.0 s (peak RSS 383 MB)
+[07:43:18]   memory: 2 unit(s) running (estimated 0.98 of 1.00 GB budget); next unit waits
+[08:07:26]   unit E_P10_b007 done in 1458.8 s (peak RSS 386 MB)
+[08:07:26]   memory: 2 unit(s) running (estimated 0.98 of 1.00 GB budget); next unit waits
+[08:07:38]   unit E_P10_b008 done in 1460.3 s (peak RSS 387 MB)
+[08:07:38]   memory: 2 unit(s) running (estimated 0.98 of 1.00 GB budget); next unit waits
+[08:32:18]   unit E_P10_b009 done in 1492.5 s (peak RSS 382 MB)
+[08:32:18]   memory: 2 unit(s) running (estimated 0.98 of 1.00 GB budget); next unit waits
+[08:32:52]   unit E_P10_b010 done in 1513.0 s (peak RSS 386 MB)
+[08:32:52]   memory: 2 unit(s) running (estimated 0.98 of 1.00 GB budget); next unit waits
+[09:01:38]   unit E_P10_b011 done in 1758.5 s (peak RSS 386 MB)
+[09:01:38]   memory: 2 unit(s) running (estimated 0.98 of 1.00 GB budget); next unit waits
+[09:02:16]   unit E_P10_b012 done in 1764.4 s (peak RSS 387 MB)
+[09:02:16]   memory: 2 unit(s) running (estimated 0.98 of 1.00 GB budget); next unit waits
+[09:35:30]   unit E_P10_b013 done in 2031.8 s (peak RSS 371 MB)
+[09:35:30]   memory: 2 unit(s) running (estimated 0.98 of 1.00 GB budget); next unit waits
+[09:36:20]   unit E_P10_b014 done in 2043.3 s (peak RSS 370 MB)
+[09:36:20]   memory: 2 unit(s) running (estimated 0.98 of 1.00 GB budget); next unit waits
+[10:08:04]   unit E_P10_b015 done in 1954.2 s (peak RSS 375 MB)
+[10:08:04]   memory: 2 unit(s) running (estimated 0.98 of 1.00 GB budget); next unit waits
+[10:08:50]   unit E_P10_b016 done in 1950.3 s (peak RSS 374 MB)
+[10:08:50]   memory: 2 unit(s) running (estimated 0.98 of 1.00 GB budget); next unit waits
+[10:41:37]   unit E_P10_b017 done in 2012.7 s (peak RSS 374 MB)
+[10:41:37]   memory: 2 unit(s) running (estimated 0.98 of 1.00 GB budget); next unit waits
+[10:42:24]   unit E_P10_b018 done in 2013.2 s (peak RSS 371 MB)
+[10:42:24]   memory: 2 unit(s) running (estimated 0.98 of 1.00 GB budget); next unit waits
+[11:15:12]   unit E_P10_b019 done in 2014.2 s (peak RSS 376 MB)
+[11:15:12]   memory: 2 unit(s) running (estimated 0.98 of 1.00 GB budget); next unit waits
+[11:15:57]   unit E_P10_b020 done in 2012.8 s (peak RSS 370 MB)
+[11:15:57]   memory: 2 unit(s) running (estimated 0.98 of 1.00 GB budget); next unit waits
+[11:49:30]   unit E_P10_b021 done in 2057.4 s (peak RSS 377 MB)
+[11:49:30]   memory: 2 unit(s) running (estimated 0.98 of 1.00 GB budget); next unit waits
+[11:50:12]   unit E_P10_b022 done in 2055.4 s (peak RSS 381 MB)
+[11:50:12]   memory: 2 unit(s) running (estimated 0.98 of 1.00 GB budget); next unit waits
+[12:17:08]   unit E_P10_b023 done in 1657.6 s (peak RSS 380 MB)
+[12:17:08]   memory: 2 unit(s) running (estimated 0.98 of 1.00 GB budget); next unit waits
+[12:17:31]   unit E_P10_b024 done in 1638.5 s (peak RSS 382 MB)
+[12:17:31]   memory: 2 unit(s) running (estimated 0.98 of 1.00 GB budget); next unit waits
+[12:42:06]   unit E_P10_b025 done in 1498.2 s (peak RSS 382 MB)
+[12:42:06]   memory: 2 unit(s) running (estimated 0.98 of 1.00 GB budget); next unit waits
+[12:42:44]   unit E_P10_b026 done in 1512.9 s (peak RSS 383 MB)
+[12:42:44]   memory: 2 unit(s) running (estimated 0.98 of 1.00 GB budget); next unit waits
+[13:14:43]   unit E_P10_b027 done in 1956.7 s (peak RSS 387 MB)
+[13:14:43]   memory: 2 unit(s) running (estimated 0.98 of 1.00 GB budget); next unit waits
+[13:15:29]   unit E_P10_b028 done in 1964.7 s (peak RSS 388 MB)
+[13:15:29]   memory: 2 unit(s) running (estimated 0.99 of 1.00 GB budget); next unit waits
+[13:44:35]   unit E_P10_b029 done in 1792.3 s (peak RSS 374 MB)
+[13:44:35]   memory: 2 unit(s) running (estimated 0.99 of 1.00 GB budget); next unit waits
+[13:45:13]   unit E_P10_b030 done in 1783.7 s (peak RSS 380 MB)
+[13:45:13]   memory: 2 unit(s) running (estimated 0.99 of 1.00 GB budget); next unit waits

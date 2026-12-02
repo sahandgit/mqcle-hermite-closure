@@ -1,0 +1,44 @@
+[22:00:04] REV3: config configs/rev3.yaml, output 13_PIPELINE_RESULTS/REV3
+[22:00:04] dry run: RAM available 3.08 GB (psutil), total 15.74899673461914
+[22:00:04]   PJ10_d0125_c0    PJ10  est   5.33 h, peak 0.80 GB
+[22:00:04]   PJ10_d0125_c1    PJ10  est   5.33 h, peak 0.80 GB
+[22:00:04]   PJ10_d0125_c2    PJ10  est   5.33 h, peak 0.80 GB
+[22:00:04]   PJ10_d0125_c3    PJ10  est   5.33 h, peak 0.80 GB
+[22:00:04]   PJ10_d0125_c4    PJ10  est   5.33 h, peak 0.80 GB
+[22:00:04]   PJ10_d0125_c5    PJ10  est   5.33 h, peak 0.80 GB
+[22:00:04]   PJ10_d025_c0     PJ10  est   2.67 h, peak 0.80 GB
+[22:00:04]   PJ10_d025_c1     PJ10  est   2.67 h, peak 0.80 GB
+[22:00:04]   PJ10_d025_c2     PJ10  est   2.67 h, peak 0.80 GB
+[22:00:04]   PJ10_d025_c3     PJ10  est   2.67 h, peak 0.80 GB
+[22:00:04]   PJ10_d025_c4     PJ10  est   2.67 h, peak 0.80 GB
+[22:00:04]   PJ10_d025_c5     PJ10  est   2.67 h, peak 0.80 GB
+[22:00:04]   PJ10_d050_c0     PJ10  est   1.33 h, peak 0.80 GB
+[22:00:04]   PJ10_d050_c1     PJ10  est   1.33 h, peak 0.80 GB
+[22:00:04]   PJ10_d050_c2     PJ10  est   1.33 h, peak 0.80 GB
+[22:00:04]   PJ10_d050_c3     PJ10  est   1.33 h, peak 0.80 GB
+[22:00:04]   PJ10_d050_c4     PJ10  est   1.33 h, peak 0.80 GB
+[22:00:04]   PJ10_d050_c5     PJ10  est   1.33 h, peak 0.80 GB
+[22:00:04]   FO10_d0125_s0    FO10  est   1.33 h, peak 0.50 GB
+[22:00:04]   FO10_d0125_s1    FO10  est   1.33 h, peak 0.50 GB
+[22:00:04]   FO10_d0125_s2    FO10  est   1.33 h, peak 0.50 GB
+[22:00:04]   FO10_d0125_s3    FO10  est   1.33 h, peak 0.50 GB
+[22:00:04]   FO10_d025_s0     FO10  est   0.67 h, peak 0.50 GB
+[22:00:04]   FO10_d025_s1     FO10  est   0.67 h, peak 0.50 GB
+[22:00:04]   FO10_d025_s2     FO10  est   0.67 h, peak 0.50 GB
+[22:00:04]   FO10_d025_s3     FO10  est   0.67 h, peak 0.50 GB
+[22:00:04]   FO10_d050_s0     FO10  est   0.33 h, peak 0.50 GB
+[22:00:04]   FO10_d050_s1     FO10  est   0.33 h, peak 0.50 GB
+[22:00:04]   FO10_d050_s2     FO10  est   0.33 h, peak 0.50 GB
+[22:00:04]   FO10_d050_s3     FO10  est   0.33 h, peak 0.50 GB
+[22:00:04]   SENS_B_DW        SENSB est   0.30 h, peak 2.20 GB
+[22:00:04]   SENS_B_DW_PBME   SENSB est   0.25 h, peak 1.40 GB
+[22:00:04]   SENS_B_DWshift   SENSB est   0.25 h, peak 1.40 GB
+[22:00:04]   SENS_B_DW0       SENSB est   0.25 h, peak 1.40 GB
+[22:00:04]   SENS_B_HOX       SENSB est   0.25 h, peak 1.40 GB
+[22:00:04]   DTC_P30          DTC   est   0.13 h, peak 0.40 GB
+[22:00:04]   DTC_P40          DTC   est   0.10 h, peak 0.40 GB
+[22:00:04]   SENS_A           SENSA est   0.10 h, peak 1.20 GB
+[22:00:04]   DTC_P70          DTC   est   0.06 h, peak 0.40 GB
+[22:00:04]   DTC_P100         DTC   est   0.04 h, peak 0.40 GB
+[22:00:04]   QREF             QREF  est   0.01 h, peak 0.40 GB
+[22:00:04]   total 67.1 CPU-h on 4 slots: about 16.8 h

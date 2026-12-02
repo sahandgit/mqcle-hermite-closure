@@ -1,0 +1,10 @@
+{
+  "version": "6.0.0",
+  "date": "2026-11-10",
+  "active_algorithm": "HG-CP-ABRT single adaptive translation/local wave framework",
+  "supersedes": "V5 standalone T and F",
+  "legacy_working_zip": "12_ARCHIVE/V5_WORKING_CONTENT_SUPERSEDED.zip",
+  "main_source": "00_SOURCE/SUBMITTED_MAIN.pdf",
+  "primary_document": "02_ALGORITHMS/HG_CP_ABRT_Algorithm_Research_Dossier.pdf",
+  "code_status": "verified isolated-force kernel, full adaptive solver not yet implemented"
+}

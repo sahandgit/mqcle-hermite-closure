@@ -1,0 +1,23 @@
+{
+ "note": "G12-D production references (registration A); paths relative to ../results; cross-checked against ../MANIFEST.sha256 on 2026-11-16",
+ "files": {
+  "raw/07_coefficient_propagation_P10.h5": "86ca9781a92bfcfc055fc9c352a537300e955d1e888713bd09423291c4af91ee",
+  "raw/07_coefficient_propagation_P30.h5": "73e0ce26962d5b1e00e783afbe06e042d707c7cd9304253a586f8630de68614d",
+  "raw/07_coefficient_propagation_P40.h5": "2d6fd3d7f393c68cbdd4f6ac1a54845f7b7e205f3a3aa703682cb7ab49db8151",
+  "raw/07_coefficient_propagation_P70.h5": "5c646a920a4d26212b549b1f28a029169580ebdaa06dd28b84968f1f5f5307d0",
+  "raw/07_coefficient_propagation_P100.h5": "9d5649b380de569119dfd35b0c13224e57a2abebdca801d0d1b3af78f7659257",
+  "raw/13_P20_wide_momentum_box.h5": "ed58aa59c8bcca11efcdd7d030093f9941a967b5a69da3cf8ee5258fd3b8352f",
+  "raw/07g_gh_coefficient_propagation_P10.json": "56043b49056386085949f157b4ba24db84780d209db8f0d884ec4bd71f4d3f52",
+  "raw/07g_gh_coefficient_propagation_P20.json": "2b21ee92e6b4f386f65ad2d12ac08e57096306021af3384164e2577ca4ac76e4",
+  "raw/07g_gh_coefficient_propagation_P30.json": "2d3ff6d78cc96551177bfcf7bd07c031179763a69ab8c1a82ddd90fd75a815d4",
+  "raw/07g_gh_coefficient_propagation_P40.json": "2c86ee11aa6d18cde59064f41a68b5c6915f854cea46dc3b9862541dcf3d90dd",
+  "raw/07g_gh_coefficient_propagation_P70.json": "08f457d9f4a72baa2cffdf0a3dee1650157020a2801fbd57f2d3c453f3977c1a",
+  "raw/07g_gh_coefficient_propagation_P100.json": "c0640b733e3603d3ed2e938a510a1c25e04566570cca3c2ddade590ebdd21268",
+  "raw/11_pbme_projected_P10.json": "936da78160b0316a9d89a67d153899dfdd34a2c683b7ab20f0f163e057bb051a",
+  "raw/11_pbme_projected_P20.json": "30f48b3fea081e8f80084ac3d017cea2ffeea13778e9b3f8f3bef628d8ff1436",
+  "raw/11_pbme_projected_P30.json": "2b3fa7e678dc9309e6c5bb8bcaad116bce56f2c87b181d05911ab33f1b412539",
+  "raw/11_pbme_projected_P40.json": "0a452c2a8fbdf10c860b2e2850ee684e796e9f695f005006182e02a6b609b68f",
+  "raw/11_pbme_projected_P70.json": "387e6f24ae3206b2b56d6759fa6d2d01ae0f63976e35479d5742d5f747f85342",
+  "raw/11_pbme_projected_P100.json": "1f917735d1b23bc2a0b14537c03048b453fb04c33e5cc253cabfc88b3e763f38"
+ }
+}

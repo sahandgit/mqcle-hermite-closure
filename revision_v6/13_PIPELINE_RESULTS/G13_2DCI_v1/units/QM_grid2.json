@@ -1,0 +1,16 @@
+{
+ "uid": "QM_grid2",
+ "unit": {
+  "uid": "QM_grid2",
+  "kind": "QM",
+  "nx": 512,
+  "ny": 256,
+  "dt": 0.25
+ },
+ "code_key": "1de1a6c6ffa90d78",
+ "wall_s": 95.97105264663696,
+ "peak_rss_mb": 103.1484375,
+ "platform": "win32",
+ "npz_sha256": "bbcec2f629f6474b61b1866d8a847556a9d467e013283c1a53400bd441688e4d",
+ "completed_utc": "2026-11-23T00:57:54Z"
+}

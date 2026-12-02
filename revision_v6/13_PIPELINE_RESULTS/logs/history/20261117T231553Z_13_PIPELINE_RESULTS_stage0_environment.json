@@ -1,0 +1,61 @@
+{
+ "status": "PASS",
+ "utc": "2026-11-17T22:30:50Z",
+ "environment": {
+  "python": "3.13.14",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "machine": "AMD64",
+  "cpu_count": 4,
+  "ram_gb": 15.74899673461914,
+  "packages": {
+   "numpy": "2.4.0",
+   "scipy": "1.16.3",
+   "sympy": "1.14.0",
+   "matplotlib": "3.10.8",
+   "yaml": "6.0.3",
+   "h5py": "3.16.0"
+  },
+  "threads_env": {
+   "OMP_NUM_THREADS": "1",
+   "OPENBLAS_NUM_THREADS": "1",
+   "MKL_NUM_THREADS": "1"
+  }
+ },
+ "missing_dependencies": [],
+ "reference_mismatch": {
+  "configs/reference_manifest.json": [],
+  "configs/reference_manifest_g12d.json": []
+ },
+ "code_manifest": "configs\\code_manifest.json",
+ "code_mismatch": [],
+ "config_problems": [],
+ "code_sha256": {
+  "__init__.py": "092481590c75120b9d6b89532b8ab532af0f373a06b4a4b04e2185d9034cfb2e",
+  "__main__.py": "da9b4e44d3a6324dd1c99c96d149731d85f867e4248c40891895980b546cb0ce",
+  "c6.py": "b247735c48a870a73afd393b163db48e72179e8cac963dbe7953e8ea055d9cca",
+  "cct.py": "7de8033dceb39daef14a570c4be355fbe7a5c07424456dfaadb37ccc906ad65f",
+  "cli.py": "e7c272d23ad3d8e806d7a1c7d7b53aa5a9c0bdcf2efacaff0b84968b69885170",
+  "figures.py": "f67e3b472417cc77feeb2d897f4ba344044fd3403690d8b698c1b9bf39a585f3",
+  "g12a.py": "13940cb98ace350f151306605d5dd5bac444ae7052072ff8732ac11e868fdecb",
+  "g12a_analysis.py": "1b1a99ae00e8c6905fcad02fcb20432e97e6646659e81be4d4b02799b891f0db",
+  "g12a_bootcheck.py": "d6d1d87773dce907296626e924611ab4e58ab8992afc9c6cd8c763c8bf283ea5",
+  "g12a_figure.py": "b6b9d9732d584644e18f73c352d41ebf7140012b9bf76bca5405c6de1be55eba",
+  "g12a_fwdjet.py": "19d7ac69dfb697d15ccfabcaf15d30fa3b57940cc59cd5a3c4122df6c6f3d2bd",
+  "g12a_smoke.py": "afeee505eecf178b11a1de474482c031d5e82e0b11d57768b6330fd5892a8d53",
+  "g12c_diag.py": "0e0db9f5d65e106aeaee4adfae40533ab2a6e00ad95096cea24eaebb28796f4a",
+  "mapping.py": "72050a8261992db26db6dbbbd41b60006ddc11c86c7bf86804b98a8e25a62590",
+  "models.py": "0b14f12550d68875cc88c8c7cc7e70c490c0704061be3c17c8d2d918aef571eb",
+  "package.py": "80b923ddc90a0a4d2ab8e09498ec8b98cabecfd94b8afc2f6ea8a6d490296663",
+  "production.py": "59df2c0d9b0cd44416f13a90a23be1ddb395eb659df4936585a33901e3c7e08c",
+  "resources.py": "ab201898b323e92c96c40aba49a07c4b4c87f2be4fbb05dacea0e40962855e10",
+  "runner.py": "61ab82614eaa2c9ac456a3da62089bdd3c8ed67055908390e56cfe03ef3f54c7",
+  "seeds.py": "a8b57171879f00faf0bb7cb81e3b233138c6b75f08d121c9fb392a1fac8d5298",
+  "sensitivities.py": "bb47f761f572c3280784d793e80c2e356dc6d3ab4f1c52df04250f866897c77d",
+  "trajectories.py": "773dea86d79d630c5c47843b8f8cd3ecd6529c3f9f0faa68227efd9e70f773ae",
+  "tully.py": "635ef87289f01438a55c10b3e4dfea6b22f99abf8248b3b4caa612f72639ef90",
+  "util.py": "067b986442f69c8ae82246e2ec296fb866bc1e88b660240fc0dd94fda874342f"
+ },
+ "project_root": "D:\\Paper_SNN_MQCLE\\revision_v6",
+ "raw_references": "D:\\Paper_SNN_MQCLE\\results\\raw",
+ "native_windows": true
+}

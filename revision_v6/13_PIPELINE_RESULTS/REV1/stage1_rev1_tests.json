@@ -1,0 +1,13 @@
+{
+ "utc": "2026-11-24T14:42:14Z",
+ "tests": [
+  "test_categories_and_kish",
+  "test_concatenated_batches_need_per_batch_grouping",
+  "test_dt_ci_short_paired_run",
+  "test_focused_symbol_bound",
+  "test_orbit_means_node_major_per_batch",
+  "test_streaming_moments"
+ ],
+ "failed": [],
+ "status": "PASS"
+}

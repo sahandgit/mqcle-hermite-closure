@@ -1,0 +1,22 @@
+# G13-DW smoke configuration: same code paths as production, tiny sizes, NON-INFERENTIAL (separate output directory).
+mode: smoke
+registration: 02_ALGORITHMS/G13DW_REGISTRATION.md
+registration_sha256: fb32d5b7d285c26a3d112afe0d5afb6543bb7e52454a071882684ce7dd7ed5e6
+src_sha: eac21733bcfc0c8f
+out_dir: 13_PIPELINE_RESULTS_G13DW_SMOKE
+master_seed: 20261122
+paths: {code_manifest: configs/g13dw_code_manifest.json}
+model: {M: 2000.0, w: 0.02, beta: 0.8, tau: 0.25, delta: 0.1}
+T: 100.0
+n_out: 10
+qm:
+  base: {R_factor: 2.5, n_R: 128, dt: 0.5}
+  variants: {base: {}, dt2: {dt: 0.25}, grid2: {n_R: 256}, box15: {R_factor: 3.75, n_R: 192}}
+qs:
+  base: {R_factor: 2.5, P_half: 40.0, n_R: 64, n_P: 64, dt: 0.5}
+  variants: {base: {}, fineR: {n_R: 128}, fineP: {n_P: 128}, dt2: {dt: 0.25}, gh: {n_R: 32, n_P: 32, n_out: 10}, gh_dt2: {n_R: 32, n_P: 32, dt: 0.25, n_out: 10}}
+gh: {R_factor: 2.5, P_half: 40.0, n_R: 32, n_P: 32, n_out: 10, krylov_m: 12, tol: 1.0e-10}
+pb: {units: 2, N_per_unit: 2000, dt: 0.5, blocks_per_unit: 10}
+pf: {hmax: 1.0, F_units: 2, F_N: 2000, Q_units: 2, Q_draws: 3, refine_draws: 2}
+gates: {C1: 1.0e-5, C2: 1.0e-6, C2_resid: 1.0e-10, C3_QM: 1.0e-4, C3_Q: 1.0e-3, D1: 0.05}
+resources: {workers: auto, reserve_ram_gb: 1.0, low_priority: true}

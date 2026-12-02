@@ -1,0 +1,31 @@
+{
+ "status": "PASS",
+ "utc": "2026-11-21T01:34:26Z",
+ "g12d_stage0": "PASS",
+ "registration_sha256_ok": true,
+ "registration_sha256": "c42b7914083eae4a586004899a62edeb3b3cf779c60d15be0acdcac1d2dd8e24",
+ "code_manifest": "configs\\g12f_code_manifest.json",
+ "code_mismatch": [],
+ "allow_unfrozen": false,
+ "environment": {
+  "python": "3.13.14",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "machine": "AMD64",
+  "cpu_count": 4,
+  "ram_gb": 15.74899673461914,
+  "packages": {
+   "numpy": "2.4.0",
+   "scipy": "1.16.3",
+   "sympy": "1.14.0",
+   "matplotlib": "3.10.8",
+   "yaml": "6.0.3",
+   "h5py": "3.16.0"
+  },
+  "threads_env": {
+   "OMP_NUM_THREADS": "1",
+   "OPENBLAS_NUM_THREADS": "1",
+   "MKL_NUM_THREADS": "1"
+  }
+ },
+ "native_windows": true
+}

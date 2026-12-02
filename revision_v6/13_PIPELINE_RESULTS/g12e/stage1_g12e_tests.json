@@ -1,0 +1,211 @@
+{
+ "status": "PASS",
+ "utc": "2026-11-19T21:03:01Z",
+ "code_key": "dc3bb7e893a0052e0eb5959b9a13b71c47c4108273c835a603345953937ce3d9",
+ "tests": {
+  "test_extra_false_reproduces_g12d_kernel": {
+   "status": "PASS",
+   "seconds": 1.0,
+   "details": {
+    "max_abs_diff": 0.0
+   }
+  },
+  "test_integrator_order": {
+   "status": "PASS",
+   "seconds": 12.4,
+   "details": {
+    "diffs": [
+     5.965981986211233e-08,
+     3.7098418781411624e-09,
+     2.312544600258093e-10
+    ],
+    "orders": [
+     4.007330019240806,
+     4.0038046020753075
+    ]
+   }
+  },
+  "test_pf_initial_state_and_estimators": {
+   "status": "PASS",
+   "seconds": 0.0,
+   "details": {
+    "1.25": {
+     "p1": 1.0,
+     "p2_max_abs": 0.0
+    },
+    "1.5": {
+     "p1": 1.0,
+     "p2_max_abs": 0.0
+    },
+    "2.0": {
+     "p1": 1.0,
+     "p2_max_abs": 0.0
+    }
+   }
+  },
+  "test_pf_kernel_finite_differences": {
+   "status": "PASS",
+   "seconds": 15.0,
+   "details": {
+    "n1*=1.25, s=0": {
+     "scale": 0.00014196899812961658,
+     "err_pf": 1.612894439747837e-09,
+     "err_lin_only": 0.00015198086101240354
+    },
+    "n1*=1.25, s=20": {
+     "scale": 3.411439156248463e-05,
+     "err_pf": 1.666580220042877e-09,
+     "err_lin_only": 3.465585122128176e-05
+    },
+    "n1*=2.0, s=0": {
+     "scale": 0.00025925142442443034,
+     "err_pf": 3.309698252306403e-09,
+     "err_lin_only": 0.00026969091524611577
+    },
+    "n1*=2.0, s=20": {
+     "scale": 8.761205474565223e-05,
+     "err_pf": 2.3932601018284783e-09,
+     "err_lin_only": 8.110875164568354e-05
+    }
+   }
+  },
+  "test_rhs_lean_equals_rhs": {
+   "status": "PASS",
+   "seconds": 0.0,
+   "details": {
+    "max_rel_diff": 6.8318301110099804e-18
+   }
+  },
+  "test_trace_correction_and_s0_exact": {
+   "status": "PASS",
+   "seconds": 1.1,
+   "details": {
+    "dO_trace": 0.0,
+    "pbme_trace_dev": 0.0
+   }
+  },
+  "test_symbolic_exactness_and_nonequivalence": {
+   "status": "PASS",
+   "seconds": 19.9,
+   "details": {
+    "c": "1/8",
+    "K": 4,
+    "exact": {
+     "EX|p2": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "FOC|p2": [
+      true,
+      true,
+      true,
+      true,
+      false
+     ],
+     "PF5/4|p2": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "PF3/2|p2": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "PF2|p2": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "EX|re_c12": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "FOC|re_c12": [
+      true,
+      true,
+      true,
+      true,
+      false
+     ],
+     "PF5/4|re_c12": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "PF3/2|re_c12": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "PF2|re_c12": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "EX|im_c12": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "FOC|im_c12": [
+      true,
+      true,
+      true,
+      false,
+      false
+     ],
+     "PF5/4|im_c12": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "PF3/2|im_c12": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "PF2|im_c12": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    }
+   }
+  },
+  "test_symbolic_pf_kernel_identity": {
+   "status": "PASS",
+   "seconds": 3.2,
+   "details": {
+    "identity": true,
+    "monomials": 15
+   }
+  }
+ }
+}

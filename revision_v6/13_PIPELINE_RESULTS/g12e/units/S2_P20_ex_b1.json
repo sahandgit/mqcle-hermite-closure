@@ -1,0 +1,43 @@
+{
+ "uid": "S2_P20_ex_b1",
+ "kind": "S2ex",
+ "P0": 20,
+ "times": [
+  3000.0,
+  6000.0
+ ],
+ "h": 1.0,
+ "B": 120,
+ "batch": 1,
+ "master_seed": 20261116,
+ "spawn_key": [
+  1,
+  1,
+  4,
+  1,
+  2
+ ],
+ "finite": true,
+ "code_fingerprint": "c7b928095bcc8021",
+ "rng": {
+  "master_seed": 20261116,
+  "spawn_key": [
+   1,
+   1,
+   4,
+   1,
+   2
+  ],
+  "bit_generator": "PCG64DXSM",
+  "construction": "np.random.Generator(np.random.PCG64DXSM(np.random.SeedSequence(master_seed, spawn_key=spawn_key)))"
+ },
+ "platform": "win32",
+ "python": "3.13.14",
+ "numpy": "2.4.0",
+ "seconds": 1510.16,
+ "peak_rss_mb": 272.30859375,
+ "representation": "exact density (sign-optimal)",
+ "integrator": "RK4 (two half steps per interval) + adjoint RK4; composite Simpson",
+ "npz_sha256": "5e1db90139f83b8f0548fdf2123e4f6072d7ba93f5f5a357ffbcf88c698985c4",
+ "completed_utc": "2026-11-20T04:56:48Z"
+}

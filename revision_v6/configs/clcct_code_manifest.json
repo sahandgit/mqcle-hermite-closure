@@ -1,0 +1,14 @@
+{
+ "utc": "2026-11-24T20:09:38Z",
+ "note": "G13-2D-CI Amendment A6 code manifest (S20261124-03)",
+ "files": {
+  "08_CODE/reviewer_pipeline/clcct.py": "262327dfbfc8583026ebd23d91cd59f5a6d157a22297bd19b8bae85de87849f5",
+  "08_CODE/reviewer_pipeline/clcct_cli.py": "fe303dad11a33f60fa2f478a3c5087db0ff86574b035e733e5c6d8069ac80d77",
+  "08_CODE/reviewer_pipeline/tests/test_clcct.py": "353f854f7b9341089bf0bc5cfaba7d0ac98e5d1eb6ded349658b305a4ac1164d",
+  "configs/clcct_v1.yaml": "fafaac9a1c484e263e33e2fe5edcef1180d60087e5807f5d2b86db11627f9987",
+  "configs/clcct_v1_vmtest.yaml": "1025ab1d136fcab8223efe49344adf1fa29c1bc536da70906bedb2c928273c91",
+  "run_clcct.cmd": "cd0fb0ec824d8c22588f3c6fcd7a383308b6652e4eb819733578894fe19a99c3",
+  "package_clcct.cmd": "ebd1beff0f1e506ce7292d4bf005672b19c2b4d30cb1ee2e395be49c2f38783d",
+  "README_CLCCT_WINDOWS.md": "cc896b0a3b844a2170925a6d30283e71923e033f07031b38dad2ac907ec0dbf4"
+ }
+}

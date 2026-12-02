@@ -1,0 +1,21 @@
+{
+ "th0_regenerated": true,
+ "max_abs_O_minus_units": 1.1102230246251565e-16,
+ "n_nodes": 4000,
+ "batches": 40,
+ "B": 25,
+ "uid": "SENS_A",
+ "unit": {
+  "uid": "SENS_A",
+  "kind": "SENSA"
+ },
+ "code_key": "db587e02e6e60c06",
+ "wall_s": 83.18387627601624,
+ "peak_rss_mb": 396.73046875,
+ "platform": "win32",
+ "platform_long": "Windows-11-10.0.26200-SP0",
+ "numpy": "2.4.0",
+ "nonfinite_arrays": [],
+ "npz_sha256": "5dfe6487e596e1b04ef1b7f44494ab13edd81e0dd8769f40f61a6dfc6e3a361f",
+ "completed_utc": "2026-12-01T18:57:59Z"
+}

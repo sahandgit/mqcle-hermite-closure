@@ -1,0 +1,1921 @@
+{
+ "inputs": {
+  "rev4_json": {
+   "path": "REV4_CI_DENSE/results_rev4_ci_dense.json",
+   "sha256": "da5969e84ad149075ef269a00996fa853fd2f8409caf2aa524e2ebb10203e3fd",
+   "provenance": "REV4-CI-DENSE (registered 2026-12-02): G13 PF and PQ units re-run with output every 11 a.u. to t = 495"
+  },
+  "rev4_table": {
+   "path": "REV4_CI_DENSE/table_rev4_ci_dense.csv",
+   "sha256": "bb241ac6d851672d20c89cdd048f5e989bdd5d257d794dd6b2d5f07e2336d99a",
+   "provenance": "REV4-CI-DENSE analysis (rev4_ci_dense_analysis.py)"
+  },
+  "rev4_cond_json": {
+   "path": "REV4_CI_DENSE/results_rev4_ci_cond.json",
+   "sha256": "647a389f0c13c23f891a6ea50da9cc7c1c4361e709bc571e93974c14a449178a",
+   "provenance": "REV4-CI-DENSE part 2: conditional estimator at 418-484 (rev4_ci_cond_analysis.py)"
+  },
+  "rev4_cond_table": {
+   "path": "REV4_CI_DENSE/table_rev4_ci_cond.csv",
+   "sha256": "bfac6c84bf0ae9e04da73fb6d501861260aeeaecc2c54b3d1cdb47fb15d92aef",
+   "provenance": "REV4-CI-DENSE part 2: estimates"
+  },
+  "g12g": {
+   "path": "g12g/results_g12g.json",
+   "sha256": "ae925fc062087baa06d747f3701301a660a5df701825f8079475177cab06d42a",
+   "provenance": "G12-G (amendments A1, A2), package G12G_results_win32_20261122T131531Z.zip edceccb2cc34459c"
+  },
+  "a51_methods": {
+   "path": "G13_2DCI_A5_1/table_methods_vs_qcle_a51.csv",
+   "sha256": "8caeb43c9dc0d67728b111c9821819bd2e1867571bb41a5edb9d438f5305c7aa",
+   "provenance": "G13-2D-CI amendment A5.1, package results_g13x1.zip 6b8904dcce7831cb"
+  },
+  "a51": {
+   "path": "G13_2DCI_A5_1/results_g13x1.json",
+   "sha256": "dad0715a2b40774c627726f87f0a3c3d3038d570f2aea99293e45749eec4a6e4",
+   "provenance": "G13-2D-CI amendment A5.1, package results_g13x1.zip 6b8904dcce7831cb"
+  },
+  "rev2": {
+   "path": "REV2/results_rev2.json",
+   "sha256": "f67ae89cd1911061b56a85f245a8fb9e52bb7581718cd2e751d2f24c713ca365",
+   "provenance": "REV2, package results_rev2.zip 5c33953e778c4aa7"
+  },
+  "rev3": {
+   "path": "REV3/results_rev3.json",
+   "sha256": "0dff51f8ac085d357e61aa0e22bbb946e3daab061d3f08ad5edbaf69d7564f48",
+   "provenance": "REV3, package results_rev3.zip 86ebf31011aaf8fc"
+  },
+  "g13": {
+   "path": "G13_2DCI_v1/results_g13ci.json",
+   "sha256": "792d80a5adfd7cc5ae6457fe64688f86eea491169bfb381dceb65d32626ef3e0",
+   "provenance": "G13-2D-CI v1 (hash recorded in the A5.1 configuration)"
+  },
+  "g13cfg": {
+   "path": "configs/g13ci_v1.yaml",
+   "sha256": "65b9c1ca93fc4d8aa26354bdffb150ac17c1653deed0ce618951fbab9ab6b0f6",
+   "provenance": "G13-2D-CI configuration (hash recorded in the A5.1 configuration)"
+  },
+  "a51_qcle_qm": {
+   "path": "G13_2DCI_A5_1/table_qcle_vs_qm_saved_grid.csv",
+   "sha256": "89df586509b374514789869cb222d5007403123e2597653d4f3a299500d4164b",
+   "provenance": "G13-2D-CI amendment A5.1, package results_g13x1.zip 6b8904dcce7831cb"
+  },
+  "cost": {
+   "path": "REV1/COST/cost_pipeline_units.csv",
+   "sha256": "8df043cd2bb039a59882ddb9311f209c6d31ae54d79e3510337a17e4927bbd95",
+   "provenance": "REV1, package results_rev1.zip 5f19254ca6e981ea"
+  },
+  "foc": {
+   "path": "REV1/FOC/focused_vs_qcle.json",
+   "sha256": "f82a428e1d133708f8033203094909f38e1e331ea73a4a1aaad5c715adcc0e7c",
+   "provenance": "REV1, package results_rev1.zip 5f19254ca6e981ea"
+  },
+  "a6": {
+   "path": "G13_2DCI_A6/results_clcct.json",
+   "sha256": "61fabe564b98d2a26a740bc890c6aa567987c4edbb71a2834e77cdefd370da3e",
+   "provenance": "G13-2D-CI amendment A6, package results_clcct.zip 4d56f3fb7cf04b00"
+  },
+  "dtp20": {
+   "path": "REV1/DT_P20/dt_tully_P20.json",
+   "sha256": "2db9ef04d8948293d12824cb279cdbe7643f092b310d9d372d58d7e84e3c285e",
+   "provenance": "REV1, package results_rev1.zip 5f19254ca6e981ea"
+  },
+  "dtci": {
+   "path": "REV1/DT_CI/dt_ci.json",
+   "sha256": "0f5b7f44f3763cdcd3c013b2d8adb1d88b502c19eb172f7721b57c408e830922",
+   "provenance": "REV1, package results_rev1.zip 5f19254ca6e981ea"
+  },
+  "a4": {
+   "path": "REV1/A4/results_g13ci_A4.json",
+   "sha256": "d77458f3df02bdb448d5497e1ec80f3139b9a5d5648be3236d2f0e015d28cb3b",
+   "provenance": "REV1, package results_rev1.zip 5f19254ca6e981ea"
+  }
+ },
+ "macros": {
+  "revEps": {
+   "value": "0.005",
+   "source": "g12g:constants.eps",
+   "note": "accuracy tolerance of the A/B/U categories (same value registered for the CI)"
+  },
+  "revTullyCells": {
+   "value": "24",
+   "source": "g12g:single_algorithm.summary.p2",
+   "note": ""
+  },
+  "revTullyMaePBME": {
+   "value": "0.021",
+   "source": "g12g:single_algorithm.summary.p2",
+   "note": "paper's projected PBME vs QCLE"
+  },
+  "revTullyMaeCCT": {
+   "value": "0.0026",
+   "source": "g12g:single_algorithm.summary.p2",
+   "note": "PF-CCT vs QCLE"
+  },
+  "revTullyMaxCCT": {
+   "value": "0.015",
+   "source": "g12g:single_algorithm.summary.p2",
+   "note": ""
+  },
+  "revTullyBetter": {
+   "value": "18",
+   "source": "g12g:single_algorithm.summary.p2",
+   "note": "significantly better than the paper's PBME"
+  },
+  "revTullyNotWorse": {
+   "value": "24",
+   "source": "g12g:single_algorithm.summary.p2",
+   "note": "not significantly worse"
+  },
+  "revTullyCatA": {
+   "value": "17",
+   "source": "g12g:single_algorithm.summary.p2",
+   "note": "eps = 0.005, z = 1.96"
+  },
+  "revTullyCatB": {
+   "value": "4",
+   "source": "g12g:single_algorithm.summary.p2",
+   "note": "eps = 0.005, z = 1.96"
+  },
+  "revTullyCatU": {
+   "value": "3",
+   "source": "g12g:single_algorithm.summary.p2",
+   "note": "eps = 0.005, z = 1.96"
+  },
+  "revCIwindowT": {
+   "value": "440",
+   "source": "a51_methods: reference R_448, obs p2/re/im, t in (121, 440] at PF-CCT (A4) analysis times",
+   "note": ""
+  },
+  "revCIcells": {
+   "value": "60",
+   "source": "a51_methods: reference R_448, obs p2/re/im, t in (121, 440] at PF-CCT (A4) analysis times",
+   "note": ""
+  },
+  "revCIPBMECatA": {
+   "value": "8",
+   "source": "a51_methods: reference R_448, obs p2/re/im, t in (121, 440] at PF-CCT (A4) analysis times",
+   "note": ""
+  },
+  "revCIPBMECatB": {
+   "value": "46",
+   "source": "a51_methods: reference R_448, obs p2/re/im, t in (121, 440] at PF-CCT (A4) analysis times",
+   "note": ""
+  },
+  "revCIPBMECatU": {
+   "value": "6",
+   "source": "a51_methods: reference R_448, obs p2/re/im, t in (121, 440] at PF-CCT (A4) analysis times",
+   "note": ""
+  },
+  "revCIPBMECatX": {
+   "value": "0",
+   "source": "a51_methods: reference R_448, obs p2/re/im, t in (121, 440] at PF-CCT (A4) analysis times",
+   "note": ""
+  },
+  "revCIPFPBMECatA": {
+   "value": "18",
+   "source": "a51_methods: reference R_448, obs p2/re/im, t in (121, 440] at PF-CCT (A4) analysis times",
+   "note": ""
+  },
+  "revCIPFPBMECatB": {
+   "value": "36",
+   "source": "a51_methods: reference R_448, obs p2/re/im, t in (121, 440] at PF-CCT (A4) analysis times",
+   "note": ""
+  },
+  "revCIPFPBMECatU": {
+   "value": "6",
+   "source": "a51_methods: reference R_448, obs p2/re/im, t in (121, 440] at PF-CCT (A4) analysis times",
+   "note": ""
+  },
+  "revCIPFPBMECatX": {
+   "value": "0",
+   "source": "a51_methods: reference R_448, obs p2/re/im, t in (121, 440] at PF-CCT (A4) analysis times",
+   "note": ""
+  },
+  "revCICCTCatA": {
+   "value": "40",
+   "source": "a51_methods: reference R_448, obs p2/re/im, t in (121, 440] at PF-CCT (A4) analysis times",
+   "note": ""
+  },
+  "revCICCTCatB": {
+   "value": "0",
+   "source": "a51_methods: reference R_448, obs p2/re/im, t in (121, 440] at PF-CCT (A4) analysis times",
+   "note": ""
+  },
+  "revCICCTCatU": {
+   "value": "17",
+   "source": "a51_methods: reference R_448, obs p2/re/im, t in (121, 440] at PF-CCT (A4) analysis times",
+   "note": ""
+  },
+  "revCICCTCatX": {
+   "value": "3",
+   "source": "a51_methods: reference R_448, obs p2/re/im, t in (121, 440] at PF-CCT (A4) analysis times",
+   "note": ""
+  },
+  "revCIcctAsixAtWindowU": {
+   "value": "3",
+   "source": "a51_methods: reference R_448, obs p2/re/im, t in (121, 440] at PF-CCT (A4) analysis times",
+   "note": "A6 PF-CCT at t = 440: categories U"
+  },
+  "revCIqcleQmMax": {
+   "value": "0.055",
+   "source": "a51:A5_1.D1",
+   "note": "max |R448 - QM|, right-well population"
+  },
+  "revCIqcleQmT": {
+   "value": "638",
+   "source": "a51:A5_1.D1",
+   "note": ""
+  },
+  "revCIqcleWindow": {
+   "value": "880",
+   "source": "a51:A5_1.t_c_448",
+   "note": ""
+  },
+  "revLambdaB": {
+   "value": "0.0141",
+   "source": "rev2:H.x_proxy.lambda_b",
+   "note": ""
+  },
+  "revInvLambdaB": {
+   "value": "70.7",
+   "source": "rev2:H.x_proxy.inv_lambda_b",
+   "note": ""
+  },
+  "revHorizonValid": {
+   "value": "6.2",
+   "source": "lambda_b * 440",
+   "note": "last time at which first-order PF-CCT agrees with the QCLE"
+  },
+  "revHorizonFail": {
+   "value": "7.8",
+   "source": "lambda_b * 550",
+   "note": "first time with a certified PF-CCT failure (A6, Re rho12)"
+  },
+  "revTullyLblI": {
+   "value": "13",
+   "source": "g12g:single_algorithm.summary.p2.labels_vs_pf_pbme",
+   "note": ""
+  },
+  "revTullyLblE": {
+   "value": "8",
+   "source": "g12g:single_algorithm.summary.p2.labels_vs_pf_pbme",
+   "note": ""
+  },
+  "revTullyLblU": {
+   "value": "1",
+   "source": "g12g:single_algorithm.summary.p2.labels_vs_pf_pbme",
+   "note": ""
+  },
+  "revTullyLblW": {
+   "value": "1",
+   "source": "g12g:single_algorithm.summary.p2.labels_vs_pf_pbme",
+   "note": ""
+  },
+  "revTullyLblX": {
+   "value": "1",
+   "source": "g12g:single_algorithm.summary.p2.labels_vs_pf_pbme",
+   "note": ""
+  },
+  "revTullySpreadPBME": {
+   "value": "0.0080",
+   "source": "g12g:single_algorithm.summary",
+   "note": "mean |PF - exact density|, P0 >= 30, PBME"
+  },
+  "revTullySpreadCCT": {
+   "value": "0.0016",
+   "source": "g12g:single_algorithm.summary",
+   "note": "same for CCT"
+  },
+  "revTullyMaeReCCT": {
+   "value": "0.0032",
+   "source": "g12g:single_algorithm.summary.re_c12",
+   "note": ""
+  },
+  "revTullyMaxReCCT": {
+   "value": "0.038",
+   "source": "g12g:single_algorithm.summary.re_c12",
+   "note": ""
+  },
+  "revTullyReCatA": {
+   "value": "17",
+   "source": "g12g:single_algorithm.summary.re_c12",
+   "note": ""
+  },
+  "revTullyReCatB": {
+   "value": "0",
+   "source": "g12g:single_algorithm.summary.re_c12",
+   "note": ""
+  },
+  "revTullyReCatU": {
+   "value": "7",
+   "source": "g12g:single_algorithm.summary.re_c12",
+   "note": ""
+  },
+  "revTullyMaeRePBME": {
+   "value": "0.0058",
+   "source": "g12g:single_algorithm.summary.re_c12",
+   "note": ""
+  },
+  "revTullyBetterRe": {
+   "value": "9",
+   "source": "g12g:single_algorithm.summary.re_c12",
+   "note": ""
+  },
+  "revTullyMaeImCCT": {
+   "value": "0.0020",
+   "source": "g12g:single_algorithm.summary.im_c12",
+   "note": ""
+  },
+  "revTullyMaxImCCT": {
+   "value": "0.018",
+   "source": "g12g:single_algorithm.summary.im_c12",
+   "note": ""
+  },
+  "revTullyImCatA": {
+   "value": "18",
+   "source": "g12g:single_algorithm.summary.im_c12",
+   "note": ""
+  },
+  "revTullyImCatB": {
+   "value": "0",
+   "source": "g12g:single_algorithm.summary.im_c12",
+   "note": ""
+  },
+  "revTullyImCatU": {
+   "value": "6",
+   "source": "g12g:single_algorithm.summary.im_c12",
+   "note": ""
+  },
+  "revTullyMaeImPBME": {
+   "value": "0.0027",
+   "source": "g12g:single_algorithm.summary.im_c12",
+   "note": ""
+  },
+  "revTullyBetterIm": {
+   "value": "8",
+   "source": "g12g:single_algorithm.summary.im_c12",
+   "note": ""
+  },
+  "revTullyMaeUpCCT": {
+   "value": "0.0028",
+   "source": "g12g:single_algorithm.summary.p_up",
+   "note": ""
+  },
+  "revTullyMaxUpCCT": {
+   "value": "0.015",
+   "source": "g12g:single_algorithm.summary.p_up",
+   "note": ""
+  },
+  "revTullyUpCatA": {
+   "value": "17",
+   "source": "g12g:single_algorithm.summary.p_up",
+   "note": ""
+  },
+  "revTullyUpCatB": {
+   "value": "6",
+   "source": "g12g:single_algorithm.summary.p_up",
+   "note": ""
+  },
+  "revTullyUpCatU": {
+   "value": "1",
+   "source": "g12g:single_algorithm.summary.p_up",
+   "note": ""
+  },
+  "revTullyMaeUpPBME": {
+   "value": "0.022",
+   "source": "foc:mae.e_paper_pbme.adiab_upper",
+   "note": "paper's PBME, upper adiabatic population, same 24 cells"
+  },
+  "revTullyFailCells": {
+   "value": "$P_0=10$ at $t=3000$; $P_0=20$ at $t=1800$ and $3000$; $P_0=30$ at $t=2000$",
+   "source": "g12g rows, category B (p2)",
+   "note": ""
+  },
+  "revTullyUnresCells": {
+   "value": "$P_0=10$ at $t=3600$ and $6000$; $P_0=30$ at $t=1200$",
+   "source": "g12g rows, category U (p2)",
+   "note": ""
+  },
+  "revTullyWcell": {
+   "value": "$P_0=30$, $t=1200$",
+   "source": "g12g rows, label W",
+   "note": ""
+  },
+  "revTullyWpf": {
+   "value": "-0.0031",
+   "source": "g12g rows, label W: PF-PBME error",
+   "note": ""
+  },
+  "revTullyWcct": {
+   "value": "-0.0057",
+   "source": "g12g rows, label W: PF-CCT error",
+   "note": ""
+  },
+  "revTullyRepZmax": {
+   "value": "1.3",
+   "source": "g12g rows P10/P20: max |registered - replication| / combined SE",
+   "note": ""
+  },
+  "revTullyFlagged": {
+   "value": "11",
+   "source": "g12g interpretation.D3_table",
+   "note": ""
+  },
+  "revTullyFlaggedA": {
+   "value": "0",
+   "source": "g12g interpretation.D3_table",
+   "note": ""
+  },
+  "revTullyUnflaggedBU": {
+   "value": "5",
+   "source": "g12g interpretation.D3_table",
+   "note": ""
+  },
+  "revTullyAllCells": {
+   "value": "60",
+   "source": "g12g cells",
+   "note": ""
+  },
+  "revTullyUnflaggedPzero": {
+   "value": "30",
+   "source": "g12g cells: momenta of unflagged B/U cells",
+   "note": ""
+  },
+  "revTullyOrbitsMin": {
+   "value": "1000",
+   "source": "g12g cells N_draws",
+   "note": ""
+  },
+  "revTullyOrbitsMax": {
+   "value": "2400",
+   "source": "g12g cells N_draws",
+   "note": ""
+  },
+  "revTullyPfN": {
+   "value": "10^6",
+   "source": "G12-G design: 10 units x 100000 forward PF-PBME trajectories per momentum",
+   "note": ""
+  },
+  "revCIM": {
+   "value": "2000",
+   "source": "g13cfg:model.M",
+   "note": ""
+  },
+  "revCIomegax": {
+   "value": "0.02",
+   "source": "g13cfg:model.wx",
+   "note": ""
+  },
+  "revCIVb": {
+   "value": "0.04",
+   "source": "bw*wx",
+   "note": ""
+  },
+  "revCIa": {
+   "value": "0.632",
+   "source": "derived",
+   "note": ""
+  },
+  "revCIbeta": {
+   "value": "0.25",
+   "source": "derived",
+   "note": ""
+  },
+  "revCIomegay": {
+   "value": "0.01",
+   "source": "ry*wx",
+   "note": ""
+  },
+  "revCIkappa": {
+   "value": "0.0158",
+   "source": "tau*wx/a",
+   "note": ""
+  },
+  "revCIlambda": {
+   "value": "0.0164",
+   "source": "LZ design rule; equals REV3 meta",
+   "note": ""
+  },
+  "revCIRxzero": {
+   "value": "-0.651",
+   "source": "rev3 SENS meta x0",
+   "note": ""
+  },
+  "revCIPxzero": {
+   "value": "19.96",
+   "source": "rev3 SENS meta Px0",
+   "note": ""
+  },
+  "revCIEfactor": {
+   "value": "2.5",
+   "source": "rev3 SENS meta E/Vb",
+   "note": ""
+  },
+  "revCIT": {
+   "value": "1100",
+   "source": "g13cfg:T",
+   "note": ""
+  },
+  "revCIqmGrid": {
+   "value": "256\\times128",
+   "source": "g13cfg:qm.base",
+   "note": ""
+  },
+  "revCIqmDt": {
+   "value": "0.25",
+   "source": "g13cfg:qm.base",
+   "note": ""
+  },
+  "revCIqcleGrid": {
+   "value": "448\\times24\\times336\\times24",
+   "source": "A5.1 unit QX_448",
+   "note": ""
+  },
+  "revCIqcleDt": {
+   "value": "1",
+   "source": "A5.1 unit QX_448",
+   "note": ""
+  },
+  "revCIghGrid": {
+   "value": "96\\times40\\times64\\times40",
+   "source": "g13cfg:gh.base",
+   "note": ""
+  },
+  "revCIghT": {
+   "value": "330",
+   "source": "g13cfg:gh.base",
+   "note": ""
+  },
+  "revCIpbN": {
+   "value": "1.2\\times10^6",
+   "source": "g13cfg:pb",
+   "note": ""
+  },
+  "revCIpbDt": {
+   "value": "0.5",
+   "source": "g13cfg:pb",
+   "note": ""
+  },
+  "revCIpfN": {
+   "value": "10^{6}",
+   "source": "g13cfg:pf",
+   "note": ""
+  },
+  "revCIorbits": {
+   "value": "1000",
+   "source": "g13cfg:pq",
+   "note": ""
+  },
+  "revCIuQM": {
+   "value": "3\\times10^{-6}",
+   "source": "g13:gates.C3a.u_QM_max",
+   "note": ""
+  },
+  "revCIghQcleMax": {
+   "value": "1.3\\times10^{-4}",
+   "source": "g13:gates.C2.max_abs (largest of p2, re, im, up)",
+   "note": ""
+  },
+  "revCIghQcleT": {
+   "value": "330",
+   "source": "g13:gates.C2.t_max",
+   "note": ""
+  },
+  "revCIuWindow": {
+   "value": "0.005",
+   "source": "a51:A5_1.u_448_max_in_window",
+   "note": ""
+  },
+  "revCIlineFirst": {
+   "value": "242",
+   "source": "a51_methods A6 times",
+   "note": ""
+  },
+  "revCIlineLast": {
+   "value": "550",
+   "source": "a51_methods A6 times",
+   "note": ""
+  },
+  "revCIlineN": {
+   "value": "seven",
+   "source": "a51_methods A6 times",
+   "note": ""
+  },
+  "revCIaSixPtwoE": {
+   "value": "-0.0156",
+   "source": "a51_methods A6 t=550 p2",
+   "note": ""
+  },
+  "revCIaSixPtwoS": {
+   "value": "0.0064",
+   "source": "a51_methods A6 t=550 p2",
+   "note": ""
+  },
+  "revCIaSixPtwoCat": {
+   "value": "U",
+   "source": "a51_methods A6 t=550 p2",
+   "note": ""
+  },
+  "revCIaSixReE": {
+   "value": "-0.0165",
+   "source": "a51_methods A6 t=550 re",
+   "note": ""
+  },
+  "revCIaSixReS": {
+   "value": "0.0037",
+   "source": "a51_methods A6 t=550 re",
+   "note": ""
+  },
+  "revCIaSixReCat": {
+   "value": "B",
+   "source": "a51_methods A6 t=550 re",
+   "note": ""
+  },
+  "revCIaSixImE": {
+   "value": "-0.0000",
+   "source": "a51_methods A6 t=550 im",
+   "note": ""
+  },
+  "revCIaSixImS": {
+   "value": "0.0052",
+   "source": "a51_methods A6 t=550 im",
+   "note": ""
+  },
+  "revCIaSixImCat": {
+   "value": "U",
+   "source": "a51_methods A6 t=550 im",
+   "note": ""
+  },
+  "revCIaSixMaxE": {
+   "value": "0.0030",
+   "source": "a51_methods A6 t=440 max |e|",
+   "note": ""
+  },
+  "revCIaSixMaxZ": {
+   "value": "1.3",
+   "source": "a51_methods A6 t=440 max |e|/se",
+   "note": ""
+  },
+  "revCIqqA": {
+   "value": "190",
+   "source": "a51_qcle_qm categories",
+   "note": ""
+  },
+  "revCIqqB": {
+   "value": "104",
+   "source": "a51_qcle_qm categories",
+   "note": ""
+  },
+  "revCIqqU": {
+   "value": "26",
+   "source": "a51_qcle_qm categories",
+   "note": ""
+  },
+  "revCIqqFirstBIm": {
+   "value": "176",
+   "source": "a51_qcle_qm first B for im",
+   "note": ""
+  },
+  "revCIqqFirstBRe": {
+   "value": "253",
+   "source": "a51_qcle_qm first B for re",
+   "note": ""
+  },
+  "revCIqqFirstBPtwo": {
+   "value": "550",
+   "source": "a51_qcle_qm first B for p2",
+   "note": ""
+  },
+  "revCIqqMaxRe": {
+   "value": "0.028",
+   "source": "a51:A5_1.D1.max_abs_gap.re",
+   "note": ""
+  },
+  "revCIqqMaxIm": {
+   "value": "0.029",
+   "source": "a51:A5_1.D1.max_abs_gap.im",
+   "note": ""
+  },
+  "revCIqqMaxPtwo": {
+   "value": "0.018",
+   "source": "a51:A5_1.D1.max_abs_gap.p2",
+   "note": ""
+  },
+  "revCIqqMaxUp": {
+   "value": "0.012",
+   "source": "a51:A5_1.D1.max_abs_gap.up",
+   "note": ""
+  },
+  "revCInegOneX": {
+   "value": "0.0061",
+   "source": "rev2:P.qcle.N1_x.max",
+   "note": ""
+  },
+  "revCInegOneXT": {
+   "value": "781",
+   "source": "rev2:P.qcle.N1_x.t_max",
+   "note": ""
+  },
+  "revCInegOneXRes": {
+   "value": "yes",
+   "source": "rev2:P.qcle.N1_x.resolved_at_max",
+   "note": ""
+  },
+  "revCInegOneXFirst": {
+   "value": "253",
+   "source": "rev2:P.qcle.N1_x.first_resolved_t",
+   "note": ""
+  },
+  "revCInegTwoX": {
+   "value": "0.0045",
+   "source": "rev2:P.qcle.N2_x.max",
+   "note": ""
+  },
+  "revCInegTwoXT": {
+   "value": "869",
+   "source": "rev2:P.qcle.N2_x.t_max",
+   "note": ""
+  },
+  "revCInegTwoXRes": {
+   "value": "yes",
+   "source": "rev2:P.qcle.N2_x.resolved_at_max",
+   "note": ""
+  },
+  "revCInegTwoXFirst": {
+   "value": "319",
+   "source": "rev2:P.qcle.N2_x.first_resolved_t",
+   "note": ""
+  },
+  "revCInegOnePx": {
+   "value": "0.0082",
+   "source": "rev2:P.qcle.N1_Px.max",
+   "note": ""
+  },
+  "revCInegOnePxT": {
+   "value": "649",
+   "source": "rev2:P.qcle.N1_Px.t_max",
+   "note": ""
+  },
+  "revCInegOnePxRes": {
+   "value": "no",
+   "source": "rev2:P.qcle.N1_Px.resolved_at_max",
+   "note": ""
+  },
+  "revCInegOnePxFirst": {
+   "value": "286",
+   "source": "rev2:P.qcle.N1_Px.first_resolved_t",
+   "note": ""
+  },
+  "revCInegTwoPx": {
+   "value": "0.0061",
+   "source": "rev2:P.qcle.N2_Px.max",
+   "note": ""
+  },
+  "revCInegTwoPxT": {
+   "value": "792",
+   "source": "rev2:P.qcle.N2_Px.t_max",
+   "note": ""
+  },
+  "revCInegTwoPxRes": {
+   "value": "yes",
+   "source": "rev2:P.qcle.N2_Px.resolved_at_max",
+   "note": ""
+  },
+  "revCInegTwoPxFirst": {
+   "value": "396",
+   "source": "rev2:P.qcle.N2_Px.first_resolved_t",
+   "note": ""
+  },
+  "revCIboundPtwoReduced": {
+   "value": "29",
+   "source": "rev2:L.per_obs.p2",
+   "note": ""
+  },
+  "revCIboundPtwoIncreased": {
+   "value": "0",
+   "source": "rev2:L.per_obs.p2",
+   "note": ""
+  },
+  "revCIboundPtwoInconclusive": {
+   "value": "1",
+   "source": "rev2:L.per_obs.p2",
+   "note": ""
+  },
+  "revCIboundPtwoNegligible": {
+   "value": "0",
+   "source": "rev2:L.per_obs.p2",
+   "note": ""
+  },
+  "revCIboundReReduced": {
+   "value": "24",
+   "source": "rev2:L.per_obs.re",
+   "note": ""
+  },
+  "revCIboundReIncreased": {
+   "value": "3",
+   "source": "rev2:L.per_obs.re",
+   "note": ""
+  },
+  "revCIboundReInconclusive": {
+   "value": "2",
+   "source": "rev2:L.per_obs.re",
+   "note": ""
+  },
+  "revCIboundReNegligible": {
+   "value": "1",
+   "source": "rev2:L.per_obs.re",
+   "note": ""
+  },
+  "revCIboundImReduced": {
+   "value": "24",
+   "source": "rev2:L.per_obs.im",
+   "note": ""
+  },
+  "revCIboundImIncreased": {
+   "value": "4",
+   "source": "rev2:L.per_obs.im",
+   "note": ""
+  },
+  "revCIboundImInconclusive": {
+   "value": "2",
+   "source": "rev2:L.per_obs.im",
+   "note": ""
+  },
+  "revCIboundImNegligible": {
+   "value": "0",
+   "source": "rev2:L.per_obs.im",
+   "note": ""
+  },
+  "revCIboundN": {
+   "value": "30",
+   "source": "rev2:L.per_obs.p2.n_A4_certified_times",
+   "note": ""
+  },
+  "revLeanRatioA": {
+   "value": "1.09",
+   "source": "rev2:H.lean t=330",
+   "note": ""
+  },
+  "revLeanRatioB": {
+   "value": "0.95",
+   "source": "rev2:H.lean t=440",
+   "note": ""
+  },
+  "revLeanRatioC": {
+   "value": "0.76",
+   "source": "rev2:H.lean t=550",
+   "note": ""
+  },
+  "revLeanRatioD": {
+   "value": "-0.79",
+   "source": "rev2:H.lean t=660",
+   "note": ""
+  },
+  "revLeanRate": {
+   "value": "0.0282",
+   "source": "rev2:H.lean.growth_rate",
+   "note": ""
+  },
+  "revTwoLambdaB": {
+   "value": "0.0283",
+   "source": "rev2:H.lean.two_lambda_b",
+   "note": ""
+  },
+  "revSensDWRate": {
+   "value": "0.0276",
+   "source": "rev3:D_sens.B.DW.rate_EJ3_220_660",
+   "note": ""
+  },
+  "revSensPBRate": {
+   "value": "0.0271",
+   "source": "rev3:D_sens.B.DW_PBME.rate_EJ3_220_660",
+   "note": ""
+  },
+  "revSensShiftRate": {
+   "value": "0.0271",
+   "source": "rev3:D_sens.B.DWshift.rate_EJ3_220_660",
+   "note": ""
+  },
+  "revSensZeroRate": {
+   "value": "0.0256",
+   "source": "rev3:D_sens.B.DW0.rate_EJ3_220_660",
+   "note": ""
+  },
+  "revSensHoxRate": {
+   "value": "0.0033",
+   "source": "rev3:D_sens.B.HOX.rate_EJ3_220_660",
+   "note": ""
+  },
+  "revCostQMh": {
+   "value": "0.062",
+   "source": "cost:G13 QM wall_h",
+   "note": ""
+  },
+  "revCostQMGB": {
+   "value": "0.1",
+   "source": "cost:G13 QM peak_rss_mb",
+   "note": ""
+  },
+  "revCostQSh": {
+   "value": "8.5",
+   "source": "cost:G13 QS wall_h",
+   "note": ""
+  },
+  "revCostQSGB": {
+   "value": "5.4",
+   "source": "cost:G13 QS peak_rss_mb",
+   "note": ""
+  },
+  "revCostGHh": {
+   "value": "23",
+   "source": "cost:G13 GH wall_h",
+   "note": ""
+  },
+  "revCostGHGB": {
+   "value": "5",
+   "source": "cost:G13 GH peak_rss_mb",
+   "note": ""
+  },
+  "revCostPBh": {
+   "value": "1.5",
+   "source": "cost:G13 PB wall_h",
+   "note": ""
+  },
+  "revCostPBGB": {
+   "value": "0.28",
+   "source": "cost:G13 PB peak_rss_mb",
+   "note": ""
+  },
+  "revCostPFh": {
+   "value": "0.26",
+   "source": "cost:G13 PF wall_h",
+   "note": ""
+  },
+  "revCostPFGB": {
+   "value": "0.24",
+   "source": "cost:G13 PF peak_rss_mb",
+   "note": ""
+  },
+  "revCostPQh": {
+   "value": "3.3",
+   "source": "cost:G13 PQ wall_h",
+   "note": ""
+  },
+  "revCostPQGB": {
+   "value": "0.12",
+   "source": "cost:G13 PQ peak_rss_mb",
+   "note": ""
+  },
+  "revCostQXh": {
+   "value": "29",
+   "source": "a51:units.QX_448.wall_s",
+   "note": ""
+  },
+  "revCostASixh": {
+   "value": "14",
+   "source": "a6:units wall_s summed",
+   "note": ""
+  },
+  "revCostASixGB": {
+   "value": "0.15",
+   "source": "a6:units peak_rss_mb max",
+   "note": ""
+  },
+  "revCostQXGB": {
+   "value": "5.4",
+   "source": "a51:units.QX_448.peak_rss_mb",
+   "note": ""
+  },
+  "revUrefTen": {
+   "value": "2.7\\times10^{-5}",
+   "source": "rev3:CE_qref[10].u_ref",
+   "note": ""
+  },
+  "revUrefTwenty": {
+   "value": "1.3\\times10^{-6}",
+   "source": "rev3:CE_qref[20].u_ref",
+   "note": ""
+  },
+  "revUrefThirty": {
+   "value": "2.8\\times10^{-6}",
+   "source": "rev3:CE_qref[30].u_ref",
+   "note": ""
+  },
+  "revUrefForty": {
+   "value": "6.3\\times10^{-6}",
+   "source": "rev3:CE_qref[40].u_ref",
+   "note": ""
+  },
+  "revUrefSeventy": {
+   "value": "1.2\\times10^{-5}",
+   "source": "rev3:CE_qref[70].u_ref",
+   "note": ""
+  },
+  "revUrefOneHundred": {
+   "value": "1.6\\times10^{-5}",
+   "source": "rev3:CE_qref[100].u_ref",
+   "note": ""
+  },
+  "revRkTenBR": {
+   "value": "5.9\\times10^{-4}",
+   "source": "rev3:CE_qref[10].rk4_values",
+   "note": ""
+  },
+  "revRkTenBP": {
+   "value": "5.2\\times10^{-4}",
+   "source": "rev3:CE_qref[10].rk4_values",
+   "note": ""
+  },
+  "revRkTenEnergy": {
+   "value": "5.8\\times10^{-4}",
+   "source": "rev3:CE_qref[10].rk4_values",
+   "note": ""
+  },
+  "revRkTenSpatial": {
+   "value": "1.3\\times10^{-3}",
+   "source": "rev3:CE_qref[10].rk4_values",
+   "note": ""
+  },
+  "revRkTenAgree": {
+   "value": "4.4\\times10^{-5}",
+   "source": "rev3:CE_qref[10].rk4_values",
+   "note": ""
+  },
+  "revStrangTenBR": {
+   "value": "1.1\\times10^{-5}",
+   "source": "rev3:CE_qref[10]",
+   "note": ""
+  },
+  "revStrangTenBP": {
+   "value": "1.6\\times10^{-5}",
+   "source": "rev3:CE_qref[10]",
+   "note": ""
+  },
+  "revRkHundredOrder": {
+   "value": "0.64",
+   "source": "rev3:CE_qref[100].rk4_values",
+   "note": ""
+  },
+  "revRkHundredBmax": {
+   "value": "3\\times10^{-15}",
+   "source": "rev3:CE_qref[100].rk4_values",
+   "note": ""
+  },
+  "revPbTenConeRatio": {
+   "value": "0.133",
+   "source": "rev3:A_p10.C1.rho22.ratio_at_T",
+   "note": ""
+  },
+  "revPbTenConeD": {
+   "value": "9.1\\times10^{-6}",
+   "source": "rev3:A_p10.C1",
+   "note": ""
+  },
+  "revPbTenConeSe": {
+   "value": "1.8\\times10^{-5}",
+   "source": "rev3:A_p10.C1",
+   "note": ""
+  },
+  "revPbTenConeSEprod": {
+   "value": "3.4\\times10^{-4}",
+   "source": "rev3:A_p10.C1",
+   "note": ""
+  },
+  "revPbTenConeFrac": {
+   "value": "95",
+   "source": "rev3:A_p10.C1 frac_t_pass (percent)",
+   "note": ""
+  },
+  "revPbTenCtwoRatio": {
+   "value": "0.035",
+   "source": "rev3:A_p10.C2.rho22.max_ratio",
+   "note": ""
+  },
+  "revPbTenCtwoB": {
+   "value": "1.2\\times10^{-5}",
+   "source": "rev3:A_p10.C2.rho22.max_B",
+   "note": ""
+  },
+  "revPbDtThirtyRatio": {
+   "value": "0.0002",
+   "source": "rev3:B_dtc[30].ratio_max",
+   "note": ""
+  },
+  "revPbDtThirtyD": {
+   "value": "5.6\\times10^{-8}",
+   "source": "rev3:B_dtc[30]",
+   "note": ""
+  },
+  "revPbDtFortyRatio": {
+   "value": "0.0059",
+   "source": "rev3:B_dtc[40].ratio_max",
+   "note": ""
+  },
+  "revPbDtFortyD": {
+   "value": "4.1\\times10^{-6}",
+   "source": "rev3:B_dtc[40]",
+   "note": ""
+  },
+  "revPbDtSeventyRatio": {
+   "value": "0.0117",
+   "source": "rev3:B_dtc[70].ratio_max",
+   "note": ""
+  },
+  "revPbDtSeventyD": {
+   "value": "8.7\\times10^{-6}",
+   "source": "rev3:B_dtc[70]",
+   "note": ""
+  },
+  "revPbDtOneHundredRatio": {
+   "value": "0.0098",
+   "source": "rev3:B_dtc[100].ratio_max",
+   "note": ""
+  },
+  "revPbDtOneHundredD": {
+   "value": "9.7\\times10^{-6}",
+   "source": "rev3:B_dtc[100]",
+   "note": ""
+  },
+  "revPbDtTwentyRatio": {
+   "value": "0.0019",
+   "source": "dtp20:ratio_max",
+   "note": ""
+  },
+  "revPbDtTwentyD": {
+   "value": "7.5\\times10^{-7}",
+   "source": "dtp20:abs_diff_rho11_rho22",
+   "note": ""
+  },
+  "revCIpbDtRatio": {
+   "value": "0.042",
+   "source": "dtci:ratio_max (largest over p2, re, im, up)",
+   "note": ""
+  },
+  "revCIrefineMax": {
+   "value": "2\\times10^{-8}",
+   "source": "a4:h_refine.max_certified",
+   "note": ""
+  },
+  "revCIrefineAll": {
+   "value": "69",
+   "source": "a4:h_refine.max_all",
+   "note": ""
+  },
+  "revTullyRefineMax": {
+   "value": "2\\times10^{-6}",
+   "source": "g12g:refine max |mean dO_h - dO_h/2| over 240 cells",
+   "note": ""
+  },
+  "revCIghCtwoPtwo": {
+   "value": "1.0\\times10^{-5}",
+   "source": "g13:gates.C2.max_abs.p2",
+   "note": ""
+  },
+  "revCIghCtwoRe": {
+   "value": "7.5\\times10^{-5}",
+   "source": "g13:gates.C2.max_abs.re",
+   "note": ""
+  },
+  "revCIghCtwoIm": {
+   "value": "5.8\\times10^{-5}",
+   "source": "g13:gates.C2.max_abs.im",
+   "note": ""
+  },
+  "revCIghCtwoUp": {
+   "value": "1.3\\times10^{-4}",
+   "source": "g13:gates.C2.max_abs.up",
+   "note": ""
+  },
+  "revCIgateY": {
+   "value": "1.6\\times10^{-4}",
+   "source": "a51:gate_Y.g_y",
+   "note": ""
+  },
+  "revCIgateYlimit": {
+   "value": "1\\times10^{-3}",
+   "source": "a51:gate_Y.limit",
+   "note": ""
+  },
+  "revCIqmNegWigner": {
+   "value": "0.41",
+   "source": "rev2:P.qm.N1_xPx.max",
+   "note": ""
+  },
+  "revCIqcleNegWigner": {
+   "value": "0.36",
+   "source": "rev2:P.qcle.N1_xPx.max",
+   "note": ""
+  },
+  "revCIaSixDraws": {
+   "value": "48",
+   "source": "a6:L_draws",
+   "note": ""
+  },
+  "revCIaSixNv": {
+   "value": "60",
+   "source": "a6:nv",
+   "note": ""
+  },
+  "revLeanKoneControl": {
+   "value": "7",
+   "source": "rev2:H.k1_control.max_abs_rel_diff_eps_min (percent)",
+   "note": ""
+  },
+  "revTullyMarginMin": {
+   "value": "1.1\\times10^{-3}",
+   "source": "g12g single_algorithm p2: smallest distance of an A or B cell from its category boundary",
+   "note": ""
+  },
+  "revUrefMax": {
+   "value": "2.7\\times10^{-5}",
+   "source": "rev3:CE_qref max u_ref",
+   "note": ""
+  },
+  "revCIuWinPtwo": {
+   "value": "2.5\\times10^{-3}",
+   "source": "a51:A5_1.u_448_max_in_window.p2",
+   "note": ""
+  },
+  "revCIdiffTwoFiveSixPtwo": {
+   "value": "2.2\\times10^{-3}",
+   "source": "a51:A5_1.diff_448_256_max.p2",
+   "note": ""
+  },
+  "revCIdiffThreeTwentyPtwo": {
+   "value": "1.1\\times10^{-3}",
+   "source": "a51:A5_1.diff_448_320_max.p2",
+   "note": ""
+  },
+  "revCIuWinRe": {
+   "value": "3.0\\times10^{-3}",
+   "source": "a51:A5_1.u_448_max_in_window.re",
+   "note": ""
+  },
+  "revCIdiffTwoFiveSixRe": {
+   "value": "2.8\\times10^{-3}",
+   "source": "a51:A5_1.diff_448_256_max.re",
+   "note": ""
+  },
+  "revCIdiffThreeTwentyRe": {
+   "value": "2.0\\times10^{-3}",
+   "source": "a51:A5_1.diff_448_320_max.re",
+   "note": ""
+  },
+  "revCIuWinIm": {
+   "value": "4.6\\times10^{-3}",
+   "source": "a51:A5_1.u_448_max_in_window.im",
+   "note": ""
+  },
+  "revCIdiffTwoFiveSixIm": {
+   "value": "4.0\\times10^{-3}",
+   "source": "a51:A5_1.diff_448_256_max.im",
+   "note": ""
+  },
+  "revCIdiffThreeTwentyIm": {
+   "value": "3.0\\times10^{-3}",
+   "source": "a51:A5_1.diff_448_320_max.im",
+   "note": ""
+  },
+  "revCIuWinUp": {
+   "value": "2.8\\times10^{-3}",
+   "source": "a51:A5_1.u_448_max_in_window.up",
+   "note": ""
+  },
+  "revCIdiffTwoFiveSixUp": {
+   "value": "5.1\\times10^{-3}",
+   "source": "a51:A5_1.diff_448_256_max.up",
+   "note": ""
+  },
+  "revCIdiffThreeTwentyUp": {
+   "value": "2.4\\times10^{-3}",
+   "source": "a51:A5_1.diff_448_320_max.up",
+   "note": ""
+  },
+  "revCIuWinRight": {
+   "value": "4.3\\times10^{-3}",
+   "source": "a51:A5_1.u_448_max_in_window.right",
+   "note": ""
+  },
+  "revCIdiffTwoFiveSixRight": {
+   "value": "6.4\\times10^{-3}",
+   "source": "a51:A5_1.diff_448_256_max.right",
+   "note": ""
+  },
+  "revCIdiffThreeTwentyRight": {
+   "value": "3.6\\times10^{-3}",
+   "source": "a51:A5_1.diff_448_320_max.right",
+   "note": ""
+  },
+  "revCIfirstExceedIm": {
+   "value": "891",
+   "source": "a51:A5_1.u_448_first_exceed.im",
+   "note": ""
+  },
+  "revCIsentPxFine": {
+   "value": "3.3\\times10^{-3}",
+   "source": "a51:A5_1.sentinels_max_all.QX_448.bPx",
+   "note": ""
+  },
+  "revCIsentXFine": {
+   "value": "3.1\\times10^{-3}",
+   "source": "a51:A5_1.sentinels_max_all.QX_448.bx",
+   "note": ""
+  },
+  "revCIextN": {
+   "value": "400",
+   "source": "a51:A5_1.consistency_with_R_ext",
+   "note": ""
+  },
+  "revCIthreeMaxUp": {
+   "value": "2.0\\times10^{-4}",
+   "source": "a51:A5_1.consistency_with_A3_on_0_121.up",
+   "note": ""
+  },
+  "revCIthreeMaxOther": {
+   "value": "3\\times10^{-5}",
+   "source": "a51:A5_1.consistency_with_A3_on_0_121 (p2, re, im, right)",
+   "note": ""
+  },
+  "revCItrace": {
+   "value": "9\\times10^{-14}",
+   "source": "a51:A5_1.trace_drift_max.QX_448",
+   "note": ""
+  },
+  "revCIbaseWindow": {
+   "value": "121",
+   "source": "g13:gates.C3b.t_c",
+   "note": ""
+  },
+  "revCIbaseU": {
+   "value": "2.9\\times10^{-5}",
+   "source": "g13:gates.C3b.u_Q_max_in_window (largest)",
+   "note": ""
+  },
+  "revCIghGridChange": {
+   "value": "2.4\\times10^{-5}",
+   "source": "g13:gates.GH_grid_change_in_window (largest)",
+   "note": ""
+  },
+  "revCIghSentinel": {
+   "value": "2.0\\times10^{-2}",
+   "source": "g13:gates.C0_GH_base.sentinel_max",
+   "note": ""
+  },
+  "revCIqmNorm": {
+   "value": "1\\times10^{-12}",
+   "source": "g13:gates.C0_QM.norm_drift",
+   "note": ""
+  },
+  "revCIqmBmass": {
+   "value": "9\\times10^{-13}",
+   "source": "g13:gates.C0_QM.bmass",
+   "note": ""
+  },
+  "revCIvtwoDy": {
+   "value": "0.92",
+   "source": "g13:gates.V2D_QM_base.max_dy12_over_sigma_y",
+   "note": ""
+  },
+  "revCIvtwoDE": {
+   "value": "0.67",
+   "source": "g13:gates.V2D_QM_base.max_dEy_over_wy",
+   "note": ""
+  },
+  "revCIghRight": {
+   "value": "1.1\\times10^{-4}",
+   "source": "g13:gates.C2.max_abs.right",
+   "note": ""
+  },
+  "revCIlzV": {
+   "value": "7.7\\times10^{-3}",
+   "source": "derived: v=(2 eps V/M)^(1/2) from g13cfg model",
+   "note": ""
+  },
+  "revCIsigmaY": {
+   "value": "0.1581",
+   "source": "derived: sigma_y=(2 M omega_y)^(-1/2)",
+   "note": ""
+  },
+  "revCIlzP": {
+   "value": "1/2",
+   "source": "g13ci_model.CIParams design rule exp(-pi lam^2 y0^2/(v kappa)) = 1/2 (checked above)",
+   "note": ""
+  },
+  "revCItau": {
+   "value": "0.5",
+   "source": "g13cfg:model.tau (kappa a = tau hbar omega_x)",
+   "note": ""
+  },
+  "revCIaSixQmA": {
+   "value": "9",
+   "source": "a6:categories_vs_QM",
+   "note": ""
+  },
+  "revCIaSixQmB": {
+   "value": "3",
+   "source": "a6:categories_vs_QM",
+   "note": ""
+  },
+  "revCIaSixQmU": {
+   "value": "9",
+   "source": "a6:categories_vs_QM",
+   "note": ""
+  },
+  "revCIaSixPfQmA": {
+   "value": "9",
+   "source": "a6:categories_vs_QM_pfpbme",
+   "note": ""
+  },
+  "revCIaSixPfQmB": {
+   "value": "11",
+   "source": "a6:categories_vs_QM_pfpbme",
+   "note": ""
+  },
+  "revCIaSixPfQmU": {
+   "value": "1",
+   "source": "a6:categories_vs_QM_pfpbme",
+   "note": ""
+  },
+  "revCIaSixCells": {
+   "value": "21",
+   "source": "a6:categories_vs_QM total",
+   "note": ""
+  },
+  "revExTailTenMin": {
+   "value": "0.08",
+   "source": "transcribed: 14_AUDIT/CCT_MECHANISM/REPORT.md v2 aaa80895 (Hill index of |w dO_p2|; top-trajectory share of the second moment at P0=10, t=6000)",
+   "note": "TRANSCRIBED"
+  },
+  "revExTailTenMax": {
+   "value": "1.24",
+   "source": "transcribed: 14_AUDIT/CCT_MECHANISM/REPORT.md v2 aaa80895 (Hill index of |w dO_p2|; top-trajectory share of the second moment at P0=10, t=6000)",
+   "note": "TRANSCRIBED"
+  },
+  "revExTailTwenty": {
+   "value": "1.01",
+   "source": "transcribed: 14_AUDIT/CCT_MECHANISM/REPORT.md v2 aaa80895 (Hill index of |w dO_p2|; top-trajectory share of the second moment at P0=10, t=6000)",
+   "note": "TRANSCRIBED"
+  },
+  "revExTailPassMin": {
+   "value": "2.2",
+   "source": "transcribed: 14_AUDIT/CCT_MECHANISM/REPORT.md v2 aaa80895 (Hill index of |w dO_p2|; top-trajectory share of the second moment at P0=10, t=6000)",
+   "note": "TRANSCRIBED"
+  },
+  "revExTopShare": {
+   "value": "99.8",
+   "source": "transcribed: 14_AUDIT/CCT_MECHANISM/REPORT.md v2 aaa80895 (Hill index of |w dO_p2|; top-trajectory share of the second moment at P0=10, t=6000)",
+   "note": "TRANSCRIBED"
+  },
+  "revTullyTailPass": {
+   "value": "23",
+   "source": "g12g cells: delta_tail.pass at the 24 registered cells",
+   "note": ""
+  },
+  "revTullyTailFailCell": {
+   "value": "$P_0=40$, $t=600$",
+   "source": "g12g cells: delta_tail.pass False",
+   "note": ""
+  },
+  "revTullyTailFailShare": {
+   "value": "0.27",
+   "source": "g12g cells: delta_tail.L1 of the failing cell",
+   "note": ""
+  },
+  "revTullyTailFailCorr": {
+   "value": "1\\times10^{-5}",
+   "source": "g12g rows: |eC - eP| of the failing cell",
+   "note": ""
+  },
+  "revTullyFlaggedCells": {
+   "value": "$P_0=10$ at $t=3000$, $3600$, $4200$, $4800$, $5400$, $6000$; $P_0=20$ at $t=1800$, $2100$, $2400$, $2700$, $3000$",
+   "source": "g12g cells with flag True",
+   "note": ""
+  },
+  "revTullyUnflaggedCells": {
+   "value": "$P_0=30$ at $t=1200$, $1400$, $1600$, $1800$, $2000$",
+   "source": "g12g cells not flagged with accuracy B or U",
+   "note": ""
+  },
+  "revTullySrcEF": {
+   "value": "8",
+   "source": "g12g rows p2 by source (earlier registered calculations at P0=10, 20)",
+   "note": ""
+  },
+  "revCIdOne": {
+   "value": "0.0504",
+   "source": "a51:A5_1.D1.max_gap_minus_u",
+   "note": ""
+  },
+  "revCIdOneT": {
+   "value": "638",
+   "source": "a51:A5_1.D1.argmax.t",
+   "note": ""
+  },
+  "revCIaSixQcleA": {
+   "value": "13",
+   "source": "a51:A5_1.methods['PF-CCT (A6)']",
+   "note": ""
+  },
+  "revCIaSixQcleB": {
+   "value": "1",
+   "source": "a51:A5_1.methods['PF-CCT (A6)']",
+   "note": ""
+  },
+  "revCIaSixQcleU": {
+   "value": "7",
+   "source": "a51:A5_1.methods['PF-CCT (A6)']",
+   "note": ""
+  },
+  "revCIaSixQcleX": {
+   "value": "0",
+   "source": "a51:A5_1.methods['PF-CCT (A6)']",
+   "note": ""
+  },
+  "revTabPfTen": {
+   "value": "$-$0.02412(9)",
+   "source": "27_DAC P10 pf_cct.csv t=T: PF-PBME rho22",
+   "note": ""
+  },
+  "revTabCctTen": {
+   "value": "0.0175(17)",
+   "source": "27_DAC P10 pf_cct.csv t=T: PF-CCT rho22",
+   "note": ""
+  },
+  "revTabEPfTen": {
+   "value": "4.113(9)\\times10^{-2}",
+   "source": "|PF-PBME - QCLE(GH)| at T, P10",
+   "note": ""
+  },
+  "revTabECctTen": {
+   "value": "0.5(17)\\times10^{-3}",
+   "source": "|PF-CCT - QCLE(GH)| at T, P10",
+   "note": ""
+  },
+  "revTabPfTwenty": {
+   "value": "0.03322(12)",
+   "source": "27_DAC P20 pf_cct.csv t=T: PF-PBME rho22",
+   "note": ""
+  },
+  "revTabCctTwenty": {
+   "value": "0.0512(3)",
+   "source": "27_DAC P20 pf_cct.csv t=T: PF-CCT rho22",
+   "note": ""
+  },
+  "revTabEPfTwenty": {
+   "value": "2.977(12)\\times10^{-2}",
+   "source": "|PF-PBME - QCLE(GH)| at T, P20",
+   "note": ""
+  },
+  "revTabECctTwenty": {
+   "value": "1.18(3)\\times10^{-2}",
+   "source": "|PF-CCT - QCLE(GH)| at T, P20",
+   "note": ""
+  },
+  "revTabPfThirty": {
+   "value": "0.6305(3)",
+   "source": "27_DAC P30 pf_cct.csv t=T: PF-PBME rho22",
+   "note": ""
+  },
+  "revTabCctThirty": {
+   "value": "0.6344(3)",
+   "source": "27_DAC P30 pf_cct.csv t=T: PF-CCT rho22",
+   "note": ""
+  },
+  "revTabEPfThirty": {
+   "value": "1.08(3)\\times10^{-2}",
+   "source": "|PF-PBME - QCLE(GH)| at T, P30",
+   "note": ""
+  },
+  "revTabECctThirty": {
+   "value": "6.9(3)\\times10^{-3}",
+   "source": "|PF-CCT - QCLE(GH)| at T, P30",
+   "note": ""
+  },
+  "revTabPfForty": {
+   "value": "0.3022(3)",
+   "source": "27_DAC P40 pf_cct.csv t=T: PF-PBME rho22",
+   "note": ""
+  },
+  "revTabCctForty": {
+   "value": "0.3000(3)",
+   "source": "27_DAC P40 pf_cct.csv t=T: PF-CCT rho22",
+   "note": ""
+  },
+  "revTabEPfForty": {
+   "value": "2.7(3)\\times10^{-3}",
+   "source": "|PF-PBME - QCLE(GH)| at T, P40",
+   "note": ""
+  },
+  "revTabECctForty": {
+   "value": "4(3)\\times10^{-4}",
+   "source": "|PF-CCT - QCLE(GH)| at T, P40",
+   "note": ""
+  },
+  "revTabPfSeventy": {
+   "value": "0.4275(4)",
+   "source": "27_DAC P70 pf_cct.csv t=T: PF-PBME rho22",
+   "note": ""
+  },
+  "revTabCctSeventy": {
+   "value": "0.4334(4)",
+   "source": "27_DAC P70 pf_cct.csv t=T: PF-CCT rho22",
+   "note": ""
+  },
+  "revTabEPfSeventy": {
+   "value": "5.6(4)\\times10^{-3}",
+   "source": "|PF-PBME - QCLE(GH)| at T, P70",
+   "note": ""
+  },
+  "revTabECctSeventy": {
+   "value": "2(4)\\times10^{-4}",
+   "source": "|PF-CCT - QCLE(GH)| at T, P70",
+   "note": ""
+  },
+  "revTabPfOneHundred": {
+   "value": "0.8504(2)",
+   "source": "27_DAC P100 pf_cct.csv t=T: PF-PBME rho22",
+   "note": ""
+  },
+  "revTabCctOneHundred": {
+   "value": "0.8516(3)",
+   "source": "27_DAC P100 pf_cct.csv t=T: PF-CCT rho22",
+   "note": ""
+  },
+  "revTabEPfOneHundred": {
+   "value": "1.4(2)\\times10^{-3}",
+   "source": "|PF-PBME - QCLE(GH)| at T, P100",
+   "note": ""
+  },
+  "revTabECctOneHundred": {
+   "value": "2(3)\\times10^{-4}",
+   "source": "|PF-CCT - QCLE(GH)| at T, P100",
+   "note": ""
+  },
+  "revSumDacMaePBME": {
+   "value": "20.6",
+   "source": "g12g rows/cells: MAE of rho22 error, 24 registered cells, PBME",
+   "note": ""
+  },
+  "revSumDacMaxPBME": {
+   "value": "104.7",
+   "source": "g12g rows/cells: max |error|, PBME",
+   "note": ""
+  },
+  "revSumDacCatPBME": {
+   "value": "7/12/5",
+   "source": "categories A/B/U (eps 0.005, z 1.96, u = u_Q), PBME",
+   "note": ""
+  },
+  "revSumDacAPBME": {
+   "value": "7",
+   "source": "number of accurate estimates (A), PBME",
+   "note": ""
+  },
+  "revSumCiMaePBME": {
+   "value": "15.0",
+   "source": "a51_methods: MAE over the 57 cells where PF-CCT is assessed, PBME",
+   "note": ""
+  },
+  "revSumCiMaxPBME": {
+   "value": "32.3",
+   "source": "a51_methods: max |e| over the same cells, PBME",
+   "note": ""
+  },
+  "revSumCiCatPBME": {
+   "value": "8/46/6/0",
+   "source": "a51_methods categories A/B/U/X, 60 cells, PBME",
+   "note": ""
+  },
+  "revSumDacMaePFPBME": {
+   "value": "7.4",
+   "source": "g12g rows/cells: MAE of rho22 error, 24 registered cells, PF-PBME",
+   "note": ""
+  },
+  "revSumDacMaxPFPBME": {
+   "value": "41.1",
+   "source": "g12g rows/cells: max |error|, PF-PBME",
+   "note": ""
+  },
+  "revSumDacCatPFPBME": {
+   "value": "14/8/2",
+   "source": "categories A/B/U (eps 0.005, z 1.96, u = u_Q), PF-PBME",
+   "note": ""
+  },
+  "revSumDacAPFPBME": {
+   "value": "14",
+   "source": "number of accurate estimates (A), PF-PBME",
+   "note": ""
+  },
+  "revSumCiMaePFPBME": {
+   "value": "7.1",
+   "source": "a51_methods: MAE over the 57 cells where PF-CCT is assessed, PF-PBME",
+   "note": ""
+  },
+  "revSumCiMaxPFPBME": {
+   "value": "16.6",
+   "source": "a51_methods: max |e| over the same cells, PF-PBME",
+   "note": ""
+  },
+  "revSumCiCatPFPBME": {
+   "value": "18/36/6/0",
+   "source": "a51_methods categories A/B/U/X, 60 cells, PF-PBME",
+   "note": ""
+  },
+  "revSumDacMaeCCT": {
+   "value": "2.6",
+   "source": "g12g rows/cells: MAE of rho22 error, 24 registered cells, PF-CCT",
+   "note": ""
+  },
+  "revSumDacMaxCCT": {
+   "value": "14.8",
+   "source": "g12g rows/cells: max |error|, PF-CCT",
+   "note": ""
+  },
+  "revSumDacCatCCT": {
+   "value": "17/4/3",
+   "source": "categories A/B/U (eps 0.005, z 1.96, u = u_Q), PF-CCT",
+   "note": ""
+  },
+  "revSumDacACCT": {
+   "value": "17",
+   "source": "number of accurate estimates (A), PF-CCT",
+   "note": ""
+  },
+  "revSumCiMaeCCT": {
+   "value": "1.8",
+   "source": "a51_methods: MAE over the 57 cells where PF-CCT is assessed, PF-CCT",
+   "note": ""
+  },
+  "revSumCiMaxCCT": {
+   "value": "9.9",
+   "source": "a51_methods: max |e| over the same cells, PF-CCT",
+   "note": ""
+  },
+  "revSumCiCatCCT": {
+   "value": "40/0/17/3",
+   "source": "a51_methods categories A/B/U/X, 60 cells, PF-CCT",
+   "note": ""
+  },
+  "revSumCiAssessed": {
+   "value": "57",
+   "source": "a51_methods: PF-CCT cells with n_eff >= 20 in (121, 440]",
+   "note": ""
+  },
+  "revDenseRepro": {
+   "value": "2\\times10^{-16}",
+   "source": "REV4 vs A4 at shared times: max |delta value| (PF-PBME 93 cells, PF-CCT 6 cells)",
+   "note": ""
+  },
+  "revDenseNcells": {
+   "value": "99",
+   "source": "REV4 vs A4: number of shared (time, observable) cells compared",
+   "note": ""
+  },
+  "revCIorbitCertLast": {
+   "value": "374",
+   "source": "REV4: orbit estimates certified without interruption up to this time for all three observables {'p2': 396.0, 're': 374.0, 'im': 374.0}",
+   "note": ""
+  },
+  "revCIorbitCertLastMax": {
+   "value": "396",
+   "source": "REV4: the same for the observable certified longest",
+   "note": ""
+  },
+  "revDenseCctCert": {
+   "value": "14",
+   "source": "REV4: certified PF-CCT orbit estimates with 330 < t <= 495 (three observables)",
+   "note": ""
+  },
+  "revDenseCctA": {
+   "value": "0",
+   "source": "REV4: certified new PF-CCT estimates in category A vs R_448",
+   "note": ""
+  },
+  "revDenseCctB": {
+   "value": "0",
+   "source": "REV4: certified new PF-CCT estimates in category B vs R_448",
+   "note": ""
+  },
+  "revDenseCctU": {
+   "value": "14",
+   "source": "REV4: certified new PF-CCT estimates in category U vs R_448",
+   "note": ""
+  },
+  "revDensePfN": {
+   "value": "15",
+   "source": "REV4: new PF-PBME output times in (330, 495]",
+   "note": ""
+  },
+  "revCondDraws": {
+   "value": "24",
+   "source": "REV4 part 2: lines (draws) of units CL_b00..05",
+   "note": ""
+  },
+  "revCondLineDiff": {
+   "value": "6\\times10^{-8}",
+   "source": "REV4 part 2: max |F_line(440) - registered F_line(440)| over the 96 lines and 3 observables",
+   "note": ""
+  },
+  "revCondZ": {
+   "value": "1.2",
+   "source": "REV4 part 2: max |6-unit - registered 12-unit| / combined se at t = 440",
+   "note": ""
+  },
+  "revCondCells": {
+   "value": "9",
+   "source": "REV4 part 2: new combinations (t = 418, 462, 484; three observables)",
+   "note": ""
+  },
+  "revCondA": {
+   "value": "0",
+   "source": "REV4 part 2: new conditional estimates in category A vs R_448",
+   "note": ""
+  },
+  "revCondB": {
+   "value": "0",
+   "source": "REV4 part 2: new conditional estimates in category B vs R_448",
+   "note": ""
+  },
+  "revCondU": {
+   "value": "9",
+   "source": "REV4 part 2: new conditional estimates in category U vs R_448",
+   "note": ""
+  },
+  "revCondEmax": {
+   "value": "8.9",
+   "source": "REV4 part 2: largest |error| (units 1e-3) of the new conditional estimates vs R_448",
+   "note": ""
+  },
+  "revCondSeMax": {
+   "value": "4.8",
+   "source": "REV4 part 2: largest standard error (units 1e-3) of the new conditional estimates",
+   "note": ""
+  },
+  "revPbmeHoursMax": {
+   "value": "13",
+   "source": "results/raw/11_pbme_projected_P*.json wall_time_s",
+   "note": ""
+  },
+  "revCIrightMax": {
+   "value": "0.92",
+   "source": "PQM_base: max right-well population, t <= 500",
+   "note": ""
+  },
+  "revCIrightMaxT": {
+   "value": "209",
+   "source": "PQM_base: time of that maximum",
+   "note": ""
+  },
+  "revCIrightMin": {
+   "value": "0.15",
+   "source": "PQM_base: min right-well population after the maximum, t <= 500",
+   "note": ""
+  },
+  "revCIrightMinT": {
+   "value": "451",
+   "source": "PQM_base",
+   "note": ""
+  },
+  "revCIpTwoMax": {
+   "value": "0.50",
+   "source": "PQM_base: max population of diabatic state 2, t <= 500",
+   "note": ""
+  },
+  "revCIpTwoMaxT": {
+   "value": "330",
+   "source": "PQM_base",
+   "note": ""
+  },
+  "revCInegOneXFourForty": {
+   "value": "2\\times10^{-3}",
+   "source": "PQX_320: negative weight of the state-1 R_x marginal at t = 440",
+   "note": ""
+  },
+  "revMethodAll": {
+   "value": "240",
+   "source": "27_DAC pf_cct.csv: all (P0, t, observable) points, t > 0",
+   "note": ""
+  },
+  "revMethodNeed": {
+   "value": "33",
+   "source": "points where |QCLE - PF-PBME| > 2 eps",
+   "note": ""
+  },
+  "revMethodToward": {
+   "value": "33",
+   "source": "of those, points where PF-CCT is closer to the QCLE than PF-PBME",
+   "note": ""
+  },
+  "revMethodMaxNeed": {
+   "value": "0.049",
+   "source": "largest |QCLE - PF-PBME| over all DAC points (Fig. method c)",
+   "note": ""
+  },
+  "revTableTenCheck": {
+   "value": "1",
+   "source": "Table II at P0=10 reproduced by REV3 A_p10.final[0.125].cv to the printed precision",
+   "note": ""
+  }
+ }
+}

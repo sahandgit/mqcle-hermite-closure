@@ -1,0 +1,138 @@
+[22:01:32] REV3: config configs/rev3.yaml, output 13_PIPELINE_RESULTS/REV3
+[22:01:42] stage 0 PASS: Windows-11-10.0.26200-SP0, RAM available 3.38 GB (psutil), disk free 340 GB, code key db587e02e6e60c06
+[22:01:42]   test_rev3.test_constants_and_registry: PASS (0.1 s) {"n_units": 41, "seeds": [20260819, 20261820, 20262821, 20263822, 20264823, 20265824], "T": 6000.0}
+[22:01:50]   test_rev3.test_driver_reproduces_script11_and_20: PASS (8.0 s) {"projected_max_abs_diff": 0.0, "focused": {"populations_vs_11": 5.517808432387028e-14, "populations_vs_20": 5.517808432387028e-14, "adiabatic_vs_20": 2.220446049250313e-15, "coherence_re_vs_20": 6.938893903907228e-17, "coherence_im_vs_20": 4.85722573273506e-17, "times": 0.0}}
+[22:01:56]   test_rev3.test_tangent_map: PASS (5.9 s) {"rhs_vs_rhs_lean": 0.0, "jdot_vs_fd_rel": 4.333004051549355e-10, "logJ_h_vs_h2": 4.949137322185493e-09, "pq_b00_O": 1.1102230246251565e-16, "seam_shift_nuclear_force_unchanged": 0.0}
+[22:02:01]   test_rev3.test_qref_archived: PASS (4.7 s) {"10": {"u_ref": 2.7021708013921645e-05, "strang_minus_gh_rho22": 1.0521251736506088e-07}, "20": {"u_ref": 1.316967584767679e-06, "strang_minus_gh_rho22": 9.581438404626663e-07}, "30": {"u_ref": 2.7910112224816753e-06, "strang_minus_gh_rho22": 9.575517866400318e-07}, "40": {"u_ref": 6.28565927617405
+[22:02:06]   test_rev3.test_dtc_11c_smoke: PASS (4.9 s) {"ratio_max": 0.011208947612133265, "abs_diff": [8.336145435838133e-06, 8.336145445528298e-06]}
+[22:02:28]   test_rev3.test_dtc_paired_matches_11c: PASS (22.2 s) {"max_abs_diff": 0.0, "p70_final_time": 857.5}
+[22:02:28]   test_rev3.test_reproduction_fields_on_archive: PASS (0.0 s) {"n_fields": 22}
+[22:02:28]   test_rev3.test_analysis_synthetic: PASS (0.0 s) {"d_true": 4.6875e-05, "max_B": 1.5625000000000004e-05, "n_paired_rows": 390}
+[22:02:28] stage 1 PASS: 8/8 self-tests
+[22:02:28]   PJ10_d0125_c0    PJ10  est   5.33 h, peak 0.80 GB
+[22:02:28]   PJ10_d0125_c1    PJ10  est   5.33 h, peak 0.80 GB
+[22:02:28]   PJ10_d0125_c2    PJ10  est   5.33 h, peak 0.80 GB
+[22:02:28]   PJ10_d0125_c3    PJ10  est   5.33 h, peak 0.80 GB
+[22:02:28]   PJ10_d0125_c4    PJ10  est   5.33 h, peak 0.80 GB
+[22:02:28]   PJ10_d0125_c5    PJ10  est   5.33 h, peak 0.80 GB
+[22:02:28]   PJ10_d025_c0     PJ10  est   2.67 h, peak 0.80 GB
+[22:02:28]   PJ10_d025_c1     PJ10  est   2.67 h, peak 0.80 GB
+[22:02:28]   PJ10_d025_c2     PJ10  est   2.67 h, peak 0.80 GB
+[22:02:28]   PJ10_d025_c3     PJ10  est   2.67 h, peak 0.80 GB
+[22:02:28]   PJ10_d025_c4     PJ10  est   2.67 h, peak 0.80 GB
+[22:02:28]   PJ10_d025_c5     PJ10  est   2.67 h, peak 0.80 GB
+[22:02:28]   PJ10_d050_c0     PJ10  est   1.33 h, peak 0.80 GB
+[22:02:28]   PJ10_d050_c1     PJ10  est   1.33 h, peak 0.80 GB
+[22:02:28]   PJ10_d050_c2     PJ10  est   1.33 h, peak 0.80 GB
+[22:02:28]   PJ10_d050_c3     PJ10  est   1.33 h, peak 0.80 GB
+[22:02:28]   PJ10_d050_c4     PJ10  est   1.33 h, peak 0.80 GB
+[22:02:28]   PJ10_d050_c5     PJ10  est   1.33 h, peak 0.80 GB
+[22:02:28]   FO10_d0125_s0    FO10  est   1.33 h, peak 0.50 GB
+[22:02:28]   FO10_d0125_s1    FO10  est   1.33 h, peak 0.50 GB
+[22:02:28]   FO10_d0125_s2    FO10  est   1.33 h, peak 0.50 GB
+[22:02:28]   FO10_d0125_s3    FO10  est   1.33 h, peak 0.50 GB
+[22:02:28]   FO10_d025_s0     FO10  est   0.67 h, peak 0.50 GB
+[22:02:28]   FO10_d025_s1     FO10  est   0.67 h, peak 0.50 GB
+[22:02:28]   FO10_d025_s2     FO10  est   0.67 h, peak 0.50 GB
+[22:02:28]   FO10_d025_s3     FO10  est   0.67 h, peak 0.50 GB
+[22:02:28]   FO10_d050_s0     FO10  est   0.33 h, peak 0.50 GB
+[22:02:28]   FO10_d050_s1     FO10  est   0.33 h, peak 0.50 GB
+[22:02:28]   FO10_d050_s2     FO10  est   0.33 h, peak 0.50 GB
+[22:02:28]   FO10_d050_s3     FO10  est   0.33 h, peak 0.50 GB
+[22:02:28]   SENS_B_DW        SENSB est   0.30 h, peak 2.20 GB
+[22:02:28]   SENS_B_DW_PBME   SENSB est   0.25 h, peak 1.40 GB
+[22:02:28]   SENS_B_DWshift   SENSB est   0.25 h, peak 1.40 GB
+[22:02:28]   SENS_B_DW0       SENSB est   0.25 h, peak 1.40 GB
+[22:02:28]   SENS_B_HOX       SENSB est   0.25 h, peak 1.40 GB
+[22:02:28]   DTC_P30          DTC   est   0.13 h, peak 0.40 GB
+[22:02:28]   DTC_P40          DTC   est   0.10 h, peak 0.40 GB
+[22:02:28]   SENS_A           SENSA est   0.10 h, peak 1.20 GB
+[22:02:28]   DTC_P70          DTC   est   0.06 h, peak 0.40 GB
+[22:02:28]   DTC_P100         DTC   est   0.04 h, peak 0.40 GB
+[22:02:28]   QREF             QREF  est   0.01 h, peak 0.40 GB
+[22:02:28]   total 67.1 CPU-h on 4 slots: about 16.8 h
+[22:02:28] [slot 1/4] start PJ10_d0125_c0: est 5.33 h, peak 0.80 GB; available 4.39 GB (psutil), in flight 0.0 GB
+[22:02:28] [slot 2/4] start PJ10_d0125_c1: est 5.33 h, peak 0.80 GB; available 4.39 GB (psutil), in flight 0.8 GB
+[22:02:28] [slot 3/4] start PJ10_d0125_c2: est 5.33 h, peak 0.80 GB; available 4.39 GB (psutil), in flight 1.6 GB
+[22:02:28] [slot 4/4] start PJ10_d0125_c3: est 5.33 h, peak 0.80 GB; available 4.38 GB (psutil), in flight 2.4 GB
+[03:08:49] done PJ10_d0125_c1: 18381 s, peak 583 MB (est 819 MB)
+[03:08:54] [slot 4/4] start PJ10_d0125_c4: est 5.33 h, peak 0.80 GB; available 4.81 GB (psutil), in flight 2.4 GB
+[03:09:10] done PJ10_d0125_c0: 18401 s, peak 582 MB (est 819 MB)
+[03:09:15] [slot 4/4] start PJ10_d0125_c5: est 5.33 h, peak 0.80 GB; available 6.64 GB (psutil), in flight 2.4 GB
+[03:09:15] done PJ10_d0125_c2: 18406 s, peak 581 MB (est 819 MB)
+[03:09:15] done PJ10_d0125_c3: 18407 s, peak 579 MB (est 819 MB)
+[03:09:20] [slot 3/4] start PJ10_d025_c0: est 2.67 h, peak 0.80 GB; available 6.55 GB (psutil), in flight 1.6 GB
+[03:09:20] [slot 4/4] start PJ10_d025_c1: est 2.67 h, peak 0.80 GB; available 6.55 GB (psutil), in flight 2.4 GB
+[05:43:13] done PJ10_d025_c1: 9233 s, peak 494 MB (est 819 MB)
+[05:43:18] [slot 4/4] start PJ10_d025_c2: est 2.67 h, peak 0.80 GB; available 5.62 GB (psutil), in flight 2.4 GB
+[05:43:33] done PJ10_d025_c0: 9253 s, peak 494 MB (est 819 MB)
+[05:43:38] [slot 4/4] start PJ10_d025_c3: est 2.67 h, peak 0.80 GB; available 5.86 GB (psutil), in flight 2.4 GB
+[08:12:36] done PJ10_d0125_c4: 18221 s, peak 682 MB (est 819 MB)
+[08:12:41] [slot 4/4] start PJ10_d025_c4: est 2.67 h, peak 0.80 GB; available 5.39 GB (psutil), in flight 2.4 GB
+[08:12:51] done PJ10_d0125_c5: 18216 s, peak 688 MB (est 819 MB)
+[08:12:56] [slot 4/4] start PJ10_d025_c5: est 2.67 h, peak 0.80 GB; available 5.91 GB (psutil), in flight 2.4 GB
+[08:17:47] done PJ10_d025_c2: 9269 s, peak 466 MB (est 819 MB)
+[08:17:52] [slot 4/4] start PJ10_d050_c0: est 1.33 h, peak 0.80 GB; available 6.01 GB (psutil), in flight 2.4 GB
+[08:18:12] done PJ10_d025_c3: 9274 s, peak 469 MB (est 819 MB)
+[08:18:17] [slot 4/4] start PJ10_d050_c1: est 1.33 h, peak 0.80 GB; available 6.26 GB (psutil), in flight 2.4 GB
+[09:36:06] done PJ10_d050_c0: 4694 s, peak 373 MB (est 819 MB)
+[09:36:11] [slot 4/4] start PJ10_d050_c2: est 1.33 h, peak 0.80 GB; available 5.91 GB (psutil), in flight 2.4 GB
+[09:36:31] done PJ10_d050_c1: 4694 s, peak 374 MB (est 819 MB)
+[09:36:36] [slot 4/4] start PJ10_d050_c3: est 1.33 h, peak 0.80 GB; available 6.01 GB (psutil), in flight 2.4 GB
+[10:45:29] done PJ10_d025_c4: 9168 s, peak 494 MB (est 819 MB)
+[10:45:34] [slot 4/4] start PJ10_d050_c4: est 1.33 h, peak 0.80 GB; available 5.76 GB (psutil), in flight 2.4 GB
+[10:45:39] done PJ10_d025_c5: 9163 s, peak 494 MB (est 819 MB)
+[10:45:44] [slot 4/4] start PJ10_d050_c5: est 1.33 h, peak 0.80 GB; available 6.05 GB (psutil), in flight 2.4 GB
+[10:54:51] done PJ10_d050_c2: 4720 s, peak 374 MB (est 819 MB)
+[10:54:56] [slot 4/4] start FO10_d0125_s0: est 1.33 h, peak 0.50 GB; available 6.16 GB (psutil), in flight 2.4 GB
+[10:55:26] done PJ10_d050_c3: 4730 s, peak 374 MB (est 819 MB)
+[10:55:31] [slot 4/4] start FO10_d0125_s1: est 1.33 h, peak 0.50 GB; available 6.82 GB (psutil), in flight 2.1 GB
+[12:01:09] done PJ10_d050_c4: 4535 s, peak 373 MB (est 819 MB)
+[12:01:14] [slot 4/4] start FO10_d0125_s2: est 1.33 h, peak 0.50 GB; available 3.64 GB (psutil), in flight 1.8 GB
+[12:01:14] done PJ10_d050_c5: 4530 s, peak 374 MB (est 819 MB)
+[12:01:19] [slot 4/4] start FO10_d0125_s3: est 1.33 h, peak 0.50 GB; available 3.68 GB (psutil), in flight 1.5 GB
+[12:03:34] done FO10_d0125_s0: 4119 s, peak 2204 MB (est 512 MB)
+[12:03:39] [slot 4/4] start FO10_d025_s0: est 0.67 h, peak 0.50 GB; available 5.54 GB (psutil), in flight 1.5 GB
+[12:04:09] done FO10_d0125_s1: 4119 s, peak 2203 MB (est 512 MB)
+[12:04:15] [slot 4/4] start FO10_d025_s1: est 0.67 h, peak 0.50 GB; available 7.49 GB (psutil), in flight 1.5 GB
+[12:36:53] done FO10_d025_s0: 1994 s, peak 1158 MB (est 512 MB)
+[12:36:58] [slot 4/4] start FO10_d025_s2: est 0.67 h, peak 0.50 GB; available 4.38 GB (psutil), in flight 1.5 GB
+[12:37:28] done FO10_d025_s1: 1994 s, peak 1158 MB (est 512 MB)
+[12:37:34] [slot 4/4] start FO10_d025_s3: est 0.67 h, peak 0.50 GB; available 5.47 GB (psutil), in flight 1.5 GB
+[13:07:47] done FO10_d0125_s2: 3993 s, peak 2204 MB (est 512 MB)
+[13:07:47] done FO10_d0125_s3: 3988 s, peak 2203 MB (est 512 MB)
+[13:07:52] [slot 3/4] start FO10_d050_s0: est 0.33 h, peak 0.50 GB; available 7.05 GB (psutil), in flight 1.0 GB
+[13:07:52] [slot 4/4] start FO10_d050_s1: est 0.33 h, peak 0.50 GB; available 7.05 GB (psutil), in flight 1.5 GB
+[13:10:02] done FO10_d025_s2: 1984 s, peak 1156 MB (est 512 MB)
+[13:10:07] [slot 4/4] start FO10_d050_s2: est 0.33 h, peak 0.50 GB; available 7.66 GB (psutil), in flight 1.5 GB
+[13:10:42] done FO10_d025_s3: 1989 s, peak 1156 MB (est 512 MB)
+[13:10:47] [slot 4/4] start FO10_d050_s3: est 0.33 h, peak 0.50 GB; available 8.61 GB (psutil), in flight 1.5 GB
+[13:24:29] done FO10_d050_s0: 997 s, peak 634 MB (est 512 MB)
+[13:24:29] done FO10_d050_s1: 997 s, peak 633 MB (est 512 MB)
+[13:24:34] [slot 3/4] start SENS_B_DW: est 0.30 h, peak 2.20 GB; available 8.05 GB (psutil), in flight 1.0 GB
+[13:24:34] [slot 4/4] start SENS_B_DW_PBME: est 0.25 h, peak 1.40 GB; available 8.05 GB (psutil), in flight 3.2 GB
+[13:27:04] done FO10_d050_s2: 1017 s, peak 633 MB (est 512 MB)
+[13:27:09] [slot 4/4] start SENS_B_DWshift: est 0.25 h, peak 1.40 GB; available 7.69 GB (psutil), in flight 4.1 GB
+[13:27:54] done FO10_d050_s3: 1027 s, peak 633 MB (est 512 MB)
+[13:27:59] [slot 4/4] start SENS_B_DW0: est 0.25 h, peak 1.40 GB; available 8.18 GB (psutil), in flight 5.0 GB
+[13:51:18] done SENS_B_DW: 1604 s, peak 1095 MB (est 2253 MB)
+[13:51:23] [slot 4/4] start SENS_B_HOX: est 0.25 h, peak 1.40 GB; available 7.70 GB (psutil), in flight 4.2 GB
+[13:52:23] done SENS_B_DW_PBME: 1669 s, peak 623 MB (est 1434 MB)
+[13:52:28] [slot 4/4] start DTC_P30: est 0.13 h, peak 0.40 GB; available 7.80 GB (psutil), in flight 4.2 GB
+[13:55:48] done SENS_B_DWshift: 1719 s, peak 585 MB (est 1434 MB)
+[13:55:53] [slot 4/4] start DTC_P40: est 0.10 h, peak 0.40 GB; available 8.10 GB (psutil), in flight 3.2 GB
+[13:56:29] done SENS_B_DW0: 1709 s, peak 581 MB (est 1434 MB)
+[13:56:34] [slot 4/4] start SENS_A: est 0.10 h, peak 1.20 GB; available 8.20 GB (psutil), in flight 2.2 GB
+[13:57:59] done SENS_A: 85 s, peak 397 MB (est 1229 MB)
+[13:58:04] [slot 4/4] start DTC_P70: est 0.06 h, peak 0.40 GB; available 8.36 GB (psutil), in flight 2.2 GB
+[14:00:09] done DTC_P30: 461 s, peak 63 MB (est 410 MB)
+[14:00:14] [slot 4/4] start DTC_P100: est 0.04 h, peak 0.40 GB; available 8.29 GB (psutil), in flight 2.2 GB
+[14:01:14] done DTC_P70: 190 s, peak 162 MB (est 410 MB)
+[14:01:19] [slot 4/4] start QREF: est 0.01 h, peak 0.40 GB; available 8.16 GB (psutil), in flight 2.2 GB
+[14:01:24] done DTC_P40: 331 s, peak 63 MB (est 410 MB)
+[14:01:24] done QREF: 5 s, peak 77 MB (est 410 MB)
+[14:02:19] done DTC_P100: 125 s, peak 63 MB (est 410 MB)
+[14:07:54] done SENS_B_HOX: 992 s, peak 584 MB (est 1434 MB)
+[14:07:54] stage U complete
+[14:08:03] stage A: 41/41 units; missing []; analysis errors []
+[14:08:03] REV3 complete

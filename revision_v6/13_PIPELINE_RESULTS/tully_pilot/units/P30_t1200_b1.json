@@ -1,0 +1,23 @@
+{
+ "uid": "P30_t1200_b1",
+ "P0": 30,
+ "t": 1200.0,
+ "batch": 1,
+ "h": 1.0,
+ "seed": 30021,
+ "B": 120,
+ "observables": [
+  "p2",
+  "re_c12",
+  "im_c12",
+  "trace",
+  "meanP"
+ ],
+ "sampler": "signopt",
+ "seconds": 50.48,
+ "peak_rss_mb": 76.2109375,
+ "integrator": "RK4 (two half steps per interval) + adjoint RK4; composite Simpson",
+ "rng": "numpy PCG64 default_rng",
+ "npz_sha256": "ca1d383d26f9b7cf76c7f1ac6f4228301753c84180075b7b6c7d21c702c2846f",
+ "completed_utc": "2026-11-16T05:37:13Z"
+}

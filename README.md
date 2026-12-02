@@ -4,6 +4,11 @@ Code, configuration and archived results for the article *Exact
 Gaussian–Hermite closure of the mapping quantum–classical Liouville equation*
 by Sahand Nikzat, Ali Nassimi, and Rony Modak Parai.
 
+The revised numerical code, PF-PBME/PF-CCT implementations, conical-intersection
+benchmarks, full saved production data, and revised figure/value reproduction
+commands are documented in [the revised code/data release](revision_v6/publication/README.md).
+Run `git lfs pull` after cloning to retrieve the large scientific datasets.
+
 In the Meyer–Miller–Stock–Thoss mapping representation, the Liouville operator
 of the quantum–classical Liouville equation (QCLE) contains an excess coupling
 term besides the Poisson bracket; discarding it gives the Poisson bracket
@@ -26,7 +31,7 @@ from the archived outputs in `results/raw`.
 | `scripts/` | one script per stage, numbered in pipeline order (table below) |
 | `tests/` | 255 tests, including the Gaussian–Hermite gates GH-01 to GH-15 |
 | `run_final_pipeline.ps1` | the production runner (Windows PowerShell) |
-| `results/raw/` | JSON output of every stage and the HDF5 archives up to 50 MiB |
+| `results/raw/` | JSON output of every stage and the HDF5 archives (large files through Git LFS) |
 | `results/failed/P10_2048x1024_20260829/` | the coarse-grid P0 = 10 reference run used by the two-grid acceptance of `07c_p10_refinement_acceptance.py` |
 | `results/logs/` | stage logs |
 | `results/figures/paper_*` | figures of the article and its supplement |
@@ -81,8 +86,8 @@ python scripts/16_paper_figures.py
 python scripts/21_provenance_table.py
 ```
 
-Scripts 15 and 16 also read the field archives listed below, which are not in
-the repository; place them in `results/raw/` first.
+Scripts 15 and 16 also read the large field archives listed below. Retrieve
+their full contents with `git lfs pull` before running these scripts.
 
 Rerun the calculations with the runner.  It prints its plan by default, and
 every stage is skipped when its validated output already exists, so a stage is
@@ -100,11 +105,12 @@ start record the command that produced them, and `results/PROVENANCE.md` lists
 the command of every archived output.  The Postprocess and Audit phases build
 and check the manuscript, whose sources are not part of this repository.
 
-## Files not in the repository
+## Large field archives through Git LFS
 
-The following HDF5 field archives exceed GitHub's 50 MiB recommendation
-(3.08 GB in total).  They are available from the corresponding author on
-reasonable request; their SHA-256 digests are in `MANIFEST.sha256`.
+The following HDF5 field archives are published through Git LFS. Their original
+SHA-256 digests are in `MANIFEST.sha256`; the revised publication also provides
+a complete code/data verification command. A GitHub source ZIP may contain
+pointer files, so use `git lfs pull` in a Git clone to retrieve the data.
 
 | File | Size |
 |---|---|
@@ -125,12 +131,15 @@ repository; `scripts/13_acceptance.py` reads them.
 
 ## Checking file integrity
 
-Git stores every file byte for byte (`.gitattributes`), so the digests hold in
-a clone:
+After downloading the LFS data, verify the revised public code/data snapshot:
 
 ```
-sha256sum -c --ignore-missing MANIFEST.sha256
+python revision_v6/publication/reproduce.py verify
 ```
+
+The root `MANIFEST.sha256` is the historical inventory of the submitted
+project, including local manuscript files. It is retained for provenance;
+the revised verification manifest also covers the newly published code and data.
 
 ## License
 

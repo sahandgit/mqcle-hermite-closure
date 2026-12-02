@@ -1,0 +1,2 @@
+G13-DW (run_g13dw.cmd, package_g13dw.cmd, configs/g13dw*.yaml) is SUPERSEDED by G13-2D-CI (researcher directive 2026-11-22).
+Do not run it.  Files are preserved unchanged for the audit trail.  See 02_ALGORITHMS/G13DW_SUPERSEDED.md.

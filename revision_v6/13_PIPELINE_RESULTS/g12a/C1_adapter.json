@@ -1,0 +1,11 @@
+{
+ "test": "C1 adapter vs pipeline tensors (cached bV)",
+ "n": 1000,
+ "max_rel": {
+  "f": 0.0,
+  "Df": 1.2631583555309445e-16,
+  "D2f": 2.3086224837205423e-16,
+  "D3f": 1.6190310860203372e-16
+ },
+ "pass": true
+}

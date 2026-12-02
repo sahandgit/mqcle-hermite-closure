@@ -1,0 +1,30 @@
+{
+ "script_sha256": "89a803c569293f6365bed3579307e45f951beecad38b10eb44b406d005aa0747",
+ "code_sha256": {
+  "clcct.py": "262327dfbfc8583026ebd23d91cd59f5a6d157a22297bd19b8bae85de87849f5",
+  "g13ci_drivers.py": "a473798e3d1cd08e86dea548f1233d99aa520e5b70201e2d252ef5f491f1d8d2",
+  "g13ci_model.py": "20f03a812bf47c4e5e4417ecf183a38ef5727b676d0fa967f08060254a88712d",
+  "pf.py": "06c00f227295aa8258a364583e21696c9f6449afb6fb2676826ec75b4d2957e1",
+  "cct.py": "7de8033dceb39daef14a570c4be355fbe7a5c07424456dfaadb37ccc906ad65f",
+  "sensitivities.py": "bb47f761f572c3280784d793e80c2e356dc6d3ab4f1c52df04250f866897c77d",
+  "trajectories.py": "773dea86d79d630c5c47843b8f8cd3ecd6529c3f9f0faa68227efd9e70f773ae"
+ },
+ "config_sha256": "65b9c1ca93fc4d8aa26354bdffb150ac17c1653deed0ce618951fbab9ab6b0f6",
+ "T": [
+  418.0,
+  440.0,
+  462.0,
+  484.0
+ ],
+ "units": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "nv": 60,
+ "rho": 2.0,
+ "start_utc": "2026-12-02T13:45:11Z"
+}

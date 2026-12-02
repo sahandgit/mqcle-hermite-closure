@@ -1,0 +1,14 @@
+{
+ "utc": "2026-11-24T14:37:50Z",
+ "note": "REV1 code manifest (S20261124-02)",
+ "files": {
+  "08_CODE/reviewer_pipeline/rev1.py": "0e5d36c3f38c494628bfcb60d3f27cb1f6c71dc15eaaf40607560b40efd0c35e",
+  "08_CODE/reviewer_pipeline/rev1_cli.py": "93c48ccfcf6f6d9c4531c52c15426236554b7d45f3a342ee4d1252f589d5bd9d",
+  "08_CODE/reviewer_pipeline/tests/test_rev1.py": "4056a40981959aa05ab79e6e9bda05a4b882f039fe16e03bd716aeaf94a4b39e",
+  "configs/rev1.yaml": "e45fa2f40567392a2e7e3599c333dd394c4e58304cf0445cb9417d9d3771a367",
+  "configs/rev1_vmtest.yaml": "d4fb5b447f0951aa7a5a2423d4383a1b65de07e792eb9a9ff7ba2008b4e6e980",
+  "run_rev1.cmd": "98445c2a67b157f11f0374f22ec1e9d13322f2b7b7c9398d1bf93208a6248eb1",
+  "package_rev1.cmd": "2538d990552934db144c0ccfd19cee8a52094d4277b0f6870c44ac82f7a0bfaa",
+  "README_REV1_WINDOWS.md": "84a9d37c16226c8915bda5e8169acf65955eefb3b9679c70d91f2b41508b2296"
+ }
+}

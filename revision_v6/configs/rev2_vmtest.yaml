@@ -1,0 +1,50 @@
+# REV2 VM TEST configuration: tiny sizes, NOT evidence.  Output 13_PIPELINE_RESULTS_REV2_VMTEST.
+benchmark: REV2
+vm_test: true
+out_dir: 13_PIPELINE_RESULTS_REV2_VMTEST
+registration: 02_ALGORITHMS/REV2_REGISTRATION.md
+registration_sha256: f44bbb38257f6e742c5c1a501ef552adac4ce77d621a6cd39d3d5c18092114f7
+g13:
+  config: configs/g13ci_v1.yaml
+  config_sha256: 65b9c1ca93fc4d8aa26354bdffb150ac17c1653deed0ce618951fbab9ab6b0f6
+  registration: 02_ALGORITHMS/G13CI_REGISTRATION.md
+  registration_sha256: 6ccb09b630abe313181e80d0d3a5368b1191af6ab29653389747a96e9d9af602
+  results_dir: 13_PIPELINE_RESULTS/G13_2DCI_v1
+  code_key: 1de1a6c6ffa90d78
+a5:
+  units_dir: 13_PIPELINE_RESULTS/G13_2DCI_A5/units
+  units: [QX_256, QX_320]
+  code_key: b2b38c9d10f09b02
+deps:
+  g13: {code_manifest: configs/g13ci_v1_code_manifest.json, code_manifest_sha256: a1c586e96d6a07e22e6c9d863305ed146d17a857b0a78c9c4957ba1b08722fbe}
+  a5: {code_manifest: configs/g13x_code_manifest.json, code_manifest_sha256: 51b69238cea78d5fa301e7cdefda44221e8cffa7ffed1d9ca9aeaaeff7ff8116}
+  a51: {code_manifest: configs/g13x1_code_manifest.json, code_manifest_sha256: 435cfe52ebd80c520a0b891dfd9a2b47e73a29559f32a2540504f18c3788c2f3}
+  rev1: {code_manifest: configs/rev1_code_manifest.json, code_manifest_sha256: 3a14edc6c4bd655d8a4cb42f772a345f53b5e6600c9995b3cc5bca3af2193793}
+  g12g: {code_manifest: configs/g12g_code_manifest.json, code_manifest_sha256: c316d07e9e031a1e3430a7895765fd7784836c2a24fabfbdd4869ac999a47dab}
+submitted: {src_hash: eac21733bcfc0c8f}
+units:
+  - {uid: PQX_a, kind: PQX, grid: [16, 6, 12, 6], dt: 1.0, t_end: 33.0}
+  - {uid: PQX_b, kind: PQX, grid: [20, 6, 16, 6], dt: 1.0, t_end: 33.0}
+  - {uid: CICB, kind: CICB, n_boot: 200}
+  - {uid: CIDG, kind: CIDG}
+  - {uid: HSENS, kind: HSENS, m_sobol: 8}
+  - {uid: LADJ, kind: LADJ}
+  - {uid: LQM, kind: LQM}
+  - {uid: PQM_base, kind: PQM, variant: base, nx: 64, ny: 32}
+  - {uid: PQM_grid2, kind: PQM, variant: grid2, nx: 96, ny: 48}
+  - {uid: LFE, kind: LFE, N: 2000}
+  - {uid: LMC, kind: LMC, N: 400}
+  - {uid: LEX_a, kind: LEX, res: [6, 10, 6, 0.5]}
+  - {uid: LEX_b, kind: LEX, res: [8, 12, 8, 0.5]}
+  - {uid: LEX_bh, kind: LEX, res: [8, 12, 8, 0.25]}
+  - {uid: LEX_d, kind: LEX, res: [8, 16, 8, 0.5]}
+  - {uid: LEX_e, kind: LEX, res: [10, 20, 10, 0.5]}
+  - {uid: LLC, kind: LLC, levels: [[10, 8], [20, 8]]}
+  - {uid: LLV, kind: LLV, R: 2, NL: 2}
+qx: {chunk_bytes: 16777216}
+estimates:
+  pqx_s_per_pt_step: {default: 2.0e-6}
+  qx_fixed_gb: 0.2
+  qx_bytes_per_pt: 64
+  light: {default: [0.01, 0.4]}
+resources: {max_ram_gb: 1.6, headroom_gb: 0.2, fft_workers: 1, checkpoint_minutes: 0.02, wait_s: 120, keep_checkpoints: false}

@@ -1,0 +1,25 @@
+{
+ "stage": "2a (G12-A diagnostic, post-registered)",
+ "original_G12_pilot_gate": "FAIL",
+ "R2_gate": "PASS",
+ "R2_detail": {
+  "p2_all_I_or_E_and_I_where_PBME_exceeds_eps": true,
+  "W_at_primary": [],
+  "W_in_band": [],
+  "U_at_primary": [
+   "P30|1200:re_c12",
+   "P30|2000:re_c12",
+   "P30|2000:im_c12",
+   "P40|900:im_c12",
+   "P40|1500:im_c12"
+  ],
+  "matched_vs_ref_max_abs_z": 2.1651154949053972,
+  "pass": true
+ },
+ "defects": [],
+ "D_stopping": {
+  "N": 2400,
+  "im_class975": "U"
+ },
+ "decision": "G12-A SUPPORTS ADVANCEMENT"
+}

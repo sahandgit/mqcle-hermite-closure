@@ -1,0 +1,50 @@
+{
+ "uid": "F_P40_b001",
+ "kind": "F",
+ "P0": 40,
+ "times": [
+  150.0,
+  300.0,
+  450.0,
+  600.0,
+  750.0,
+  900.0,
+  1050.0,
+  1200.0,
+  1350.0,
+  1500.0
+ ],
+ "B": 100000,
+ "batch": 1,
+ "master_seed": 20261116,
+ "spawn_key": [
+  1,
+  3,
+  8,
+  1,
+  0
+ ],
+ "finite": true,
+ "code_fingerprint": "d0272b19a9801b56",
+ "rng": {
+  "master_seed": 20261116,
+  "spawn_key": [
+   1,
+   3,
+   8,
+   1,
+   0
+  ],
+  "bit_generator": "PCG64DXSM",
+  "construction": "np.random.Generator(np.random.PCG64DXSM(np.random.SeedSequence(master_seed, spawn_key=spawn_key)))"
+ },
+ "platform": "win32",
+ "python": "3.13.14",
+ "numpy": "2.4.0",
+ "seconds": 320.11,
+ "peak_rss_mb": 157.28515625,
+ "representation": "PF ring n1* = 3/2, n2 = 1/4, projected observables",
+ "integrator": "RK4 (two half steps per interval)",
+ "npz_sha256": "fe8fa1592cdde04bfcabd8df1b701a3ad45f04eec9562122a0eaf9ce557f77ae",
+ "completed_utc": "2026-11-22T12:52:25Z"
+}

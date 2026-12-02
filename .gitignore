@@ -13,14 +13,25 @@ CLAIM_TABLE.md
 CORRECTIONS.md
 MODULE_STATUS.md
 
-# Field archives above GitHub's 50 MiB file-size recommendation.  Their
-# SHA-256 digests are in MANIFEST.sha256.
-results/raw/07g_gh_coefficient_propagation_P*.h5
-results/raw/10b_qcle_grid_crosscheck_P10.h5
-results/raw/10b_qcle_grid_crosscheck_P20.h5
-results/raw/10b_qcle_grid_crosscheck_P70.h5
-results/raw/10b_qcle_grid_crosscheck_P100.h5
+# Large scientific field archives are published through Git LFS.
 
 # Local housekeeping
 _to_delete/
 Claude outputs/
+
+# Revised code/data publication: keep manuscript prose and build products local.
+revision_v6/.venv_reviewers/
+revision_v6/tmp/
+revision_v6/publication/outputs/
+revision_v6/04_MANUSCRIPT/revised/*
+!revision_v6/04_MANUSCRIPT/revised/scripts/
+!revision_v6/04_MANUSCRIPT/revised/paper_values_rev.json
+!revision_v6/04_MANUSCRIPT/revised/figures/
+revision_v6/04_MANUSCRIPT/revised/scripts/*
+!revision_v6/04_MANUSCRIPT/revised/scripts/fig*.py
+!revision_v6/04_MANUSCRIPT/revised/scripts/rev_values.py
+revision_v6/04_MANUSCRIPT/revised/figures/*
+!revision_v6/04_MANUSCRIPT/revised/figures/*.provenance.json
+revision_v6/13_PIPELINE_RESULTS/**/*.zip
+revision_v6/13_PIPELINE_RESULTS/**/*.tgz
+revision_v6/13_PIPELINE_RESULTS/REV3_VMTEST/

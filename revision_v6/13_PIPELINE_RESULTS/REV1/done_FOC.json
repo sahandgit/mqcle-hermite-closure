@@ -1,0 +1,8 @@
+{
+ "utc": "2026-11-24T14:42:17Z",
+ "platform": "Windows-11-10.0.26200-SP0",
+ "files": {
+  "FOC/focused_vs_qcle.json": "f82a428e1d133708f8033203094909f38e1e331ea73a4a1aaad5c715adcc0e7c",
+  "FOC/focused_vs_qcle_gate_cells.csv": "e5ef8e1c8148fb75379e821bf6d086f4bd896c3a76063001beb261afa95b4a4b"
+ }
+}

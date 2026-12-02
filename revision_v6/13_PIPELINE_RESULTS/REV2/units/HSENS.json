@@ -1,0 +1,33 @@
+{
+ "lambda_b": 0.01414213562373095,
+ "inv_lambda_b": 70.71067811865476,
+ "x_b": 0.039684717099945796,
+ "E_s": 0.04031311517662695,
+ "mean_E": 0.1,
+ "Vb": 0.04,
+ "passages_rounded": [
+  77.5,
+  353.8,
+  620.0,
+  896.2
+ ],
+ "frac_near_separatrix_0.1Vb": 0.0378875732421875,
+ "frac_trapped": 0.08160400390625,
+ "n_sobol": 65536,
+ "sobol_seed": 11,
+ "uid": "HSENS",
+ "unit": {
+  "uid": "HSENS",
+  "kind": "HSENS",
+  "m_sobol": 16
+ },
+ "code_key": "25cb61e6101d8e6b",
+ "wall_s": 35.16685175895691,
+ "peak_rss_mb": 125.13671875,
+ "platform": "win32",
+ "platform_long": "Windows-11-10.0.26200-SP0",
+ "numpy": "2.4.0",
+ "nonfinite_arrays": [],
+ "npz_sha256": "f751a4a0c45f294e61ac1a777c9b1584aa282b16970c4edb3aed128e7b9489e3",
+ "completed_utc": "2026-11-30T03:02:59Z"
+}

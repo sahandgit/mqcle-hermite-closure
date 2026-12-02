@@ -1,0 +1,969 @@
+[05:30:55] stage 0 PASS (references 20, mismatch 0)
+[05:31:52] stage 1 PASS
+[05:31:52] exit code 3
+[05:32:13] tully_pilot: 44 units, 22 to run (worker 0/2)
+[05:32:13] tully_pilot: 44 units, 22 to run (worker 1/2)
+[05:32:46]   unit P30_t800_b0 done in 33.1 s
+[05:32:46]   unit P30_t800_b1 done in 33.1 s
+[05:33:21]   unit P30_t800_b2 done in 34.1 s
+[05:33:21] tully_pilot: budget reached
+[05:33:21]   unit P30_t800_b3 done in 34.3 s
+[05:33:21] tully_pilot: budget reached
+[05:33:21] tully_pilot: INCOMPLETE
+[05:33:21] stopping: 2 Tully pilot (G12) is INCOMPLETE
+[05:33:21] exit code 3
+[05:33:21] tully_pilot: INCOMPLETE
+[05:33:21] stopping: 2 Tully pilot (G12) is INCOMPLETE
+[05:33:21] exit code 3
+[05:33:31] tully_pilot: 44 units, 20 to run (worker 1/2)
+[05:33:31] tully_pilot: 44 units, 20 to run (worker 0/2)
+[05:34:05]   unit P30_t800_b4 done in 33.1 s
+[05:34:13]   unit P30_t1000_b0 done in 41.1 s
+[05:34:13] tully_pilot: budget reached
+[05:34:13] tully_pilot: INCOMPLETE
+[05:34:16] stopping: 2 Tully pilot (G12) is INCOMPLETE
+[05:34:16] exit code 3
+[05:34:42]   unit P30_t1000_b1 done in 37.9 s
+[05:34:42] tully_pilot: budget reached
+[05:34:43] tully_pilot: INCOMPLETE
+[05:34:45] stopping: 2 Tully pilot (G12) is INCOMPLETE
+[05:34:45] exit code 3
+[05:34:56] tully_pilot: 44 units, 19 to run (worker 1/2)
+[05:34:56] tully_pilot: 44 units, 18 to run (worker 0/2)
+[05:35:38]   unit P30_t1000_b3 done in 41.8 s
+[05:35:38] tully_pilot: budget reached
+[05:35:38]   unit P30_t1000_b2 done in 42.1 s
+[05:35:38] tully_pilot: INCOMPLETE
+[05:35:41] stopping: 2 Tully pilot (G12) is INCOMPLETE
+[05:35:41] exit code 3
+[05:36:14]   unit P30_t1000_b4 done in 36.6 s
+[05:36:14] tully_pilot: budget reached
+[05:36:15] tully_pilot: INCOMPLETE
+[05:36:17] stopping: 2 Tully pilot (G12) is INCOMPLETE
+[05:36:17] exit code 3
+[05:36:23] tully_pilot: 44 units, 17 to run (worker 0/2)
+[05:36:23] tully_pilot: 44 units, 17 to run (worker 1/2)
+[05:37:13]   unit P30_t1200_b1 done in 50.6 s
+[05:37:13] tully_pilot: budget reached
+[05:37:14] tully_pilot: INCOMPLETE
+[05:37:14]   unit P30_t1200_b0 done in 51.3 s
+[05:37:14] tully_pilot: budget reached
+[05:37:14] tully_pilot: INCOMPLETE
+[05:37:16] stopping: 2 Tully pilot (G12) is INCOMPLETE
+[05:37:16] exit code 3
+[05:37:17] stopping: 2 Tully pilot (G12) is INCOMPLETE
+[05:37:17] exit code 3
+[05:37:18] tully_pilot: 44 units, 16 to run (worker 0/2)
+[05:37:19] tully_pilot: 44 units, 16 to run (worker 1/2)
+[05:38:09]   unit P30_t1200_b2 done in 50.2 s
+[05:38:09]   unit P30_t1200_b3 done in 50.2 s
+[05:38:09] tully_pilot: budget reached
+[05:38:09] tully_pilot: budget reached
+[05:38:09] tully_pilot: INCOMPLETE
+[05:38:09] tully_pilot: INCOMPLETE
+[05:38:12] stopping: 2 Tully pilot (G12) is INCOMPLETE
+[05:38:12] stopping: 2 Tully pilot (G12) is INCOMPLETE
+[05:38:12] exit code 3
+[05:38:12] exit code 3
+[05:38:20] tully_pilot: 44 units, 15 to run (worker 0/2)
+[05:38:20] tully_pilot: 44 units, 15 to run (worker 1/2)
+[05:39:11]   unit P30_t1200_b4 done in 50.9 s
+[05:39:11] tully_pilot: budget reached
+[05:39:12] tully_pilot: INCOMPLETE
+[05:39:15] stopping: 2 Tully pilot (G12) is INCOMPLETE
+[05:39:15] exit code 3
+[05:39:40]   unit P30_t2000_b0 done in 79.9 s
+[05:39:40] tully_pilot: budget reached
+[05:39:41] tully_pilot: INCOMPLETE
+[05:39:43] stopping: 2 Tully pilot (G12) is INCOMPLETE
+[05:39:43] exit code 3
+[05:39:45] tully_pilot: 44 units, 14 to run (worker 0/2)
+[05:39:45] tully_pilot: 44 units, 14 to run (worker 1/2)
+[05:41:08]   unit P30_t2000_b2 done in 83.0 s
+[05:41:08] tully_pilot: budget reached
+[05:41:09] tully_pilot: INCOMPLETE
+[05:41:09]   unit P30_t2000_b1 done in 84.0 s
+[05:41:09] tully_pilot: budget reached
+[05:41:10] tully_pilot: INCOMPLETE
+[05:41:12] stopping: 2 Tully pilot (G12) is INCOMPLETE
+[05:41:12] exit code 3
+[05:41:13] stopping: 2 Tully pilot (G12) is INCOMPLETE
+[05:41:13] exit code 3
+[05:41:20] tully_pilot: 44 units, 13 to run (worker 0/2)
+[05:41:20] tully_pilot: 44 units, 13 to run (worker 1/2)
+[05:42:41]   unit P30_t2000_b3 done in 81.8 s
+[05:42:41] tully_pilot: budget reached
+[05:42:42] tully_pilot: INCOMPLETE
+[05:42:43]   unit P30_t2000_b4 done in 83.2 s
+[05:42:43] tully_pilot: budget reached
+[05:42:44] tully_pilot: INCOMPLETE
+[05:42:45] stopping: 2 Tully pilot (G12) is INCOMPLETE
+[05:42:45] exit code 3
+[05:42:46] stopping: 2 Tully pilot (G12) is INCOMPLETE
+[05:42:46] exit code 3
+[05:42:51] tully_pilot: 44 units, 12 to run (worker 0/2)
+[05:42:51] tully_pilot: 44 units, 12 to run (worker 1/2)
+[05:43:44]   unit P30_t1000_refine done in 53.5 s
+[05:44:09]   unit P40_t600_b0 done in 24.2 s
+[05:44:09] tully_pilot: budget reached
+[05:44:09] tully_pilot: INCOMPLETE
+[05:44:12] stopping: 2 Tully pilot (G12) is INCOMPLETE
+[05:44:12] exit code 3
+[05:44:34]   unit P30_t2000_refine done in 103.1 s
+[05:44:54] tully_pilot: 44 units, 11 to run (worker 1/2)
+[05:44:54] tully_pilot: 44 units, 10 to run (worker 0/2)
+[05:45:20]   unit P40_t600_b2 done in 25.8 s
+[05:45:20]   unit P40_t600_b1 done in 26.0 s
+[05:45:45]   unit P40_t600_b4 done in 24.7 s
+[05:45:45]   unit P40_t600_b3 done in 24.5 s
+[05:46:16]   unit P40_t750_b1 done in 31.1 s
+[05:46:16] tully_pilot: budget reached
+[05:46:16]   unit P40_t750_b0 done in 31.2 s
+[05:46:16] tully_pilot: budget reached
+[05:46:17] tully_pilot: INCOMPLETE
+[05:46:17] tully_pilot: INCOMPLETE
+[05:46:20] stopping: 2 Tully pilot (G12) is INCOMPLETE
+[05:46:20] exit code 3
+[05:46:20] stopping: 2 Tully pilot (G12) is INCOMPLETE
+[05:46:20] exit code 3
+[05:46:24] tully_pilot: 44 units, 8 to run (worker 1/2)
+[05:46:24] tully_pilot: 44 units, 7 to run (worker 0/2)
+[05:46:55]   unit P40_t750_b3 done in 31.3 s
+[05:46:55]   unit P40_t750_b2 done in 31.3 s
+[05:47:27]   unit P40_t750_b4 done in 31.2 s
+[05:47:27] tully_pilot: budget reached
+[05:47:28] tully_pilot: INCOMPLETE
+[05:47:31] stopping: 2 Tully pilot (G12) is INCOMPLETE
+[05:47:31] exit code 3
+[05:47:33]   unit P40_t900_b0 done in 37.2 s
+[05:47:33] tully_pilot: budget reached
+[05:47:34] tully_pilot: INCOMPLETE
+[05:47:36] stopping: 2 Tully pilot (G12) is INCOMPLETE
+[05:47:36] exit code 3
+[05:47:41] tully_pilot: 44 units, 6 to run (worker 1/2)
+[05:47:41] tully_pilot: 44 units, 5 to run (worker 0/2)
+[05:48:19]   unit P40_t900_b1 done in 38.1 s
+[05:48:19]   unit P40_t900_b2 done in 38.0 s
+[05:48:56]   unit P40_t900_b4 done in 37.6 s
+[05:48:56] tully_pilot: budget reached
+[05:48:56]   unit P40_t900_b3 done in 37.6 s
+[05:48:56] tully_pilot: budget reached
+[05:48:58] tully_pilot: INCOMPLETE
+[05:48:58] tully_pilot: INCOMPLETE
+[05:49:00] stopping: 2 Tully pilot (G12) is INCOMPLETE
+[05:49:00] stopping: 2 Tully pilot (G12) is INCOMPLETE
+[05:49:00] exit code 3
+[05:49:00] exit code 3
+[05:49:06] tully_pilot: 44 units, 4 to run (worker 1/2)
+[05:49:06] tully_pilot: 44 units, 3 to run (worker 0/2)
+[05:50:09]   unit P40_t1500_b1 done in 63.0 s
+[05:50:09] tully_pilot: budget reached
+[05:50:09]   unit P40_t1500_b0 done in 63.2 s
+[05:50:09] tully_pilot: budget reached
+[05:50:10] tully_pilot: INCOMPLETE
+[05:50:10] tully_pilot: INCOMPLETE
+[05:50:13] stopping: 2 Tully pilot (G12) is INCOMPLETE
+[05:50:13] stopping: 2 Tully pilot (G12) is INCOMPLETE
+[05:50:13] exit code 3
+[05:50:13] exit code 3
+[05:50:18] tully_pilot: 44 units, 3 to run (worker 1/2)
+[05:50:18] tully_pilot: 44 units, 2 to run (worker 0/2)
+[05:51:21]   unit P40_t1500_b3 done in 62.8 s
+[05:51:21]   unit P40_t1500_b2 done in 62.8 s
+[05:51:21] tully_pilot: budget reached
+[05:51:21] tully_pilot: budget reached
+[05:51:22] tully_pilot: INCOMPLETE
+[05:51:22] tully_pilot: INCOMPLETE
+[05:51:25] stopping: 2 Tully pilot (G12) is INCOMPLETE
+[05:51:25] stopping: 2 Tully pilot (G12) is INCOMPLETE
+[05:51:25] exit code 3
+[05:51:25] exit code 3
+[05:51:31] tully_pilot: 44 units, 2 to run (worker 1/2)
+[05:51:31] tully_pilot: 44 units, 1 to run (worker 0/2)
+[05:52:15]   unit P40_t750_refine done in 44.4 s
+[05:52:17] tully_pilot: INCOMPLETE
+[05:52:20] stopping: 2 Tully pilot (G12) is INCOMPLETE
+[05:52:20] exit code 3
+[05:52:33]   unit P40_t1500_b4 done in 62.1 s
+[05:52:33] tully_pilot: budget reached
+[05:52:34] tully_pilot: FAIL
+[05:52:36] stopping: 2 Tully pilot (G12) is FAIL
+[05:52:36] exit code 2
+[05:52:47] tully_pilot: 44 units, 1 to run (worker 1/2)
+[05:52:47] tully_pilot: 44 units, 0 to run (worker 0/2)
+[05:52:48] tully_pilot: FAIL
+[05:52:51] stopping: 2 Tully pilot (G12) is FAIL
+[05:52:51] exit code 2
+[05:53:53]   unit P40_t1500_refine done in 65.9 s
+[05:53:54] tully_pilot: FAIL
+[05:53:56] stopping: 2 Tully pilot (G12) is FAIL
+[05:53:56] exit code 2
+[05:54:38] stage 0 PASS (references 20, mismatch 0)
+[05:54:38] stage 1 PASS (resumed)
+[05:54:39] tully_pilot: 44 units, 0 to run (worker 0/1)
+[05:54:41] tully_pilot: FAIL
+[05:54:43] stopping: 2 Tully pilot (G12) is FAIL
+[05:54:43] exit code 2
+[15:11:43] stage 0 PASS (references 20, mismatch 0)
+[15:12:38] stage 1 PASS
+[15:12:38] exit code 3
+[15:12:48] tully_pilot: 44 units, 0 to run (worker 0/1)
+[15:12:50] tully_pilot: FAIL
+[15:12:52] stopping: 2 Tully pilot (G12) is FAIL
+[15:12:54] 2a: 70 units, 0 to run (worker 0/1)
+[15:13:26] 2a: G12-A SUPPORTS ADVANCEMENT (R2 gate PASS; original G12 FAIL unchanged)
+[15:13:26] exit code 2
+[11:33:01] stage 0 PASS (references 20, mismatch 0)
+[11:33:53] stage 1 PASS
+[11:33:54] tully_pilot: 44 units, 0 to run (worker 0/1)
+[11:33:54] tully_pilot: FAIL
+[11:33:56] stopping: 2 Tully pilot (G12) is FAIL
+[11:33:58] 2a: 70 units, 0 to run (worker 0/1)
+[11:34:29] 2a: G12-A SUPPORTS ADVANCEMENT (R2 gate PASS; original G12 FAIL unchanged)
+[11:34:29] exit code 2
+[17:37:43] run 2026-11-16T22:37:43Z: config configs\reviewer_suite.yaml, stages ['0', '1', '3', '3c'], platform win32
+[17:37:44] stage 0 PASS (references 38, mismatch 0; code mismatch 0; config problems 0; missing deps 0)
+[17:37:44] plan: 4 worker(s) x 1 thread, RAM budget 1.053 GB, unit <= 0.45 GB; hardware {'platform': 'win32', 'native_windows': True, 'logical_cpus': 4, 'usable_cpus': 4, 'physical_cores': 4, 'ram_total_gb': 15.74899673461914, 'ram_available_gb': 2.0534896850585938}; memory budget 1.05 GB holds 2 of the largest units (model 0.45 GB) at once; units are admitted by estimated memory (refined from measured peaks), so the budget is never exceeded; free RAM or lower --reserve-ram-gb (now 1 GB) to allow more
+[17:38:40] stage 1 part existing: PASS
+[17:39:41] stage 1 part g12d: PASS (streams ok, checkpoints ok, reconstruction ok, references ok, linear_functional ok, unit_replay ok, N3_forward_jets_vs_adjoint ok, memory_stability ok, test_mode_status ok; 61.2 s)
+[17:39:41] stage 1 PASS
+[17:39:41] 3: retained G12 pilot gate FAIL (unchanged); production authorised: G12-D researcher decision 2026-11-16; 02_ALGORITHMS/G12D_PRODUCTION_REGISTRATION.md
+[17:39:42]   606 registered units, 0 complete, 606 to run on 4 worker(s); estimated 21.59 CPU-h
+[17:39:42]   memory: 2 unit(s) running (estimated 0.91 of 1.05 GB budget); next unit waits
+[17:50:20]   unit T1_P10_b000 done in 638.2 s (peak RSS 169 MB)
+[17:50:22]   unit T1_P10_b001 done in 640.1 s (peak RSS 170 MB)
+[18:06:57]   unit T1_P10_b004 done in 995.6 s (peak RSS 169 MB)
+[18:06:57]   unit T1_P10_b002 done in 996.3 s (peak RSS 169 MB)
+[18:06:58]   unit T1_P10_b005 done in 995.3 s (peak RSS 169 MB)
+[18:06:59]   unit T1_P10_b003 done in 997.7 s (peak RSS 170 MB)
+[18:26:52]   unit T1_P10_b006 done in 1194.7 s (peak RSS 169 MB)
+[18:26:56]   unit T1_P10_b007 done in 1197.6 s (peak RSS 170 MB)
+[18:26:56]   unit T1_P10_b008 done in 1197.6 s (peak RSS 170 MB)
+[18:26:56]   unit T1_P10_b009 done in 1197.3 s (peak RSS 169 MB)
+[18:43:35]   unit T1_P10_b010 done in 1002.2 s (peak RSS 170 MB)
+[18:43:36]   unit T1_P10_b011 done in 999.9 s (peak RSS 169 MB)
+[18:43:37]   unit T1_P10_b012 done in 999.9 s (peak RSS 169 MB)
+[18:43:37]   unit T1_P10_b013 done in 1000.4 s (peak RSS 169 MB)
+[18:57:35]   unit T1_P10_b016 done in 837.6 s (peak RSS 169 MB)
+[18:57:35]   unit T1_P10_b017 done in 837.1 s (peak RSS 170 MB)
+[18:57:36]   unit T1_P10_b015 done in 839.3 s (peak RSS 170 MB)
+[18:57:37]   unit T1_P10_b014 done in 841.2 s (peak RSS 170 MB)
+[19:12:11]   unit T1_P10_b019 done in 875.2 s (peak RSS 170 MB)
+[19:12:12]   unit T1_P10_b018 done in 876.7 s (peak RSS 169 MB)
+[19:12:13]   unit T1_P10_b020 done in 876.8 s (peak RSS 169 MB)
+[19:12:15]   unit T1_P10_b021 done in 877.3 s (peak RSS 169 MB)
+[19:25:27]   unit T1_P10_b022 done in 795.9 s (peak RSS 169 MB)
+[19:25:28]   unit T1_P10_b024 done in 794.6 s (peak RSS 170 MB)
+[19:25:29]   unit T1_P10_b023 done in 795.5 s (peak RSS 169 MB)
+[19:25:31]   unit T1_P10_b025 done in 796.0 s (peak RSS 169 MB)
+[19:39:21]   unit T1_P10_b027 done in 831.6 s (peak RSS 170 MB)
+[19:39:21]   unit T1_P10_b026 done in 833.0 s (peak RSS 169 MB)
+[19:39:22]   unit T1_P10_b028 done in 833.0 s (peak RSS 169 MB)
+[19:39:30]   unit T1_P10_b029 done in 837.8 s (peak RSS 169 MB)
+[19:52:47]   unit T1_P10_b030 done in 805.3 s (peak RSS 169 MB)
+[19:52:48]   unit T1_P10_b031 done in 806.1 s (peak RSS 170 MB)
+[19:52:50]   unit T1_P10_b032 done in 806.9 s (peak RSS 171 MB)
+[19:52:55]   unit T1_P10_b033 done in 805.1 s (peak RSS 170 MB)
+[20:07:54]   unit T1_P10_b034 done in 906.6 s (peak RSS 169 MB)
+[20:07:58]   unit T1_P10_b036 done in 908.2 s (peak RSS 169 MB)
+[20:08:00]   unit T1_P10_b035 done in 911.3 s (peak RSS 170 MB)
+[20:08:03]   unit T1_P10_b037 done in 907.2 s (peak RSS 170 MB)
+[20:21:00]   unit T1_P10_b038 done in 785.3 s (peak RSS 170 MB)
+[20:21:06]   unit T1_P10_b039 done in 786.7 s (peak RSS 169 MB)
+[20:21:07]   unit T1_P10_b040 done in 787.1 s (peak RSS 170 MB)
+[20:21:08]   unit T1_P10_b041 done in 785.0 s (peak RSS 169 MB)
+[20:36:31]   unit T1_P10_b042 done in 930.1 s (peak RSS 169 MB)
+[20:36:33]   unit T1_P10_b043 done in 926.5 s (peak RSS 169 MB)
+[20:36:35]   unit T1_P10_b044 done in 927.4 s (peak RSS 170 MB)
+[20:36:38]   unit T1_P10_b045 done in 929.0 s (peak RSS 169 MB)
+[20:51:45]   unit T1_P10_b047 done in 911.9 s (peak RSS 169 MB)
+[20:51:48]   unit T1_P10_b046 done in 917.1 s (peak RSS 169 MB)
+[20:51:53]   unit T1_P10_b049 done in 914.6 s (peak RSS 169 MB)
+[20:51:54]   unit T1_P10_b048 done in 917.9 s (peak RSS 170 MB)
+[21:07:47]   unit T1_P10_b050 done in 960.9 s (peak RSS 169 MB)
+[21:07:51]   unit T1_P10_b051 done in 961.5 s (peak RSS 170 MB)
+[21:07:53]   unit T1_P10_b053 done in 958.9 s (peak RSS 169 MB)
+[21:07:56]   unit T1_P10_b052 done in 962.6 s (peak RSS 169 MB)
+[21:24:42]   unit T1_P10_b054 done in 1013.5 s (peak RSS 169 MB)
+[21:24:43]   unit T1_P10_b055 done in 1011.6 s (peak RSS 169 MB)
+[21:24:46]   unit T1_P10_b056 done in 1012.5 s (peak RSS 170 MB)
+[21:24:50]   unit T1_P10_b057 done in 1013.5 s (peak RSS 169 MB)
+[21:40:41]   unit T1_P10_b059 done in 957.4 s (peak RSS 169 MB)
+[21:40:42]   unit T1_P10_b058 done in 959.3 s (peak RSS 169 MB)
+[21:40:45]   unit T1_P10_b060 done in 957.8 s (peak RSS 169 MB)
+[21:40:50]   unit T1_P10_b061 done in 959.0 s (peak RSS 169 MB)
+[21:56:50]   unit T1_P10_b062 done in 968.8 s (peak RSS 169 MB)
+[21:56:52]   unit T1_P10_b063 done in 969.8 s (peak RSS 169 MB)
+[21:56:56]   unit T1_P10_b064 done in 970.5 s (peak RSS 169 MB)
+[21:57:01]   unit T1_P10_b065 done in 970.9 s (peak RSS 169 MB)
+[22:12:05]   unit T1_P10_b066 done in 913.9 s (peak RSS 169 MB)
+[22:12:08]   unit T1_P10_b067 done in 915.4 s (peak RSS 170 MB)
+[22:12:12]   unit T1_P10_b068 done in 915.9 s (peak RSS 169 MB)
+[22:12:17]   unit T1_P10_b069 done in 916.0 s (peak RSS 169 MB)
+[22:25:41]   unit T1_P10_b070 done in 814.9 s (peak RSS 169 MB)
+[22:25:48]   unit T1_P10_b071 done in 819.0 s (peak RSS 170 MB)
+[22:25:56]   unit T1_P10_b072 done in 823.1 s (peak RSS 169 MB)
+[22:25:58]   unit T1_P10_b073 done in 820.6 s (peak RSS 169 MB)
+[22:38:28]   unit T1_P10_b074 done in 766.6 s (peak RSS 169 MB)
+[22:38:36]   unit T1_P10_b075 done in 768.2 s (peak RSS 170 MB)
+[22:38:45]   unit T1_P10_b076 done in 768.6 s (peak RSS 170 MB)
+[22:38:46]   unit T1_P10_b077 done in 767.0 s (peak RSS 170 MB)
+[22:57:17]   unit T1_P10_b078 done in 1128.5 s (peak RSS 169 MB)
+[22:57:26]   unit T1_P10_b079 done in 1128.7 s (peak RSS 169 MB)
+[22:57:34]   unit T1_P10_b081 done in 1127.2 s (peak RSS 169 MB)
+[22:57:35]   unit T1_P10_b080 done in 1129.3 s (peak RSS 170 MB)
+[23:13:39]   unit T1_P10_b082 done in 980.9 s (peak RSS 169 MB)
+[23:13:51]   unit T1_P10_b083 done in 984.1 s (peak RSS 169 MB)
+[23:13:58]   unit T1_P10_b084 done in 983.4 s (peak RSS 169 MB)
+[23:13:58]   unit T1_P10_b085 done in 982.3 s (peak RSS 169 MB)
+[23:27:38]   unit T1_P10_b086 done in 838.5 s (peak RSS 169 MB)
+[23:27:50]   unit T1_P10_b087 done in 838.6 s (peak RSS 169 MB)
+[23:27:58]   unit T1_P10_b089 done in 840.3 s (peak RSS 169 MB)
+[23:28:00]   unit T1_P10_b088 done in 841.6 s (peak RSS 169 MB)
+[23:42:53]   unit T1_P10_b090 done in 914.5 s (peak RSS 169 MB)
+[23:43:06]   unit T1_P10_b091 done in 916.1 s (peak RSS 169 MB)
+[23:43:17]   unit T1_P10_b092 done in 918.5 s (peak RSS 169 MB)
+[23:43:19]   unit T1_P10_b093 done in 918.9 s (peak RSS 169 MB)
+[23:56:14]   unit T1_P10_b094 done in 795.0 s (peak RSS 169 MB)
+[23:56:21]   unit T1_P10_b095 done in 794.2 s (peak RSS 170 MB)
+[23:56:33]   unit T1_P10_b096 done in 794.3 s (peak RSS 170 MB)
+[23:56:35]   unit T1_P10_b097 done in 795.8 s (peak RSS 169 MB)
+[23:56:35]   memory: 3 unit(s) running (estimated 0.82 of 1.05 GB budget); next unit waits
+[00:07:44]   unit T1_P10_b098 done in 689.0 s (peak RSS 169 MB)
+[00:07:44]   memory: 3 unit(s) running (estimated 0.95 of 1.05 GB budget); next unit waits
+[00:07:46]   unit T1_P10_b099 done in 684.4 s (peak RSS 169 MB)
+[00:07:46]   memory: 3 unit(s) running (estimated 1.03 of 1.05 GB budget); next unit waits
+[00:10:16]   unit T1_P10_refine done in 823.1 s (peak RSS 119 MB)
+[00:10:16]   memory: 3 unit(s) running (estimated 1.00 of 1.05 GB budget); next unit waits
+[00:12:10]   unit T1_P30_refine done in 263.2 s (peak RSS 69 MB)
+[00:12:10]   memory: 3 unit(s) running (estimated 1.02 of 1.05 GB budget); next unit waits
+[00:12:53]   unit T1_P20_b000 done in 308.9 s (peak RSS 114 MB)
+[00:16:08]   unit T1_P20_b001 done in 351.5 s (peak RSS 114 MB)
+[00:19:10]   unit T1_P20_b002 done in 376.6 s (peak RSS 115 MB)
+[00:19:10]   unit T1_P20_b003 done in 376.8 s (peak RSS 114 MB)
+[00:19:48]   unit T1_P20_refine done in 457.9 s (peak RSS 82 MB)
+[00:22:44]   unit T1_P20_b004 done in 396.0 s (peak RSS 115 MB)
+[00:25:52]   unit T1_P20_b005 done in 401.1 s (peak RSS 114 MB)
+[00:25:52]   unit T1_P20_b006 done in 401.5 s (peak RSS 114 MB)
+[00:26:28]   unit T1_P20_b007 done in 399.9 s (peak RSS 114 MB)
+[00:29:09]   unit T1_P20_b008 done in 383.9 s (peak RSS 114 MB)
+[00:32:05]   unit T1_P20_b009 done in 372.3 s (peak RSS 114 MB)
+[00:32:06]   unit T1_P20_b010 done in 373.3 s (peak RSS 115 MB)
+[00:32:41]   unit T1_P20_b011 done in 371.8 s (peak RSS 114 MB)
+[00:35:13]   unit T1_P20_b012 done in 363.5 s (peak RSS 115 MB)
+[00:38:23]   unit T1_P20_b014 done in 376.3 s (peak RSS 115 MB)
+[00:38:24]   unit T1_P20_b013 done in 378.5 s (peak RSS 115 MB)
+[00:39:06]   unit T1_P20_b015 done in 384.7 s (peak RSS 114 MB)
+[00:41:58]   unit T1_P20_b016 done in 404.2 s (peak RSS 114 MB)
+[00:45:30]   unit T1_P20_b017 done in 426.4 s (peak RSS 114 MB)
+[00:45:33]   unit T1_P20_b018 done in 428.9 s (peak RSS 114 MB)
+[00:46:14]   unit T1_P20_b019 done in 427.0 s (peak RSS 114 MB)
+[00:49:08]   unit T1_P20_b020 done in 429.5 s (peak RSS 114 MB)
+[00:52:24]   unit T1_P20_b021 done in 413.5 s (peak RSS 115 MB)
+[00:52:28]   unit T1_P20_b022 done in 414.3 s (peak RSS 114 MB)
+[00:53:08]   unit T1_P20_b023 done in 413.6 s (peak RSS 114 MB)
+[00:55:51]   unit T1_P20_b024 done in 402.0 s (peak RSS 114 MB)
+[00:59:12]   unit T1_P20_b025 done in 406.5 s (peak RSS 114 MB)
+[00:59:17]   unit T1_P20_b026 done in 408.0 s (peak RSS 114 MB)
+[00:59:51]   unit T1_P20_b027 done in 402.7 s (peak RSS 114 MB)
+[01:02:38]   unit T1_P20_b028 done in 406.7 s (peak RSS 114 MB)
+[01:06:12]   unit T1_P20_b029 done in 419.7 s (peak RSS 114 MB)
+[01:06:17]   unit T1_P20_b030 done in 419.8 s (peak RSS 115 MB)
+[01:06:51]   unit T1_P20_b031 done in 419.1 s (peak RSS 114 MB)
+[01:09:33]   unit T1_P20_b032 done in 413.9 s (peak RSS 114 MB)
+[01:12:47]   unit T1_P20_b033 done in 394.1 s (peak RSS 114 MB)
+[01:12:53]   unit T1_P20_b034 done in 394.9 s (peak RSS 114 MB)
+[01:13:29]   unit T1_P20_b035 done in 397.3 s (peak RSS 115 MB)
+[01:16:03]   unit T1_P20_b036 done in 388.9 s (peak RSS 114 MB)
+[01:19:30]   unit T1_P20_b037 done in 402.8 s (peak RSS 114 MB)
+[01:19:38]   unit T1_P20_b038 done in 405.0 s (peak RSS 114 MB)
+[01:20:10]   unit T1_P20_b039 done in 400.5 s (peak RSS 114 MB)
+[01:22:54]   unit T1_P20_b040 done in 410.9 s (peak RSS 114 MB)
+[01:26:09]   unit T1_P20_b041 done in 398.4 s (peak RSS 114 MB)
+[01:26:18]   unit T1_P20_b042 done in 399.1 s (peak RSS 114 MB)
+[01:26:57]   unit T1_P20_b043 done in 406.1 s (peak RSS 114 MB)
+[01:29:47]   unit T1_P20_b044 done in 412.2 s (peak RSS 114 MB)
+[01:33:06]   unit T1_P20_b045 done in 415.9 s (peak RSS 115 MB)
+[01:33:14]   unit T1_P20_b046 done in 415.6 s (peak RSS 114 MB)
+[01:33:48]   unit T1_P20_b047 done in 410.8 s (peak RSS 114 MB)
+[01:36:16]   unit T1_P20_b048 done in 388.1 s (peak RSS 114 MB)
+[01:39:35]   unit T1_P20_b049 done in 388.5 s (peak RSS 115 MB)
+[01:39:43]   unit T1_P20_b050 done in 388.1 s (peak RSS 114 MB)
+[01:40:15]   unit T1_P20_b051 done in 386.4 s (peak RSS 114 MB)
+[01:42:36]   unit T1_P20_b052 done in 380.0 s (peak RSS 114 MB)
+[01:45:47]   unit T1_P20_b053 done in 371.9 s (peak RSS 114 MB)
+[01:45:47]   memory: 3 unit(s) running (free RAM 1.11 GB - next unit would leave < 1 GB); next unit waits
+[01:45:54]   unit T1_P20_b054 done in 370.3 s (peak RSS 115 MB)
+[01:46:27]   unit T1_P20_b055 done in 370.9 s (peak RSS 115 MB)
+[01:48:53]   unit T1_P20_b056 done in 376.4 s (peak RSS 115 MB)
+[01:52:34]   unit T1_P20_b058 done in 399.8 s (peak RSS 114 MB)
+[01:52:34]   memory: 3 unit(s) running (free RAM 1.07 GB - next unit would leave < 1 GB); next unit waits
+[01:52:34]   unit T1_P20_b057 done in 400.4 s (peak RSS 115 MB)
+[01:53:05]   unit T1_P20_b059 done in 397.2 s (peak RSS 114 MB)
+[01:53:05]   memory: 3 unit(s) running (free RAM 1.00 GB - next unit would leave < 1 GB); next unit waits
+[01:55:04]   unit T1_P20_b060 done in 370.1 s (peak RSS 114 MB)
+[01:58:54]   unit T1_P20_b061 done in 379.6 s (peak RSS 114 MB)
+[01:58:55]   unit T1_P20_b062 done in 380.2 s (peak RSS 114 MB)
+[02:02:22]   unit T1_P20_b064 done in 432.1 s (peak RSS 114 MB)
+[02:02:25]   unit T1_P20_b063 done in 434.6 s (peak RSS 114 MB)
+[02:06:09]   unit T1_P20_b065 done in 434.1 s (peak RSS 114 MB)
+[02:06:11]   unit T1_P20_b066 done in 435.7 s (peak RSS 114 MB)
+[02:09:11]   unit T1_P20_b068 done in 405.0 s (peak RSS 114 MB)
+[02:09:12]   unit T1_P20_b067 done in 409.0 s (peak RSS 114 MB)
+[02:12:20]   unit T1_P20_b069 done in 370.4 s (peak RSS 114 MB)
+[02:12:23]   unit T1_P20_b070 done in 371.0 s (peak RSS 114 MB)
+[02:15:16]   unit T1_P20_b071 done in 364.7 s (peak RSS 114 MB)
+[02:15:18]   unit T1_P20_b072 done in 365.4 s (peak RSS 114 MB)
+[02:18:24]   unit T1_P20_b073 done in 362.6 s (peak RSS 114 MB)
+[02:18:25]   unit T1_P20_b074 done in 361.3 s (peak RSS 114 MB)
+[02:21:30]   unit T1_P20_b075 done in 373.2 s (peak RSS 115 MB)
+[02:21:32]   unit T1_P20_b076 done in 373.1 s (peak RSS 114 MB)
+[02:24:39]   unit T1_P20_b077 done in 374.2 s (peak RSS 114 MB)
+[02:24:39]   memory: 3 unit(s) running (free RAM 1.01 GB - next unit would leave < 1 GB); next unit waits
+[02:24:42]   unit T1_P20_b078 done in 376.2 s (peak RSS 115 MB)
+[02:27:46]   unit T1_P20_b079 done in 376.1 s (peak RSS 115 MB)
+[02:27:49]   unit T1_P20_b080 done in 376.4 s (peak RSS 114 MB)
+[02:31:00]   unit T1_P20_b082 done in 372.8 s (peak RSS 114 MB)
+[02:31:00]   unit T1_P20_b081 done in 372.9 s (peak RSS 114 MB)
+[02:33:49]   unit T1_P20_b083 done in 361.6 s (peak RSS 115 MB)
+[02:33:49]   memory: 3 unit(s) running (free RAM 1.12 GB - next unit would leave < 1 GB); next unit waits
+[02:33:49]   unit T1_P20_b084 done in 360.0 s (peak RSS 115 MB)
+[02:37:01]   unit T1_P20_b086 done in 361.2 s (peak RSS 114 MB)
+[02:37:01]   memory: 3 unit(s) running (free RAM 1.10 GB - next unit would leave < 1 GB); next unit waits
+[02:37:03]   unit T1_P20_b085 done in 362.9 s (peak RSS 114 MB)
+[02:39:54]   unit T1_P20_b087 done in 364.4 s (peak RSS 115 MB)
+[02:39:54]   memory: 3 unit(s) running (free RAM 1.11 GB - next unit would leave < 1 GB); next unit waits
+[02:39:55]   unit T1_P20_b088 done in 365.2 s (peak RSS 114 MB)
+[02:43:10]   unit T1_P20_b089 done in 366.9 s (peak RSS 114 MB)
+[02:43:10]   memory: 3 unit(s) running (free RAM 1.03 GB - next unit would leave < 1 GB); next unit waits
+[02:43:10]   unit T1_P20_b090 done in 366.7 s (peak RSS 114 MB)
+[02:45:25]   unit T1_P20_b091 done in 329.9 s (peak RSS 114 MB)
+[02:45:27]   unit T1_P20_b092 done in 331.5 s (peak RSS 114 MB)
+[02:51:25]   unit T1_P20_b093 done in 359.5 s (peak RSS 114 MB)
+[02:51:25]   unit T1_P20_b095 done in 359.5 s (peak RSS 114 MB)
+[02:51:26]   unit T1_P20_b094 done in 360.4 s (peak RSS 114 MB)
+[02:51:27]   unit T1_P20_b096 done in 358.9 s (peak RSS 114 MB)
+[02:55:41]   unit T1_P30_b000 done in 253.7 s (peak RSS 96 MB)
+[02:57:53]   unit T1_P20_b099 done in 386.7 s (peak RSS 114 MB)
+[02:57:54]   unit T1_P20_b098 done in 388.4 s (peak RSS 115 MB)
+[02:57:55]   unit T1_P20_b097 done in 388.9 s (peak RSS 114 MB)
+[02:59:50]   unit T1_P30_b001 done in 248.2 s (peak RSS 96 MB)
+[03:02:04]   unit T1_P30_b002 done in 249.9 s (peak RSS 97 MB)
+[03:02:04]   unit T1_P30_b003 done in 249.0 s (peak RSS 96 MB)
+[03:02:05]   unit T1_P30_b004 done in 249.7 s (peak RSS 96 MB)
+[03:04:05]   unit T1_P30_b005 done in 254.3 s (peak RSS 96 MB)
+[03:06:28]   unit T1_P30_b007 done in 263.4 s (peak RSS 97 MB)
+[03:06:29]   unit T1_P30_b008 done in 263.9 s (peak RSS 97 MB)
+[03:06:30]   unit T1_P30_b006 done in 265.4 s (peak RSS 99 MB)
+[03:08:28]   unit T1_P30_b009 done in 262.3 s (peak RSS 96 MB)
+[03:10:39]   unit T1_P30_b010 done in 250.9 s (peak RSS 96 MB)
+[03:10:41]   unit T1_P30_b011 done in 251.4 s (peak RSS 96 MB)
+[03:10:42]   unit T1_P30_b012 done in 251.4 s (peak RSS 96 MB)
+[03:12:28]   unit T1_P30_b013 done in 240.0 s (peak RSS 97 MB)
+[03:14:37]   unit T1_P30_b014 done in 236.7 s (peak RSS 96 MB)
+[03:14:38]   unit T1_P30_b015 done in 235.9 s (peak RSS 97 MB)
+[03:14:38]   unit T1_P30_b016 done in 236.0 s (peak RSS 96 MB)
+[03:16:23]   unit T1_P30_b017 done in 233.8 s (peak RSS 96 MB)
+[03:18:48]   unit T1_P30_b018 done in 250.2 s (peak RSS 97 MB)
+[03:18:48]   memory: 3 unit(s) running (free RAM 1.08 GB - next unit would leave < 1 GB); next unit waits
+[03:18:48]   unit T1_P30_b020 done in 249.8 s (peak RSS 96 MB)
+[03:18:49]   unit T1_P30_b019 done in 250.4 s (peak RSS 97 MB)
+[03:20:38]   unit T1_P30_b021 done in 254.2 s (peak RSS 97 MB)
+[03:20:38]   memory: 3 unit(s) running (free RAM 1.11 GB - next unit would leave < 1 GB); next unit waits
+[03:23:07]   unit T1_P30_b023 done in 257.5 s (peak RSS 96 MB)
+[03:23:07]   memory: 3 unit(s) running (free RAM 0.91 GB - next unit would leave < 1 GB); next unit waits
+[03:23:07]   unit T1_P30_b024 done in 258.1 s (peak RSS 96 MB)
+[03:23:07]   unit T1_P30_b022 done in 258.6 s (peak RSS 96 MB)
+[03:25:01]   unit T1_P30_b025 done in 260.9 s (peak RSS 97 MB)
+[03:25:01]   memory: 3 unit(s) running (free RAM 1.08 GB - next unit would leave < 1 GB); next unit waits
+[03:27:47]   unit T1_P30_b028 done in 269.9 s (peak RSS 97 MB)
+[03:27:47]   unit T1_P30_b026 done in 270.1 s (peak RSS 97 MB)
+[03:27:48]   unit T1_P30_b027 done in 271.2 s (peak RSS 96 MB)
+[03:29:29]   unit T1_P30_b029 done in 258.2 s (peak RSS 96 MB)
+[03:31:45]   unit T1_P30_b030 done in 237.3 s (peak RSS 98 MB)
+[03:31:45]   memory: 3 unit(s) running (free RAM 1.10 GB - next unit would leave < 1 GB); next unit waits
+[03:31:45]   unit T1_P30_b032 done in 236.5 s (peak RSS 97 MB)
+[03:31:46]   unit T1_P30_b031 done in 238.3 s (peak RSS 97 MB)
+[03:33:27]   unit T1_P30_b033 done in 237.5 s (peak RSS 97 MB)
+[03:33:27]   memory: 3 unit(s) running (free RAM 1.02 GB - next unit would leave < 1 GB); next unit waits
+[03:35:27]   unit T1_P30_b034 done in 222.2 s (peak RSS 96 MB)
+[03:35:29]   unit T1_P30_b035 done in 223.6 s (peak RSS 97 MB)
+[03:35:30]   unit T1_P30_b036 done in 223.7 s (peak RSS 97 MB)
+[03:39:28]   unit T1_P30_b038 done in 238.0 s (peak RSS 96 MB)
+[03:39:28]   memory: 3 unit(s) running (free RAM 1.01 GB - next unit would leave < 1 GB); next unit waits
+[03:39:29]   unit T1_P30_b039 done in 238.7 s (peak RSS 97 MB)
+[03:39:29]   unit T1_P30_b037 done in 238.7 s (peak RSS 96 MB)
+[03:39:30]   unit T1_P30_b040 done in 239.7 s (peak RSS 96 MB)
+[03:43:29]   unit T1_P30_b042 done in 239.1 s (peak RSS 97 MB)
+[03:43:29]   memory: 3 unit(s) running (free RAM 0.99 GB - next unit would leave < 1 GB); next unit waits
+[03:43:29]   unit T1_P30_b041 done in 239.2 s (peak RSS 96 MB)
+[03:43:30]   unit T1_P30_b044 done in 238.9 s (peak RSS 96 MB)
+[03:43:30]   unit T1_P30_b043 done in 239.6 s (peak RSS 97 MB)
+[03:47:31]   unit T1_P30_b048 done in 240.5 s (peak RSS 96 MB)
+[03:47:31]   memory: 3 unit(s) running (free RAM 1.10 GB - next unit would leave < 1 GB); next unit waits
+[03:47:31]   unit T1_P30_b046 done in 240.8 s (peak RSS 96 MB)
+[03:47:32]   unit T1_P30_b045 done in 241.6 s (peak RSS 96 MB)
+[03:47:32]   unit T1_P30_b047 done in 242.0 s (peak RSS 96 MB)
+[03:51:28]   unit T1_P30_b051 done in 235.8 s (peak RSS 97 MB)
+[03:51:28]   memory: 3 unit(s) running (free RAM 1.10 GB - next unit would leave < 1 GB); next unit waits
+[03:51:28]   unit T1_P30_b049 done in 236.8 s (peak RSS 97 MB)
+[03:51:28]   unit T1_P30_b052 done in 235.7 s (peak RSS 97 MB)
+[03:51:29]   unit T1_P30_b050 done in 237.9 s (peak RSS 96 MB)
+[03:55:24]   unit T1_P30_b053 done in 235.2 s (peak RSS 96 MB)
+[03:55:24]   memory: 3 unit(s) running (free RAM 0.97 GB - next unit would leave < 1 GB); next unit waits
+[03:55:25]   unit T1_P30_b054 done in 236.0 s (peak RSS 97 MB)
+[03:55:25]   unit T1_P30_b055 done in 235.9 s (peak RSS 96 MB)
+[03:55:27]   unit T1_P30_b056 done in 237.1 s (peak RSS 97 MB)
+[03:55:27]   memory: 1 unit(s) running (free RAM 1.04 GB - next unit would leave < 1 GB); next unit waits
+[03:59:30]   unit T1_P30_b057 done in 242.6 s (peak RSS 96 MB)
+[03:59:31]   unit T1_P30_b058 done in 242.9 s (peak RSS 96 MB)
+[03:59:32]   unit T1_P30_b059 done in 243.5 s (peak RSS 96 MB)
+[03:59:32]   unit T1_P30_b060 done in 244.2 s (peak RSS 97 MB)
+[04:03:28]   unit T1_P30_b061 done in 237.3 s (peak RSS 96 MB)
+[04:03:28]   unit T1_P30_b062 done in 236.9 s (peak RSS 97 MB)
+[04:03:30]   unit T1_P30_b063 done in 238.0 s (peak RSS 97 MB)
+[04:03:30]   unit T1_P30_b064 done in 237.7 s (peak RSS 96 MB)
+[04:07:26]   unit T1_P30_b066 done in 236.7 s (peak RSS 96 MB)
+[04:07:27]   unit T1_P30_b065 done in 238.6 s (peak RSS 96 MB)
+[04:07:28]   unit T1_P30_b067 done in 237.1 s (peak RSS 96 MB)
+[04:07:28]   unit T1_P30_b068 done in 237.1 s (peak RSS 97 MB)
+[04:11:22]   unit T1_P30_b069 done in 235.8 s (peak RSS 97 MB)
+[04:11:22]   memory: 3 unit(s) running (free RAM 1.05 GB - next unit would leave < 1 GB); next unit waits
+[04:11:23]   unit T1_P30_b070 done in 235.5 s (peak RSS 97 MB)
+[04:11:23]   unit T1_P30_b071 done in 235.0 s (peak RSS 96 MB)
+[04:11:24]   unit T1_P30_b072 done in 235.2 s (peak RSS 96 MB)
+[04:15:20]   unit T1_P30_b073 done in 236.2 s (peak RSS 97 MB)
+[04:15:20]   memory: 3 unit(s) running (free RAM 0.95 GB - next unit would leave < 1 GB); next unit waits
+[04:15:20]   unit T1_P30_b074 done in 236.9 s (peak RSS 96 MB)
+[04:15:21]   unit T1_P30_b075 done in 237.5 s (peak RSS 96 MB)
+[04:15:21]   unit T1_P30_b076 done in 237.3 s (peak RSS 98 MB)
+[04:19:31]   unit T1_P30_b077 done in 249.1 s (peak RSS 97 MB)
+[04:19:31]   memory: 3 unit(s) running (free RAM 1.06 GB - next unit would leave < 1 GB); next unit waits
+[04:19:32]   unit T1_P30_b078 done in 250.3 s (peak RSS 96 MB)
+[04:19:33]   unit T1_P30_b079 done in 250.9 s (peak RSS 97 MB)
+[04:19:33]   unit T1_P30_b080 done in 250.9 s (peak RSS 96 MB)
+[04:23:31]   unit T1_P30_b084 done in 237.7 s (peak RSS 96 MB)
+[04:23:31]   memory: 3 unit(s) running (free RAM 1.00 GB - next unit would leave < 1 GB); next unit waits
+[04:23:32]   unit T1_P30_b081 done in 239.2 s (peak RSS 96 MB)
+[04:23:33]   unit T1_P30_b083 done in 239.6 s (peak RSS 96 MB)
+[04:23:34]   unit T1_P30_b082 done in 241.4 s (peak RSS 97 MB)
+[04:27:39]   unit T1_P30_b085 done in 243.9 s (peak RSS 97 MB)
+[04:27:39]   memory: 3 unit(s) running (free RAM 1.07 GB - next unit would leave < 1 GB); next unit waits
+[04:27:39]   unit T1_P30_b088 done in 243.8 s (peak RSS 96 MB)
+[04:27:39]   unit T1_P30_b086 done in 244.8 s (peak RSS 96 MB)
+[04:27:40]   unit T1_P30_b087 done in 245.3 s (peak RSS 96 MB)
+[04:31:48]   unit T1_P30_b089 done in 247.8 s (peak RSS 97 MB)
+[04:31:48]   memory: 3 unit(s) running (free RAM 1.08 GB - next unit would leave < 1 GB); next unit waits
+[04:31:48]   unit T1_P30_b091 done in 247.7 s (peak RSS 97 MB)
+[04:31:48]   unit T1_P30_b090 done in 248.1 s (peak RSS 96 MB)
+[04:31:49]   unit T1_P30_b092 done in 248.4 s (peak RSS 96 MB)
+[04:35:51]   unit T1_P30_b093 done in 243.0 s (peak RSS 96 MB)
+[04:35:51]   memory: 3 unit(s) running (free RAM 0.96 GB - next unit would leave < 1 GB); next unit waits
+[04:35:53]   unit T1_P30_b094 done in 244.7 s (peak RSS 96 MB)
+[04:35:53]   unit T1_P30_b096 done in 244.0 s (peak RSS 96 MB)
+[04:35:53]   unit T1_P30_b095 done in 244.6 s (peak RSS 98 MB)
+[04:35:53]   memory: 3 unit(s) running (free RAM 1.15 GB - next unit would leave < 1 GB); next unit waits
+[04:39:48]   unit T1_P30_b099 done in 234.4 s (peak RSS 97 MB)
+[04:39:49]   unit T1_P30_b098 done in 235.1 s (peak RSS 97 MB)
+[04:39:49]   unit T1_P30_b097 done in 235.8 s (peak RSS 96 MB)
+[04:39:49]   memory: 3 unit(s) running (estimated 0.90 of 1.05 GB budget); next unit waits
+[04:39:50]   unit T1_P40_b000 done in 184.5 s (peak RSS 90 MB)
+[04:42:53]   unit T1_P40_b001 done in 184.0 s (peak RSS 89 MB)
+[04:42:53]   unit T1_P40_b002 done in 183.9 s (peak RSS 89 MB)
+[04:42:55]   unit T1_P40_b003 done in 184.2 s (peak RSS 89 MB)
+[04:42:55]   unit T1_P40_b004 done in 184.1 s (peak RSS 89 MB)
+[04:46:22]   unit T1_P40_b006 done in 208.4 s (peak RSS 89 MB)
+[04:46:23]   unit T1_P40_b005 done in 209.4 s (peak RSS 89 MB)
+[04:46:24]   unit T1_P40_b007 done in 209.0 s (peak RSS 89 MB)
+[04:46:25]   unit T1_P40_b008 done in 209.0 s (peak RSS 89 MB)
+[04:49:54]   unit T1_P40_b009 done in 210.8 s (peak RSS 89 MB)
+[04:49:55]   unit T1_P40_b010 done in 211.8 s (peak RSS 90 MB)
+[04:49:57]   unit T1_P40_b011 done in 211.8 s (peak RSS 90 MB)
+[04:49:57]   unit T1_P40_b012 done in 212.3 s (peak RSS 89 MB)
+[04:53:11]   unit T1_P40_b013 done in 196.6 s (peak RSS 89 MB)
+[04:53:12]   unit T1_P40_b014 done in 196.4 s (peak RSS 90 MB)
+[04:53:14]   unit T1_P40_b015 done in 196.8 s (peak RSS 89 MB)
+[04:53:15]   unit T1_P40_b016 done in 196.9 s (peak RSS 90 MB)
+[04:56:30]   unit T1_P40_b017 done in 198.6 s (peak RSS 90 MB)
+[04:56:31]   unit T1_P40_b018 done in 197.9 s (peak RSS 90 MB)
+[04:56:34]   unit T1_P40_b019 done in 199.5 s (peak RSS 90 MB)
+[04:56:34]   unit T1_P40_b020 done in 199.2 s (peak RSS 90 MB)
+[04:59:55]   unit T1_P40_b021 done in 204.5 s (peak RSS 89 MB)
+[04:59:56]   unit T1_P40_b022 done in 205.1 s (peak RSS 90 MB)
+[04:59:59]   unit T1_P40_b023 done in 204.7 s (peak RSS 90 MB)
+[05:00:00]   unit T1_P40_b024 done in 205.0 s (peak RSS 89 MB)
+[05:03:16]   unit T1_P40_b025 done in 199.5 s (peak RSS 90 MB)
+[05:03:16]   unit T1_P40_b026 done in 198.9 s (peak RSS 89 MB)
+[05:03:19]   unit T1_P40_b027 done in 199.2 s (peak RSS 90 MB)
+[05:03:20]   unit T1_P40_b028 done in 199.5 s (peak RSS 90 MB)
+[05:06:28]   unit T1_P40_b029 done in 192.0 s (peak RSS 89 MB)
+[05:06:28]   unit T1_P40_b030 done in 191.9 s (peak RSS 90 MB)
+[05:06:32]   unit T1_P40_b032 done in 191.4 s (peak RSS 90 MB)
+[05:06:32]   unit T1_P40_b031 done in 192.3 s (peak RSS 89 MB)
+[05:09:44]   unit T1_P40_b033 done in 195.0 s (peak RSS 89 MB)
+[05:09:44]   unit T1_P40_b034 done in 195.4 s (peak RSS 90 MB)
+[05:09:47]   unit T1_P40_b036 done in 194.8 s (peak RSS 90 MB)
+[05:09:47]   unit T1_P40_b035 done in 195.1 s (peak RSS 89 MB)
+[05:13:02]   unit T1_P40_b037 done in 197.5 s (peak RSS 90 MB)
+[05:13:02]   unit T1_P40_b038 done in 197.6 s (peak RSS 89 MB)
+[05:13:05]   unit T1_P40_b039 done in 197.2 s (peak RSS 91 MB)
+[05:13:05]   unit T1_P40_b040 done in 197.8 s (peak RSS 89 MB)
+[05:16:25]   unit T1_P40_b041 done in 202.6 s (peak RSS 90 MB)
+[05:16:26]   unit T1_P40_b042 done in 203.0 s (peak RSS 90 MB)
+[05:16:28]   unit T1_P40_b043 done in 202.7 s (peak RSS 90 MB)
+[05:16:29]   unit T1_P40_b044 done in 202.7 s (peak RSS 89 MB)
+[05:19:54]   unit T1_P40_b045 done in 208.6 s (peak RSS 90 MB)
+[05:19:55]   unit T1_P40_b046 done in 208.1 s (peak RSS 90 MB)
+[05:19:58]   unit T1_P40_b047 done in 209.0 s (peak RSS 89 MB)
+[05:19:58]   unit T1_P40_b048 done in 208.7 s (peak RSS 90 MB)
+[05:22:53]   unit T1_P40_b050 done in 177.3 s (peak RSS 90 MB)
+[05:22:53]   unit T1_P40_b049 done in 178.0 s (peak RSS 90 MB)
+[05:22:55]   unit T1_P40_b052 done in 176.8 s (peak RSS 90 MB)
+[05:22:56]   unit T1_P40_b051 done in 177.4 s (peak RSS 90 MB)
+[05:25:51]   unit T1_P40_b054 done in 177.4 s (peak RSS 89 MB)
+[05:25:51]   unit T1_P40_b053 done in 177.8 s (peak RSS 90 MB)
+[05:25:54]   unit T1_P40_b055 done in 177.9 s (peak RSS 89 MB)
+[05:25:55]   unit T1_P40_b056 done in 178.4 s (peak RSS 90 MB)
+[05:28:59]   unit T1_P40_b058 done in 187.2 s (peak RSS 89 MB)
+[05:28:59]   unit T1_P40_b057 done in 187.3 s (peak RSS 89 MB)
+[05:29:02]   unit T1_P40_b059 done in 188.0 s (peak RSS 89 MB)
+[05:29:04]   unit T1_P40_b060 done in 189.1 s (peak RSS 90 MB)
+[05:32:06]   unit T1_P40_b062 done in 186.6 s (peak RSS 90 MB)
+[05:32:07]   unit T1_P40_b061 done in 187.1 s (peak RSS 90 MB)
+[05:32:10]   unit T1_P40_b063 done in 187.6 s (peak RSS 90 MB)
+[05:32:13]   unit T1_P40_b064 done in 187.7 s (peak RSS 90 MB)
+[05:35:04]   unit T1_P40_b065 done in 177.2 s (peak RSS 90 MB)
+[05:35:05]   unit T1_P40_b066 done in 178.2 s (peak RSS 90 MB)
+[05:35:11]   unit T1_P40_b067 done in 180.2 s (peak RSS 90 MB)
+[05:35:12]   unit T1_P40_b068 done in 179.3 s (peak RSS 90 MB)
+[05:38:11]   unit T1_P40_b069 done in 187.0 s (peak RSS 90 MB)
+[05:38:13]   unit T1_P40_b070 done in 187.3 s (peak RSS 89 MB)
+[05:38:19]   unit T1_P40_b071 done in 187.1 s (peak RSS 90 MB)
+[05:38:19]   unit T1_P40_b072 done in 186.7 s (peak RSS 90 MB)
+[05:41:25]   unit T1_P40_b073 done in 192.8 s (peak RSS 89 MB)
+[05:41:27]   unit T1_P40_b074 done in 193.4 s (peak RSS 90 MB)
+[05:41:33]   unit T1_P40_b075 done in 193.6 s (peak RSS 89 MB)
+[05:41:33]   unit T1_P40_b076 done in 193.5 s (peak RSS 90 MB)
+[05:44:27]   unit T1_P40_b077 done in 180.9 s (peak RSS 91 MB)
+[05:44:29]   unit T1_P40_b078 done in 181.4 s (peak RSS 89 MB)
+[05:44:35]   unit T1_P40_b079 done in 181.5 s (peak RSS 90 MB)
+[05:44:35]   unit T1_P40_b080 done in 181.6 s (peak RSS 90 MB)
+[05:47:29]   unit T1_P40_b081 done in 181.6 s (peak RSS 90 MB)
+[05:47:31]   unit T1_P40_b082 done in 181.5 s (peak RSS 89 MB)
+[05:47:38]   unit T1_P40_b084 done in 182.4 s (peak RSS 90 MB)
+[05:47:39]   unit T1_P40_b083 done in 183.1 s (peak RSS 90 MB)
+[05:50:29]   unit T1_P40_b085 done in 179.4 s (peak RSS 90 MB)
+[05:50:31]   unit T1_P40_b086 done in 179.6 s (peak RSS 89 MB)
+[05:50:38]   unit T1_P40_b087 done in 179.2 s (peak RSS 89 MB)
+[05:50:39]   unit T1_P40_b088 done in 179.7 s (peak RSS 90 MB)
+[05:53:43]   unit T1_P40_b089 done in 193.4 s (peak RSS 90 MB)
+[05:53:47]   unit T1_P40_b090 done in 194.9 s (peak RSS 90 MB)
+[05:53:53]   unit T1_P40_b091 done in 194.9 s (peak RSS 90 MB)
+[05:53:54]   unit T1_P40_b092 done in 194.9 s (peak RSS 90 MB)
+[05:56:46]   unit T1_P40_b093 done in 182.3 s (peak RSS 89 MB)
+[05:56:50]   unit T1_P40_b094 done in 182.1 s (peak RSS 89 MB)
+[05:56:57]   unit T1_P40_b095 done in 182.9 s (peak RSS 90 MB)
+[05:56:57]   unit T1_P40_b096 done in 182.6 s (peak RSS 89 MB)
+[06:00:01]   unit T1_P40_b097 done in 194.1 s (peak RSS 90 MB)
+[06:00:04]   unit T1_P40_b098 done in 194.3 s (peak RSS 90 MB)
+[06:00:11]   unit T1_P40_b099 done in 193.6 s (peak RSS 90 MB)
+[06:00:11]   memory: 3 unit(s) running (estimated 0.84 of 1.05 GB budget); next unit waits
+[06:00:53]   unit T1_P40_refine done in 235.7 s (peak RSS 64 MB)
+[06:00:53]   memory: 3 unit(s) running (estimated 0.84 of 1.05 GB budget); next unit waits
+[06:01:27]   unit T1_P70_b000 done in 85.9 s (peak RSS 77 MB)
+[06:01:30]   unit T1_P70_b001 done in 85.5 s (peak RSS 77 MB)
+[06:02:30]   unit T1_P70_b002 done in 96.3 s (peak RSS 78 MB)
+[06:03:10]   unit T1_P70_b003 done in 102.8 s (peak RSS 78 MB)
+[06:03:11]   unit T1_P70_b004 done in 102.5 s (peak RSS 77 MB)
+[06:03:13]   unit T1_P70_b005 done in 102.4 s (peak RSS 77 MB)
+[06:04:09]   unit T1_P70_b006 done in 98.7 s (peak RSS 77 MB)
+[06:04:50]   unit T1_P70_b008 done in 98.3 s (peak RSS 77 MB)
+[06:04:50]   unit T1_P70_b007 done in 98.8 s (peak RSS 77 MB)
+[06:04:53]   unit T1_P70_b009 done in 98.7 s (peak RSS 78 MB)
+[06:05:51]   unit T1_P70_b010 done in 100.8 s (peak RSS 77 MB)
+[06:06:32]   unit T1_P70_b011 done in 102.3 s (peak RSS 76 MB)
+[06:06:33]   unit T1_P70_b012 done in 102.1 s (peak RSS 77 MB)
+[06:06:36]   unit T1_P70_b013 done in 102.4 s (peak RSS 78 MB)
+[06:07:32]   unit T1_P70_b014 done in 100.9 s (peak RSS 77 MB)
+[06:08:14]   unit T1_P70_b015 done in 100.6 s (peak RSS 76 MB)
+[06:08:14]   unit T1_P70_b016 done in 101.2 s (peak RSS 77 MB)
+[06:08:17]   unit T1_P70_b017 done in 100.8 s (peak RSS 77 MB)
+[06:09:11]   unit T1_P70_b018 done in 97.9 s (peak RSS 77 MB)
+[06:09:53]   unit T1_P70_b019 done in 98.5 s (peak RSS 77 MB)
+[06:09:53]   unit T1_P70_b020 done in 98.3 s (peak RSS 77 MB)
+[06:09:56]   unit T1_P70_b021 done in 98.2 s (peak RSS 77 MB)
+[06:10:49]   unit T1_P70_b022 done in 97.8 s (peak RSS 77 MB)
+[06:11:32]   unit T1_P70_b023 done in 98.5 s (peak RSS 77 MB)
+[06:11:32]   unit T1_P70_b024 done in 98.6 s (peak RSS 78 MB)
+[06:11:35]   unit T1_P70_b025 done in 98.9 s (peak RSS 78 MB)
+[06:12:28]   unit T1_P70_b026 done in 97.7 s (peak RSS 77 MB)
+[06:13:12]   unit T1_P70_b027 done in 99.1 s (peak RSS 77 MB)
+[06:13:12]   unit T1_P70_b028 done in 99.1 s (peak RSS 77 MB)
+[06:13:15]   unit T1_P70_b029 done in 99.0 s (peak RSS 78 MB)
+[06:14:10]   unit T1_P70_b030 done in 101.4 s (peak RSS 78 MB)
+[06:14:54]   unit T1_P70_b031 done in 101.7 s (peak RSS 77 MB)
+[06:14:55]   unit T1_P70_b032 done in 102.2 s (peak RSS 78 MB)
+[06:14:57]   unit T1_P70_b033 done in 102.1 s (peak RSS 79 MB)
+[06:15:48]   unit T1_P70_b034 done in 98.2 s (peak RSS 78 MB)
+[06:16:34]   unit T1_P70_b035 done in 99.4 s (peak RSS 77 MB)
+[06:16:35]   unit T1_P70_b036 done in 99.3 s (peak RSS 77 MB)
+[06:16:37]   unit T1_P70_b037 done in 99.2 s (peak RSS 77 MB)
+[06:17:29]   unit T1_P70_b038 done in 100.1 s (peak RSS 77 MB)
+[06:18:17]   unit T1_P70_b039 done in 102.4 s (peak RSS 77 MB)
+[06:18:18]   unit T1_P70_b040 done in 102.4 s (peak RSS 78 MB)
+[06:18:20]   unit T1_P70_b041 done in 102.2 s (peak RSS 77 MB)
+[06:19:14]   unit T1_P70_b042 done in 103.8 s (peak RSS 78 MB)
+[06:20:02]   unit T1_P70_b043 done in 103.8 s (peak RSS 77 MB)
+[06:20:02]   unit T1_P70_b044 done in 103.9 s (peak RSS 77 MB)
+[06:20:05]   unit T1_P70_b045 done in 104.3 s (peak RSS 76 MB)
+[06:20:58]   unit T1_P70_b046 done in 103.3 s (peak RSS 77 MB)
+[06:21:47]   unit T1_P70_b048 done in 104.0 s (peak RSS 78 MB)
+[06:21:47]   unit T1_P70_b047 done in 104.5 s (peak RSS 78 MB)
+[06:21:50]   unit T1_P70_b049 done in 104.7 s (peak RSS 77 MB)
+[06:22:43]   unit T1_P70_b050 done in 104.2 s (peak RSS 76 MB)
+[06:23:31]   unit T1_P70_b051 done in 103.3 s (peak RSS 78 MB)
+[06:23:31]   unit T1_P70_b052 done in 103.4 s (peak RSS 76 MB)
+[06:23:34]   unit T1_P70_b053 done in 103.7 s (peak RSS 77 MB)
+[06:24:22]   unit T1_P70_b054 done in 98.6 s (peak RSS 77 MB)
+[06:25:10]   unit T1_P70_b056 done in 98.7 s (peak RSS 77 MB)
+[06:25:11]   unit T1_P70_b055 done in 99.3 s (peak RSS 77 MB)
+[06:25:14]   unit T1_P70_b057 done in 99.1 s (peak RSS 77 MB)
+[06:26:00]   unit T1_P70_b058 done in 97.8 s (peak RSS 78 MB)
+[06:26:48]   unit T1_P70_b059 done in 97.7 s (peak RSS 78 MB)
+[06:26:49]   unit T1_P70_b060 done in 97.9 s (peak RSS 77 MB)
+[06:26:53]   unit T1_P70_b061 done in 98.3 s (peak RSS 77 MB)
+[06:27:40]   unit T1_P70_b062 done in 98.7 s (peak RSS 77 MB)
+[06:28:28]   unit T1_P70_b063 done in 98.6 s (peak RSS 76 MB)
+[06:28:28]   unit T1_P70_b064 done in 98.5 s (peak RSS 77 MB)
+[06:28:32]   unit T1_P70_b065 done in 99.0 s (peak RSS 77 MB)
+[06:29:18]   unit T1_P70_b066 done in 97.6 s (peak RSS 78 MB)
+[06:30:08]   unit T1_P70_b067 done in 99.9 s (peak RSS 76 MB)
+[06:30:09]   unit T1_P70_b068 done in 100.4 s (peak RSS 77 MB)
+[06:30:13]   unit T1_P70_b069 done in 100.2 s (peak RSS 76 MB)
+[06:31:01]   unit T1_P70_b070 done in 102.5 s (peak RSS 76 MB)
+[06:31:51]   unit T1_P70_b071 done in 101.8 s (peak RSS 77 MB)
+[06:31:51]   unit T1_P70_b072 done in 101.7 s (peak RSS 77 MB)
+[06:31:56]   unit T1_P70_b073 done in 102.3 s (peak RSS 77 MB)
+[06:32:41]   unit T1_P70_b074 done in 98.8 s (peak RSS 77 MB)
+[06:33:31]   unit T1_P70_b075 done in 99.2 s (peak RSS 78 MB)
+[06:33:31]   unit T1_P70_b076 done in 99.2 s (peak RSS 77 MB)
+[06:33:36]   unit T1_P70_b077 done in 99.5 s (peak RSS 78 MB)
+[06:34:20]   unit T1_P70_b078 done in 98.3 s (peak RSS 78 MB)
+[06:35:12]   unit T1_P70_b079 done in 100.6 s (peak RSS 77 MB)
+[06:35:12]   unit T1_P70_b080 done in 100.5 s (peak RSS 77 MB)
+[06:35:17]   unit T1_P70_b081 done in 100.9 s (peak RSS 77 MB)
+[06:36:02]   unit T1_P70_b082 done in 102.0 s (peak RSS 77 MB)
+[06:36:55]   unit T1_P70_b084 done in 102.2 s (peak RSS 78 MB)
+[06:36:55]   unit T1_P70_b083 done in 102.8 s (peak RSS 78 MB)
+[06:37:00]   unit T1_P70_b085 done in 102.5 s (peak RSS 78 MB)
+[06:37:44]   unit T1_P70_b086 done in 101.5 s (peak RSS 77 MB)
+[06:38:37]   unit T1_P70_b087 done in 101.6 s (peak RSS 76 MB)
+[06:38:38]   unit T1_P70_b088 done in 102.5 s (peak RSS 78 MB)
+[06:38:43]   unit T1_P70_b089 done in 102.2 s (peak RSS 77 MB)
+[06:39:28]   unit T1_P70_b090 done in 103.3 s (peak RSS 77 MB)
+[06:40:22]   unit T1_P70_b091 done in 104.2 s (peak RSS 77 MB)
+[06:40:23]   unit T1_P70_b092 done in 104.3 s (peak RSS 77 MB)
+[06:40:28]   unit T1_P70_b093 done in 104.3 s (peak RSS 77 MB)
+[06:41:14]   unit T1_P70_b094 done in 104.7 s (peak RSS 76 MB)
+[06:42:09]   unit T1_P70_b095 done in 106.0 s (peak RSS 77 MB)
+[06:42:10]   unit T1_P70_b096 done in 106.2 s (peak RSS 78 MB)
+[06:42:15]   unit T1_P70_b097 done in 106.3 s (peak RSS 77 MB)
+[06:42:57]   unit T1_P70_b098 done in 102.6 s (peak RSS 77 MB)
+[06:43:30]   unit T1_P100_b000 done in 75.1 s (peak RSS 72 MB)
+[06:43:52]   unit T1_P70_b099 done in 102.2 s (peak RSS 76 MB)
+[06:44:14]   unit T1_P100_b001 done in 76.8 s (peak RSS 73 MB)
+[06:44:31]   unit T1_P70_refine done in 140.2 s (peak RSS 56 MB)
+[06:44:51]   unit T1_P100_b002 done in 80.0 s (peak RSS 72 MB)
+[06:45:15]   unit T1_P100_b003 done in 82.6 s (peak RSS 73 MB)
+[06:45:38]   unit T1_P100_b004 done in 83.3 s (peak RSS 73 MB)
+[06:45:52]   unit T1_P100_b005 done in 80.9 s (peak RSS 73 MB)
+[06:46:12]   unit T1_P100_b006 done in 80.6 s (peak RSS 72 MB)
+[06:46:32]   unit T1_P100_b007 done in 76.1 s (peak RSS 73 MB)
+[06:46:51]   unit T1_P100_b008 done in 72.3 s (peak RSS 72 MB)
+[06:47:04]   unit T1_P100_b009 done in 71.4 s (peak RSS 72 MB)
+[06:47:24]   unit T1_P100_b010 done in 71.0 s (peak RSS 72 MB)
+[06:47:43]   unit T1_P100_b011 done in 70.6 s (peak RSS 73 MB)
+[06:48:02]   unit T1_P100_b012 done in 70.3 s (peak RSS 72 MB)
+[06:48:15]   unit T1_P100_b013 done in 70.4 s (peak RSS 72 MB)
+[06:48:34]   unit T1_P100_b014 done in 69.8 s (peak RSS 72 MB)
+[06:48:53]   unit T1_P100_b015 done in 69.8 s (peak RSS 72 MB)
+[06:49:13]   unit T1_P100_b016 done in 70.2 s (peak RSS 73 MB)
+[06:49:26]   unit T1_P100_b017 done in 69.9 s (peak RSS 73 MB)
+[06:49:45]   unit T1_P100_b018 done in 69.9 s (peak RSS 73 MB)
+[06:50:04]   unit T1_P100_b019 done in 69.9 s (peak RSS 73 MB)
+[06:50:23]   unit T1_P100_b020 done in 69.8 s (peak RSS 73 MB)
+[06:50:36]   unit T1_P100_b021 done in 69.5 s (peak RSS 73 MB)
+[06:50:55]   unit T1_P100_b022 done in 69.4 s (peak RSS 73 MB)
+[06:51:14]   unit T1_P100_b023 done in 69.3 s (peak RSS 73 MB)
+[06:51:33]   unit T1_P100_b024 done in 69.5 s (peak RSS 72 MB)
+[06:51:47]   unit T1_P100_b025 done in 70.2 s (peak RSS 72 MB)
+[06:52:06]   unit T1_P100_b026 done in 70.6 s (peak RSS 72 MB)
+[06:52:26]   unit T1_P100_b027 done in 71.0 s (peak RSS 73 MB)
+[06:52:45]   unit T1_P100_b028 done in 71.2 s (peak RSS 73 MB)
+[06:52:58]   unit T1_P100_b029 done in 70.5 s (peak RSS 73 MB)
+[06:53:16]   unit T1_P100_b030 done in 69.6 s (peak RSS 73 MB)
+[06:53:36]   unit T1_P100_b031 done in 70.1 s (peak RSS 72 MB)
+[06:53:55]   unit T1_P100_b032 done in 69.3 s (peak RSS 72 MB)
+[06:54:08]   unit T1_P100_b033 done in 69.5 s (peak RSS 73 MB)
+[06:54:27]   unit T1_P100_b034 done in 69.8 s (peak RSS 72 MB)
+[06:54:47]   unit T1_P100_b035 done in 70.2 s (peak RSS 72 MB)
+[06:55:05]   unit T1_P100_b036 done in 69.2 s (peak RSS 72 MB)
+[06:55:18]   unit T1_P100_b037 done in 69.4 s (peak RSS 73 MB)
+[06:55:37]   unit T1_P100_b038 done in 69.6 s (peak RSS 73 MB)
+[06:55:57]   unit T1_P100_b039 done in 69.4 s (peak RSS 73 MB)
+[06:56:16]   unit T1_P100_b040 done in 69.7 s (peak RSS 73 MB)
+[06:56:28]   unit T1_P100_b041 done in 69.4 s (peak RSS 73 MB)
+[06:56:48]   unit T1_P100_b042 done in 70.8 s (peak RSS 73 MB)
+[06:57:09]   unit T1_P100_b043 done in 71.2 s (peak RSS 72 MB)
+[06:57:28]   unit T1_P100_b044 done in 71.7 s (peak RSS 73 MB)
+[06:57:40]   unit T1_P100_b045 done in 71.3 s (peak RSS 73 MB)
+[06:58:00]   unit T1_P100_b046 done in 71.0 s (peak RSS 73 MB)
+[06:58:20]   unit T1_P100_b047 done in 70.4 s (peak RSS 73 MB)
+[06:58:38]   unit T1_P100_b048 done in 69.3 s (peak RSS 73 MB)
+[06:58:51]   unit T1_P100_b049 done in 69.6 s (peak RSS 73 MB)
+[06:59:10]   unit T1_P100_b050 done in 69.8 s (peak RSS 72 MB)
+[06:59:30]   unit T1_P100_b051 done in 69.4 s (peak RSS 72 MB)
+[06:59:48]   unit T1_P100_b052 done in 69.5 s (peak RSS 72 MB)
+[07:00:01]   unit T1_P100_b053 done in 69.6 s (peak RSS 73 MB)
+[07:00:20]   unit T1_P100_b054 done in 69.1 s (peak RSS 73 MB)
+[07:00:41]   unit T1_P100_b055 done in 70.2 s (peak RSS 72 MB)
+[07:01:00]   unit T1_P100_b056 done in 70.9 s (peak RSS 73 MB)
+[07:01:12]   unit T1_P100_b057 done in 70.5 s (peak RSS 72 MB)
+[07:01:32]   unit T1_P100_b058 done in 71.2 s (peak RSS 73 MB)
+[07:01:51]   unit T1_P100_b059 done in 69.9 s (peak RSS 73 MB)
+[07:02:11]   unit T1_P100_b060 done in 70.6 s (peak RSS 72 MB)
+[07:02:25]   unit T1_P100_b061 done in 71.7 s (peak RSS 72 MB)
+[07:02:46]   unit T1_P100_b062 done in 73.3 s (peak RSS 73 MB)
+[07:03:06]   unit T1_P100_b063 done in 73.5 s (peak RSS 72 MB)
+[07:03:27]   unit T1_P100_b064 done in 75.2 s (peak RSS 73 MB)
+[07:03:42]   unit T1_P100_b065 done in 76.6 s (peak RSS 72 MB)
+[07:04:04]   unit T1_P100_b066 done in 77.4 s (peak RSS 73 MB)
+[07:04:26]   unit T1_P100_b067 done in 79.5 s (peak RSS 73 MB)
+[07:04:49]   unit T1_P100_b068 done in 80.9 s (peak RSS 73 MB)
+[07:05:02]   unit T1_P100_b069 done in 79.2 s (peak RSS 73 MB)
+[07:05:23]   unit T1_P100_b070 done in 78.5 s (peak RSS 73 MB)
+[07:05:44]   unit T1_P100_b071 done in 77.6 s (peak RSS 73 MB)
+[07:06:08]   unit T1_P100_b072 done in 78.5 s (peak RSS 72 MB)
+[07:06:21]   unit T1_P100_b073 done in 78.8 s (peak RSS 73 MB)
+[07:06:44]   unit T1_P100_b074 done in 79.8 s (peak RSS 73 MB)
+[07:07:06]   unit T1_P100_b075 done in 81.3 s (peak RSS 73 MB)
+[07:07:33]   unit T1_P100_b076 done in 84.6 s (peak RSS 72 MB)
+[07:07:47]   unit T1_P100_b077 done in 85.3 s (peak RSS 72 MB)
+[07:08:11]   unit T1_P100_b078 done in 86.1 s (peak RSS 73 MB)
+[07:08:33]   unit T1_P100_b079 done in 86.9 s (peak RSS 73 MB)
+[07:08:59]   unit T1_P100_b080 done in 85.5 s (peak RSS 73 MB)
+[07:09:13]   unit T1_P100_b081 done in 85.1 s (peak RSS 72 MB)
+[07:09:35]   unit T1_P100_b082 done in 83.6 s (peak RSS 73 MB)
+[07:09:58]   unit T1_P100_b083 done in 83.6 s (peak RSS 73 MB)
+[07:10:23]   unit T1_P100_b084 done in 83.1 s (peak RSS 72 MB)
+[07:10:38]   unit T1_P100_b085 done in 84.1 s (peak RSS 72 MB)
+[07:11:01]   unit T1_P100_b086 done in 85.3 s (peak RSS 73 MB)
+[07:11:23]   unit T1_P100_b087 done in 84.2 s (peak RSS 73 MB)
+[07:11:48]   unit T1_P100_b088 done in 84.3 s (peak RSS 73 MB)
+[07:12:01]   unit T1_P100_b089 done in 83.3 s (peak RSS 73 MB)
+[07:12:26]   unit T1_P100_b090 done in 84.2 s (peak RSS 73 MB)
+[07:12:49]   unit T1_P100_b091 done in 85.4 s (peak RSS 72 MB)
+[07:13:16]   unit T1_P100_b092 done in 87.6 s (peak RSS 72 MB)
+[07:13:31]   unit T1_P100_b093 done in 89.3 s (peak RSS 73 MB)
+[07:13:55]   unit T1_P100_b094 done in 88.8 s (peak RSS 72 MB)
+[07:14:19]   unit T1_P100_b095 done in 89.9 s (peak RSS 72 MB)
+[07:14:46]   unit T1_P100_b096 done in 89.2 s (peak RSS 73 MB)
+[07:15:00]   unit T1_P100_b097 done in 88.0 s (peak RSS 73 MB)
+[07:15:17]   unit T1_P100_b098 done in 80.8 s (peak RSS 72 MB)
+[07:15:30]   unit T1_P100_b099 done in 69.9 s (peak RSS 73 MB)
+[07:16:01]   unit T1_P100_refine done in 74.3 s (peak RSS 53 MB)
+[07:16:06] Traceback (most recent call last):
+  File "D:\Paper_SNN_MQCLE\revision_v6\08_CODE\reviewer_pipeline\cli.py", line 273, in main
+    status[name] = st = fn()
+                        ~~^^
+  File "D:\Paper_SNN_MQCLE\revision_v6\08_CODE\reviewer_pipeline\cli.py", line 268, in <lambda>
+    ("2a", "2a G12-A diagnostic", lambda: stage_g12a(cfg, out, L, args, t0)), ("3", "3 Tully production (G12-D)", lambda: stage_units("3", cfg, out, L, args, plan, t0)),
+                                                                                                                          ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Paper_SNN_MQCLE\revision_v6\08_CODE\reviewer_pipeline\cli.py", line 174, in stage_units
+    res = production.analyze(sc, d / "units", raw, mode=sc["mode"]); production.write_outputs(res, d, production.References(raw), sc); st = res["gate"]["status"]
+  File "D:\Paper_SNN_MQCLE\revision_v6\08_CODE\reviewer_pipeline\production.py", line 167, in analyze
+    Q = refs.qcle(P0, o, t); e.update(qcle=Q, direct_minus_qcle=m0 + md - Q)
+KeyError: 't = 343.0 is not a saved QCLE P70 frame'
+
+[07:16:06] exit code 1 (error)
+[08:08:46] run 2026-11-17T13:08:46Z: config configs\reviewer_suite.yaml, stages ['0', '1', '3', '3c'], platform win32
+[08:08:47] stage 0 PASS (references 38, mismatch 0; code mismatch 0; config problems 0; missing deps 0)
+[08:08:47] plan: 4 worker(s) x 1 thread, RAM budget 0.935 GB, unit <= 0.45 GB; hardware {'platform': 'win32', 'native_windows': True, 'logical_cpus': 4, 'usable_cpus': 4, 'physical_cores': 4, 'ram_total_gb': 15.74899673461914, 'ram_available_gb': 1.9351844787597656}; memory budget 0.94 GB holds 2 of the largest units (model 0.45 GB) at once; units are admitted by estimated memory (refined from measured peaks), so the budget is never exceeded; free RAM or lower --reserve-ram-gb (now 1 GB) to allow more
+[08:08:47] stage 1 part existing: PASS (cached: dependencies unchanged)
+[08:09:39] stage 1 part g12d: PASS (streams ok, checkpoints ok, reconstruction ok, references ok, linear_functional ok, unit_replay ok, N3_forward_jets_vs_adjoint ok, memory_stability ok, analysis_coverage_all_P0 ok, test_mode_status ok; 52.4 s)
+[08:09:39] stage 1 PASS
+[08:09:39] 3: retained G12 pilot gate FAIL (unchanged); production authorised: G12-D researcher decision 2026-11-16; 02_ALGORITHMS/G12D_PRODUCTION_REGISTRATION.md
+[08:09:41]   606 registered units, 606 complete, 0 to run on 4 worker(s); estimated 0.00 CPU-h
+[08:09:46] 3: population gate FAIL (Bonferroni FAIL); resolved regressions ['P10|3000:p2', 'P10|3000:re_c12', 'P10|3000:im_c12', 'P10|3600:p2', 'P10|3600:re_c12', 'P10|3600:im_c12', 'P10|6000:p2', 'P10|6000:re_c12', 'P10|6000:im_c12', 'P20|3000:p2', 'P20|3000:re_c12', 'P20|3000:im_c12']
+[08:09:46] 3: FAIL
+[08:09:46]   41 registered units, 0 complete, 41 to run on 4 worker(s); estimated 4.57 CPU-h
+[08:09:46]   memory: 3 unit(s) running (estimated 0.93 of 0.94 GB budget); next unit waits
+[08:22:48]   unit C6_P30_b001 done in 780.8 s (peak RSS 100 MB)
+[08:22:52]   unit C6_P30_b000 done in 785.5 s (peak RSS 101 MB)
+[08:26:32]   unit C6_P30_refine done in 1004.6 s (peak RSS 70 MB)
+[08:42:24]   unit C6_P30_b004 done in 1167.8 s (peak RSS 101 MB)
+[08:42:24]   unit C6_P30_b002 done in 1168.2 s (peak RSS 102 MB)
+[08:42:24]   unit C6_P30_b003 done in 1168.8 s (peak RSS 102 MB)
+[08:46:04]   unit C6_P30_b005 done in 1171.3 s (peak RSS 102 MB)
+[09:00:17]   unit C6_P30_b008 done in 1067.8 s (peak RSS 103 MB)
+[09:00:18]   unit C6_P30_b006 done in 1068.7 s (peak RSS 102 MB)
+[09:00:18]   unit C6_P30_b007 done in 1069.0 s (peak RSS 102 MB)
+[09:03:24]   unit C6_P30_b009 done in 1039.6 s (peak RSS 102 MB)
+[09:17:51]   unit C6_P30_b012 done in 1052.2 s (peak RSS 102 MB)
+[09:17:51]   unit C6_P30_b010 done in 1053.5 s (peak RSS 101 MB)
+[09:17:53]   unit C6_P30_b011 done in 1054.3 s (peak RSS 100 MB)
+[09:21:13]   unit C6_P30_b013 done in 1068.0 s (peak RSS 102 MB)
+[09:35:57]   unit C6_P30_b014 done in 1084.7 s (peak RSS 102 MB)
+[09:35:57]   unit C6_P30_b015 done in 1084.7 s (peak RSS 102 MB)
+[09:35:58]   unit C6_P30_b016 done in 1084.6 s (peak RSS 102 MB)
+[09:39:43]   unit C6_P30_b017 done in 1110.2 s (peak RSS 102 MB)
+[09:57:20]   unit C6_P30_b019 done in 1282.9 s (peak RSS 102 MB)
+[09:57:21]   unit C6_P30_b020 done in 1282.4 s (peak RSS 101 MB)
+[09:57:21]   unit C6_P30_b018 done in 1283.6 s (peak RSS 101 MB)
+[10:00:43]   unit C6_P30_b021 done in 1259.3 s (peak RSS 100 MB)
+[10:17:31]   unit C6_P30_b022 done in 1209.6 s (peak RSS 102 MB)
+[10:17:32]   unit C6_P30_b023 done in 1210.5 s (peak RSS 102 MB)
+[10:17:34]   unit C6_P30_b024 done in 1213.0 s (peak RSS 101 MB)
+[10:22:06]   unit C6_P30_b025 done in 1282.2 s (peak RSS 103 MB)
+[10:37:32]   unit C6_P30_b027 done in 1199.0 s (peak RSS 102 MB)
+[10:37:34]   unit C6_P30_b028 done in 1198.6 s (peak RSS 102 MB)
+[10:37:34]   unit C6_P30_b026 done in 1202.7 s (peak RSS 100 MB)
+[10:40:16]   unit C6_P30_b029 done in 1088.5 s (peak RSS 101 MB)
+[10:42:55]   unit C6_P30_b032 FAILED: worker process died (BrokenProcessPool('A process in the process pool was terminated abruptly while the future was running or pending.')); possible memory exhaustion
+[17:30:48] run 2026-11-17T22:30:48Z: config configs\reviewer_suite.yaml, stages ['0', '1', '3', '3c'], platform win32
+[17:30:50] stage 0 PASS (references 38, mismatch 0; code mismatch 0; config problems 0; missing deps 0)
+[17:30:50] plan: 4 worker(s) x 1 thread, RAM budget 2.922 GB, unit <= 0.45 GB; hardware {'platform': 'win32', 'native_windows': True, 'logical_cpus': 4, 'usable_cpus': 4, 'physical_cores': 4, 'ram_total_gb': 15.74899673461914, 'ram_available_gb': 3.9222030639648438}; 
+[17:30:50] stage 1 part existing: PASS (cached: dependencies unchanged)
+[17:30:50] stage 1 part g12d: PASS (cached: dependencies unchanged)
+[17:30:50] stage 1 PASS
+[17:30:50] 3: retained G12 pilot gate FAIL (unchanged); production authorised: G12-D researcher decision 2026-11-16; 02_ALGORITHMS/G12D_PRODUCTION_REGISTRATION.md
+[17:31:07]   606 registered units, 606 complete, 0 to run on 4 worker(s); estimated 0.00 CPU-h
+[17:31:15] 3: population gate FAIL (Bonferroni FAIL); resolved regressions ['P10|3000:p2', 'P10|3000:re_c12', 'P10|3000:im_c12', 'P10|3600:p2', 'P10|3600:re_c12', 'P10|3600:im_c12', 'P10|6000:p2', 'P10|6000:re_c12', 'P10|6000:im_c12', 'P20|3000:p2', 'P20|3000:re_c12', 'P20|3000:im_c12']
+[17:31:15] 3: FAIL
+[17:31:15]   stale run lock taken over (host Sahand, pid 7400, heartbeat 24508 s ago)
+[17:31:16]   41 registered units, 31 complete, 10 to run on 4 worker(s); estimated 1.11 CPU-h
+[17:48:23]   unit C6_P30_b031 done in 1025.7 s (peak RSS 101 MB)
+[17:48:24]   unit C6_P30_b030 done in 1027.5 s (peak RSS 101 MB)
+[17:48:25]   unit C6_P30_b033 done in 1028.2 s (peak RSS 102 MB)
+[17:48:28]   unit C6_P30_b032 done in 1031.2 s (peak RSS 101 MB)
+[18:04:51]   unit C6_P30_b034 done in 988.0 s (peak RSS 101 MB)
+[18:04:57]   unit C6_P30_b036 done in 991.0 s (peak RSS 102 MB)
+[18:04:58]   unit C6_P30_b035 done in 992.5 s (peak RSS 103 MB)
+[18:04:58]   unit C6_P30_b037 done in 989.6 s (peak RSS 101 MB)
+[18:13:55]   unit C6_P30_b038 done in 543.2 s (peak RSS 102 MB)
+[18:13:57]   unit C6_P30_b039 done in 540.0 s (peak RSS 101 MB)
+[18:13:59] 3c: DIAGNOSTIC: p2 UNDETERMINED (total change not resolved); rho12 UNDETERMINED (total change not resolved)
+[18:13:59] exit code 2 (a gate FAILED)
+[18:15:52] run 2026-11-17T23:15:52Z: config configs\reviewer_suite.yaml, stages ['0', '1', '3', '3c'], platform win32
+[18:15:53] stage 0 PASS (references 38, mismatch 0; code mismatch 0; config problems 0; missing deps 0)
+[18:15:53] plan: 4 worker(s) x 1 thread, RAM budget 4.58 GB, unit <= 0.45 GB; hardware {'platform': 'win32', 'native_windows': True, 'logical_cpus': 4, 'usable_cpus': 4, 'physical_cores': 4, 'ram_total_gb': 15.74899673461914, 'ram_available_gb': 5.580192565917969}; 
+[18:15:53] stage 1 part existing: PASS (cached: dependencies unchanged)
+[18:15:53] stage 1 part g12d: PASS (cached: dependencies unchanged)
+[18:15:53] stage 1 PASS
+[18:15:53] 3: retained G12 pilot gate FAIL (unchanged); production authorised: G12-D researcher decision 2026-11-16; 02_ALGORITHMS/G12D_PRODUCTION_REGISTRATION.md
+[18:15:55]   606 registered units, 606 complete, 0 to run on 4 worker(s); estimated 0.00 CPU-h
+[18:16:00] 3: population gate FAIL (Bonferroni FAIL); resolved regressions ['P10|3000:p2', 'P10|3000:re_c12', 'P10|3000:im_c12', 'P10|3600:p2', 'P10|3600:re_c12', 'P10|3600:im_c12', 'P10|6000:p2', 'P10|6000:re_c12', 'P10|6000:im_c12', 'P20|3000:p2', 'P20|3000:re_c12', 'P20|3000:im_c12']
+[18:16:00] 3: FAIL
+[18:16:00]   41 registered units, 41 complete, 0 to run on 4 worker(s); estimated 0.00 CPU-h
+[18:16:01] 3c: DIAGNOSTIC: p2 UNDETERMINED (total change not resolved); rho12 UNDETERMINED (total change not resolved)
+[18:16:01] exit code 2 (a gate FAILED)

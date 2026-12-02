@@ -1,0 +1,33 @@
+{
+ "note": "G13-DW code manifest (stage 0 verifies every entry)",
+ "utc": "2026-11-22T15:23:48Z",
+ "files": {
+  "08_CODE/reviewer_pipeline/g13dw_model.py": "8d8df5a0d139db926f973e7029694b333f6392dfa0f49ab359549333eb9ff344",
+  "08_CODE/reviewer_pipeline/g13dw_drivers.py": "e4e6c1d7b8fc3507a74791b51ea4c5bdd26e4e4c481041d42e865d2d86fae9ac",
+  "08_CODE/reviewer_pipeline/g13dw.py": "057f9788b08afb101404f998686b6f714f895c868da69d90c21713cae99d232f",
+  "08_CODE/reviewer_pipeline/g13dw_analysis.py": "2b61e870e2618a977d1c15a26b2090057d91b732af46392d58c189a9240800de",
+  "08_CODE/reviewer_pipeline/g13dw_report.py": "24472bb7600728993d0404d7f593273f73b442bb8f3e4efb65eea052e217e22e",
+  "08_CODE/reviewer_pipeline/g13dw_cli.py": "c573569a6962645ca9601e9ea760e857e9e53559ac07cda4710ee634e37446f4",
+  "08_CODE/reviewer_pipeline/g13dw_pilot.py": "d2f6627f92585179df789949f783e1c89f9ebe4154a7a67028232b4905c5f238",
+  "08_CODE/reviewer_pipeline/tests/test_g13dw.py": "95942ff854a3e18ad70a9177315f0769ef25d40cfc9550aa66a24d647d8816f3",
+  "08_CODE/reviewer_pipeline/tests/test_g13dw_symbolic.py": "cccc902cc949133ac1108a489238490c6b7df3654656932761a57f3c7afdef6d",
+  "08_CODE/reviewer_pipeline/pf.py": "06c00f227295aa8258a364583e21696c9f6449afb6fb2676826ec75b4d2957e1",
+  "08_CODE/reviewer_pipeline/cct.py": "7de8033dceb39daef14a570c4be355fbe7a5c07424456dfaadb37ccc906ad65f",
+  "08_CODE/reviewer_pipeline/sensitivities.py": "bb47f761f572c3280784d793e80c2e356dc6d3ab4f1c52df04250f866897c77d",
+  "08_CODE/reviewer_pipeline/trajectories.py": "773dea86d79d630c5c47843b8f8cd3ecd6529c3f9f0faa68227efd9e70f773ae",
+  "08_CODE/reviewer_pipeline/mapping.py": "72050a8261992db26db6dbbbd41b60006ddc11c86c7bf86804b98a8e25a62590",
+  "08_CODE/reviewer_pipeline/models.py": "0b14f12550d68875cc88c8c7cc7e70c490c0704061be3c17c8d2d918aef571eb",
+  "08_CODE/reviewer_pipeline/util.py": "067b986442f69c8ae82246e2ec296fb866bc1e88b660240fc0dd94fda874342f",
+  "08_CODE/reviewer_pipeline/seeds.py": "a8b57171879f00faf0bb7cb81e3b233138c6b75f08d121c9fb392a1fac8d5298",
+  "08_CODE/reviewer_pipeline/runner.py": "61ab82614eaa2c9ac456a3da62089bdd3c8ed67055908390e56cfe03ef3f54c7",
+  "08_CODE/reviewer_pipeline/resources.py": "ab201898b323e92c96c40aba49a07c4b4c87f2be4fbb05dacea0e40962855e10",
+  "configs/g13dw.yaml": "4c0fe013ad399cd88ac73cb0663f502c7fba614b641a2c533cdabf35b964b9d1",
+  "configs/g13dw_smoke.yaml": "ca0e02a0d8c5e9dc863ff822ca1141ded079ae4812888490bb0c383f3b92057b",
+  "run_g13dw.cmd": "d1ba4b6767b4cae4ad4d0e91df4833d2cee9a78072da560718703c25ebe9ea53",
+  "package_g13dw.cmd": "787d76ace375a9cc8531ec213f57954f3f5b68168e637024417093c4f886d8e3",
+  "02_ALGORITHMS/G13DW_REGISTRATION.md": "fb32d5b7d285c26a3d112afe0d5afb6543bb7e52454a071882684ce7dd7ed5e6",
+  "02_ALGORITHMS/G13DW_DERIVATION.md": "49fa529a861de19a170adcd71282dd417d5ab29b06ae4faddf30fb66e06661cf",
+  "README_G13DW_WINDOWS.md": "400b96c4deefa938af3eb6e6dffa9a33150432c5c2f5575b824c3714c89295d7"
+ },
+ "src_sha": "eac21733bcfc0c8f"
+}

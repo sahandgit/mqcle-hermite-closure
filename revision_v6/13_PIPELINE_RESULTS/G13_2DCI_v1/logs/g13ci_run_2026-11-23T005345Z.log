@@ -1,0 +1,36 @@
+[19:53:45] G13-2D-CI v1: config g13ci_v1.yaml, output 13_PIPELINE_RESULTS/G13_2DCI_v1
+[19:53:45] stage 0 PASS: registration True, src eac21733bcfc0c8f, code mismatches 0, RAM available 4.67 GB (psutil), platform Windows-11-10.0.26200-SP0
+[19:53:47]   test_T1_2D_model: PASS (1.6 s)
+[19:53:49]   test_T1_2D_harmonic_control_exact: PASS (1.5 s)
+[19:53:50]   test_T1_2D_converse_bilinear_h: PASS (1.4 s)
+[19:53:52]   test_T1_2D_general_quartic_linear_noncommuting_h: PASS (1.7 s)
+[19:53:52]   test_model_interfaces: PASS (0.0 s)
+[19:53:52]   test_rhs_lean: PASS (0.0 s)
+[19:53:52]   test_qm_lambda0_factorises_into_submitted_1d: PASS (0.1 s)
+[19:53:54]   test_qcle_lambda0_factorises_into_submitted_1d: PASS (1.8 s)
+[19:53:54]   test_gh_lambda0_rhs_matches_submitted_1d_generator: PASS (0.1 s)
+[19:53:54]   test_gh_t0_generator_equals_qcle: PASS (0.2 s)
+[19:54:28]   test_gh_rk4_matches_strang_richardson: PASS (34.5 s)
+[19:55:44]   test_harmonic_control_qcle_and_gh_match_qm: PASS (75.9 s)
+[19:55:45]   test_two_dimensional_participation_qm: PASS (1.1 s)
+[19:55:48]   test_pbme_2d_structure: PASS (2.7 s)
+[19:55:51]   test_pf_structure_2d: PASS (2.8 s)
+[19:55:55]   test_pf_kernel_finite_differences_2d: PASS (4.1 s)
+[19:55:55] stage 1 PASS: 16/16
+[19:55:55] plan: 68 units, estimated 32.8 h wall (sequential), largest unit 5.07 GB
+[19:55:55]   QM     units   4      0.05 h   peak est 0.38 GB
+[19:55:55]   QS     units   5      6.80 h   peak est 5.07 GB
+[19:55:55]   GH     units   2     19.70 h   peak est 4.25 GB
+[19:55:55]   PB     units   6      1.05 h   peak est 0.80 GB
+[19:55:55]   PF     units  10      0.40 h   peak est 0.50 GB
+[19:55:55]   PQ     units  40      4.55 h   peak est 0.53 GB
+[19:55:55]   PQref  units   1      0.27 h   peak est 0.52 GB
+[19:55:55] [1/68] QM_base: est 0.01 h, peak 0.32 GB; available 4.71 GB (psutil)
+[19:56:17]     done QM_base: 22 s, peak 71 MB (est 327 MB)
+[19:56:17] [2/68] QM_grid2: est 0.02 h, peak 0.38 GB; available 4.70 GB (psutil)
+[19:57:54]     done QM_grid2: 97 s, peak 103 MB (est 387 MB)
+[19:57:54] [3/68] QM_dt2: est 0.01 h, peak 0.32 GB; available 4.71 GB (psutil)
+[19:58:39]     done QM_dt2: 45 s, peak 71 MB (est 327 MB)
+[19:58:39] [4/68] QM_box15: est 0.01 h, peak 0.34 GB; available 4.90 GB (psutil)
+[19:59:42]     done QM_box15: 62 s, peak 81 MB (est 352 MB)
+[20:09:42] STOP before QS_base: available 5.30 GB < estimated peak 3.60 + headroom 2.0 GB (psutil); free memory and restart: completed units are kept and checkpoints resume

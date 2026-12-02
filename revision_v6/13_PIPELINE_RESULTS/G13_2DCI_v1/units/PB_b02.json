@@ -1,0 +1,15 @@
+{
+ "seed": 1362455257,
+ "uid": "PB_b02",
+ "unit": {
+  "uid": "PB_b02",
+  "kind": "PB",
+  "batch": 2
+ },
+ "code_key": "1de1a6c6ffa90d78",
+ "wall_s": 886.8041617870331,
+ "peak_rss_mb": 289.05859375,
+ "platform": "win32",
+ "npz_sha256": "9fa86becb79f823f5448938a4c64cd97e9cf706ff207586bc0b663f400bc28c3",
+ "completed_utc": "2026-11-24T09:18:53Z"
+}
